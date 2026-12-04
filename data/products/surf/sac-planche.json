@@ -1,0 +1,474 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900305",
+  "webLabel": "Sac de transport pour planche de surf",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Accessoires de surf"],
+    ["Surf", "Accessoires de surf", "Sacs de planche"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0010",
+    "surf-cat-0017"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Accessoires de surf",
+    "Sacs de planche",
+    "Transport de planche",
+    "Protection de planche"
+  ],
+  "commercialProductNature": {
+    "id": "915",
+    "label": "sac de transport pour planche de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "129",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "516",
+    "label": "sacs de transport de surf"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "sac de transport pour planche de surf",
+  "productNatureId": "91006",
+  "catchline": "Transportez et protégez votre planche des chocs, du sable et du soleil, du spot jusqu'à la maison.",
+  "description": "Ce sac de transport accueille une planche jusqu'à 7'6 et la protège lors des trajets et du stockage. Sa housse rembourrée limite les chocs et les rayures contre les parois du coffre ou de la galerie. Une sangle d'épaule réglable et rembourrée permet de la porter sur de courtes distances, tandis qu'une poche dédiée aux ailerons et une poche leash gardent les accessoires à portée de main. Le polyester 600D enduit résiste à l'humidité et au sable, et les zips à double curseur facilitent l'ouverture.",
+  "designedFor": "le surfeur qui veut protéger sa planche pendant les transports et entreposer ses accessoires au même endroit.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7601",
+          "label": "noir",
+          "hexa": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7602",
+          "label": "bleu marine",
+          "hexa": "#1B2A4A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "1.2 kg",
+  "maintenanceAdv": "Videz le sac et secouez-le pour retirer le sable après chaque sortie. Nettoyez la toile avec une éponge humide et un savon doux, puis laissez sécher ouvert et à l'ombre. Ne pas laver en machine ni mettre au sèche-linge : lavez à la main. Rangez le sac plié lorsque la planche n'est pas dedans.",
+  "careInstructions": [
+    {
+      "id": "961",
+      "name": "Nettoyer à l'éponge humide et au savon doux."
+    },
+    {
+      "id": "962",
+      "name": "Faire sécher ouvert, à l'abri du soleil."
+    },
+    {
+      "id": "963",
+      "name": "Ne pas laver en machine."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.25",
+    "production": "9.60",
+    "total": "10.70",
+    "transport": "0.60",
+    "use": "0.25"
+  },
+  "labTests": "Les sacs de planche Olaian sont testés en laboratoire sur la résistance de la toile à l'abrasion et à la déchirure, la tenue des coutures, la résistance des zips en cycles répétés et l'efficacité du rembourrage aux chocs. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "651",
+      "productBenefitLabel": "protection",
+      "productBenefitValue": "Housse rembourrée qui limite les chocs et les rayures pendant le transport.",
+      "productBenefitPicto": "82760"
+    },
+    {
+      "productBenefitId": "652",
+      "productBenefitLabel": "transport",
+      "productBenefitValue": "Sangle d'épaule réglable et rembourrée pour porter la planche sur de courtes distances.",
+      "productBenefitPicto": "82761"
+    },
+    {
+      "productBenefitId": "653",
+      "productBenefitLabel": "rangement",
+      "productBenefitValue": "Poche ailerons et poche leash pour garder les accessoires avec la planche.",
+      "productBenefitPicto": "82762"
+    },
+    {
+      "productBenefitId": "654",
+      "productBenefitLabel": "résistance",
+      "productBenefitValue": "Toile polyester 600D enduite, résistante à l'humidité, au sable et à l'abrasion.",
+      "productBenefitPicto": "82763"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "PROTEGER LA PLANCHE SUR LA ROUTE",
+      "functionalityValue": "Le rembourrage absorbe les petits chocs contre les parois du coffre ou du rack, et la toile enduite isole la planche du sable et de l'humidité. Votre planche garde son état entre deux sessions."
+    },
+    {
+      "functionalityTitle": "TOUT RANGER AU MEME ENDROIT",
+      "functionalityValue": "La poche dédiée aux ailerons et la poche leash permettent de transporter la planche avec ses accessoires, sans les chercher au moment de partir à l'eau. La sangle d'épaule réglable rend le portage confortable."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3349",
+      "structurationValueLabel": "polyester 600D"
+    },
+    {
+      "structurationValueStructurationTypeId": "933",
+      "structurationTypeLabel": "type de sac",
+      "structurationValueId": "9340",
+      "structurationValueLabel": "sac de planche rembourré"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-bag",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-bag",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/sac-de-transport-pour-planche-de-surf-noir/900305/900305-noir",
+  "supermodelPath": "sac-de-transport-pour-planche-de-surf/_/R-p-900305",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900305",
+      "varianceCode": "demo-900305-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Sac de transport pour planche de surf noir",
+      "url": "p/sac-de-transport-pour-planche-de-surf-noir/900305/900305-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7601",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7601",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "composition": "Toile : 100.0% Polyester 600D enduit\nRembourrage : 100.0% Mousse polyéthylène\nDoublure : 100.0% Polyester",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/sac-planche/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/sac-planche/face"
+              }
+            },
+            {
+              "url": "/images/products/sac-planche/ouverture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "ouverture",
+                "resource": "/images/products/sac-planche/ouverture"
+              }
+            },
+            {
+              "url": "/images/products/sac-planche/poches.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "poches",
+                "resource": "/images/products/sac-planche/poches"
+              }
+            },
+            {
+              "url": "/images/products/sac-planche/sangle.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "sangle",
+                "resource": "/images/products/sac-planche/sangle"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900305-u",
+          "skuCode": "900305-U",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 37,
+          "price": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "promoPrice": 49.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZSAC1",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9014,
+              "label": "taille du sac",
+              "sizeGroupItems": [
+                { "id": 90141, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.2
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Sac de transport pour planche de surf noir taille unique",
+          "gtins": ["3700000090307"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.49,
+    "count": 143,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-sac-planche",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "simple",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 59.99,
+    "priceMin": 59.99,
+    "priceMax": 59.99,
+    "promoPrice": 49.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "compatibleLength": "Jusqu'à 7'6 (244 cm)",
+    "width": "Jusqu'à 60 cm de largeur de planche",
+    "material": "Polyester 600D enduit",
+    "padding": "8 mm",
+    "pockets": "Poche ailerons et poche leash",
+    "carryingSystem": "Sangle d'épaule réglable et rembourrée",
+    "closure": "Zips à double curseur",
+    "emptyWeight": "1,2 kg à vide"
+  },
+  "materials": [
+    { "part": "Toile", "material": "Polyester 600D enduit", "percentage": 70 },
+    { "part": "Rembourrage", "material": "Mousse polyéthylène", "percentage": 20 },
+    { "part": "Doublure", "material": "Polyester", "percentage": 10 }
+  ],
+  "dimensions": {
+    "length": 250,
+    "width": 62,
+    "height": 12,
+    "unit": "cm",
+    "note": "Dimensions internes : accueille une planche jusqu'à 7'6"
+  },
+  "weightSpec": {
+    "value": 1.2,
+    "unit": "kg",
+    "note": "Sac vide"
+  },
+  "relatedAccessories": [
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "indispensable" },
+    { "name": "Leash de surf 7 mm", "supermodelId": "900301", "relation": "rangement" },
+    { "name": "Ailerons de surf thruster", "supermodelId": "900302", "relation": "rangement" },
+    { "name": "Wax de surf tempéré", "supermodelId": "900303", "relation": "rangement" }
+  ],
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple et rassurant",
+      "keyPoints": [
+        "Protège la planche pendant les trajets",
+        "Rembourrage contre les chocs et toile contre le sable",
+        "Sangle d'épaule réglable pour la porter",
+        "Poches pour ailerons et leash",
+        "Convient à une planche jusqu'à 7'6"
+      ],
+      "sampleDescription": "Ce sac permet de transporter votre planche sans l'abîmer. L'intérieur est rembourré pour limiter les chocs, et la toile protège du sable et de l'humidité. Une sangle d'épaule réglable vous aide à la porter, et des poches gardent vos ailerons et votre leash avec la planche. Il accueille une planche jusqu'à 7'6."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté usage et organisation",
+      "keyPoints": [
+        "Housse rembourrée de 8 mm et toile polyester 600D enduite",
+        "Zips à double curseur pour ouvrir facilement",
+        "Poche ailerons et poche leash",
+        "Sangle d'épaule réglable et rembourrée",
+        "Compatible planche jusqu'à 7'6, largeur jusqu'à 60 cm"
+      ],
+      "sampleDescription": "Rembourré de 8 mm avec une toile polyester 600D enduite, ce sac protège la planche des chocs, du sable et de l'humidité pendant les trajets. Les zips à double curseur simplifient l'ouverture, et la poche ailerons comme la poche leash gardent les accessoires près de la planche. La sangle d'épaule réglable et rembourrée rend le portage plus confortable."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Toile polyester 600D enduite, rembourrage 8 mm",
+        "Compatible planche jusqu'à 7'6 (244 cm), largeur max 60 cm",
+        "Poche ailerons et poche leash, zips double curseur",
+        "Sangle d'épaule réglable et rembourrée",
+        "Poids à vide 1,2 kg, dimensions internes 250 x 62 x 12 cm"
+      ],
+      "sampleDescription": "Sac de planche Olaian : toile polyester 600D enduite, rembourrage mousse de 8 mm. Compatible planches jusqu'à 7'6 (244 cm) et 60 cm de large, dimensions internes 250 x 62 x 12 cm. Une poche ailerons et une poche leash, fermeture par zips à double curseur. Sangle d'épaule réglable et rembourrée. Poids à vide 1,2 kg. Entretien : éponge humide, séchage ouvert à l'ombre, pas de machine."
+    }
+  },
+  "surfing": {
+    "surfType": ["shortboard", "funboard", "longboard", "planche d'école"],
+    "surferLevel": "tous niveaux",
+    "usageConditions": "Protection et transport de la planche lors des trajets vers le spot et lors du stockage à la maison.",
+    "recommendedWaterTemperature": "Sans objet — accessoire de transport utilisé hors de l'eau.",
+    "uvProtection": "La toile limite l'exposition directe de la planche au soleil pendant le transport.",
+    "saltWaterResistance": "Oui — toile enduite et doublure prévues pour un contact fréquent avec le sable et l'eau salée.",
+    "durability": "Bonne tenue avec un entretien simple : secouer le sable, nettoyer à l'éponge et sécher ouvert. Surveiller l'état des zips et des coutures à la sangle.",
+    "safetyTips": [
+      "Refermer complètement les zips avant de porter le sac.",
+      "Répartir le poids de la planche avant de soulever par la sangle.",
+      "Ne pas forcer sur la sangle si le sac est trop lourd ou mouillé.",
+      "Ne pas stocker une planche mouillée trop longtemps dans un sac fermé."
+    ],
+    "usageTips": [
+      "Vider le sac du sable après chaque sortie pour ne pas rayer la planche.",
+      "Ranger ailerons et leash dans les poches dédiées avant de partir.",
+      "Régler la sangle d'épaule à la bonne longueur pour un portage confortable.",
+      "Faire sécher la planche et le sac ouverts à l'abri du soleil avant stockage."
+    ],
+    "recommendedEquipment": [
+      "Planche de surf jusqu'à 7'6",
+      "Leash de surf adapté à la planche",
+      "Ailerons à ranger dans la poche dédiée",
+      "Wax pour l'entretien du deck"
+    ]
+  }
+}

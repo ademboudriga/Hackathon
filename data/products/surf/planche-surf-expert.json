@@ -1,0 +1,576 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900102",
+  "webLabel": "Planche de surf performance shortboard expert",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Planches de surf"],
+    ["Surf", "Planches de surf", "Shortboards performance"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0002",
+    "surf-cat-0004"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Planches de surf",
+    "Shortboards performance",
+    "Surf avancé",
+    "Performer en surf"
+  ],
+  "commercialProductNature": {
+    "id": "905",
+    "label": "planche de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "129",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "512",
+    "label": "planche de surf et bodyboard"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "planche de surf",
+  "productNatureId": "91002",
+  "catchline": "La shortboard performance taillée pour le surfeur engagé : réactivité, vitesse et maniabilité dans la section critique.",
+  "description": "Conçue pour les surfeurs avancés et experts, cette shortboard polyvalente combine un noyau EPS haute densité et une stratification époxy haute performance pour un poids réduit et une restitution d'énergie immédiate. Son rocker progressif et son outline resserré facilitent les manœuvres rapides dans la section critique, tandis que les 3 ailerons démontables (compatibles FCS II) permettent d'ajuster le comportement de la planche selon les conditions. Les cotes de 5'8, 5'10 et 6'0 avec des volumes de 28 à 34 L couvrent la majorité des gabarits de surfeurs confirmés, du beach break à la vague de reef.",
+  "designedFor": "le surfeur avancé à expert qui cherche une shortboard réactive et polyvalente pour surfer des vagues de 1 à 3 m et enchaîner les manœuvres.",
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7201",
+          "label": "blanc graphite",
+          "hexa": "#E8E8E8"
+        }
+      ]
+    },
+    {
+      "channels": ["WEB"],
+      "values": [
+        {
+          "id": "7202",
+          "label": "bleu nuit",
+          "hexa": "#14243A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "3.0 kg",
+  "maintenanceAdv": "Rincez la planche à l'eau douce après chaque session pour retirer le sel et le sable. Séchez-la à l'ombre avant de la ranger dans une housse. Vérifiez régulièrement l'état des boîtiers d'ailerons et réparez immédiatement toute impact sur le pont pour éviter l'infiltration d'eau dans le noyau.",
+  "careInstructions": [
+    {
+      "id": "904",
+      "name": "Rincer à l'eau douce et sécher à l'ombre après chaque session."
+    },
+    {
+      "id": "905",
+      "name": "Contrôler les boîtiers d'ailerons et resserrer les vis régulièrement."
+    },
+    {
+      "id": "906",
+      "name": "Réparer sans attendre tout impact sur le stratifié (ding) pour protéger le noyau."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.55",
+    "production": "22.80",
+    "total": "24.60",
+    "transport": "1.10",
+    "use": "0.15"
+  },
+  "labTests": "Les planches performance Olaian sont testées en laboratoire (résistance à la flexion, tenue des boîtiers FCS II, solidité du stratifié époxy) et sur le terrain par des surfeurs experts sur des spots de la côte basque et de Hossegor. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "611",
+      "productBenefitLabel": "réactivité",
+      "productBenefitValue": "Construction époxy légère et noyau EPS haute densité pour une restitution d'énergie immédiate.",
+      "productBenefitPicto": "82705"
+    },
+    {
+      "productBenefitId": "612",
+      "productBenefitLabel": "maniabilité",
+      "productBenefitValue": "Rocker progressif et outline resserré pour des virages rapides dans la section critique.",
+      "productBenefitPicto": "82706"
+    },
+    {
+      "productBenefitId": "613",
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "3 ailerons démontables compatibles FCS II pour ajuster la glisse aux conditions.",
+      "productBenefitPicto": "82707"
+    },
+    {
+      "productBenefitId": "614",
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Poids réduit grâce au noyau EPS et au laminage époxy haut de gamme.",
+      "productBenefitPicto": "82708"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "SHAPE PERFORMANCE POUR SURFEURS ENGAGES",
+      "functionalityValue": "Outline resserré et rocker progressif : la planche pivote vite sous le pied arrière et accélère dans les sections. Idéale pour enchaîner turns et manœuvres dans des vagues de 1 à 3 m."
+    },
+    {
+      "functionalityTitle": "AILERONS FCS II DEMONTABLES",
+      "functionalityValue": "Trois ailerons démontables sur boîtiers compatibles FCS II : changez la configuration (thruster, twin+trailer) et le profil des ailerons en quelques secondes selon le spot et la taille de vague, sans outil."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "4",
+      "structurationValueLabel": "expert"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3344",
+      "structurationValueLabel": "noyau EPS + stratifié époxy"
+    },
+    {
+      "structurationValueStructurationTypeId": "910",
+      "structurationTypeLabel": "type de planche",
+      "structurationValueId": "9303",
+      "structurationValueLabel": "shortboard performance"
+    },
+    {
+      "structurationValueStructurationTypeId": "911",
+      "structurationTypeLabel": "nombre d'ailerons",
+      "structurationValueId": "9304",
+      "structurationValueLabel": "3 ailerons démontables (FCS II)"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-002",
+      "name": "Surf performance"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-002",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/planche-de-surf-performance-shortboard-expert-blanc-graphite/900102/900102-bg",
+  "supermodelPath": "planche-de-surf-performance-shortboard-expert/_/R-p-900102",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 3,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900102",
+      "varianceCode": "demo-900102-col-bg",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Planche de surf performance shortboard expert blanc graphite",
+      "url": "p/planche-de-surf-performance-shortboard-expert-blanc-graphite/900102/900102-bg",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7201",
+          "colorLabel": "blanc graphite",
+          "colorHexa": "#E8E8E8"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7201",
+          "colorLabel": "blanc graphite",
+          "colorHexa": "#E8E8E8"
+        }
+      ],
+      "composition": "Noyau : 100.0% Polystyrène expansé (EPS) haute densité\nStratification : 100.0% Résine époxy + fibre de verre\nRenfort : 100.0% Lattes de bois de paulownia\nFinition : 100.0% Résine époxy mate",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/planche-surf-expert/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/planche-surf-expert/face"
+              }
+            },
+            {
+              "url": "/images/products/planche-surf-expert/profile.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profile",
+                "resource": "/images/products/planche-surf-expert/profile"
+              }
+            },
+            {
+              "url": "/images/products/planche-surf-expert/carene.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "carene",
+                "resource": "/images/products/planche-surf-expert/carene"
+              }
+            },
+            {
+              "url": "/images/products/planche-surf-expert/ailerons.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "ailerons",
+                "resource": "/images/products/planche-surf-expert/ailerons"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900102-58",
+          "skuCode": "900102-580",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 12,
+          "price": 349.99,
+          "priceWithoutTaxes": 291.66,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "5'8 (172 cm)",
+          "sizeGridId": "ZSURF2",
+          "sizeValueLabel": "5'8 (172 cm)",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9001,
+              "label": "taille de planche",
+              "sizeGroupItems": [
+                { "id": 90011, "label": "5'8", "order": 100 },
+                { "id": 90012, "label": "5'10", "order": 200 },
+                { "id": 90013, "label": "6'0", "order": 300 }
+              ]
+            }
+          ],
+          "volume": "28 L",
+          "weight": {
+            "unitText": "kg",
+            "value": 2.7
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Planche de surf performance shortboard expert blanc graphite 5'8",
+          "gtins": ["3700000090201"]
+        },
+        {
+          "skuId": "demo-sku-900102-510",
+          "skuCode": "900102-510",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 9,
+          "price": 399.99,
+          "priceWithoutTaxes": 333.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "5'10 (177 cm)",
+          "sizeGridId": "ZSURF2",
+          "sizeValueLabel": "5'10 (177 cm)",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9001,
+              "label": "taille de planche",
+              "sizeGroupItems": [
+                { "id": 90011, "label": "5'8", "order": 100 },
+                { "id": 90012, "label": "5'10", "order": 200 },
+                { "id": 90013, "label": "6'0", "order": 300 }
+              ]
+            }
+          ],
+          "volume": "31 L",
+          "weight": {
+            "unitText": "kg",
+            "value": 2.9
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Planche de surf performance shortboard expert blanc graphite 5'10",
+          "gtins": ["3700000090202"]
+        },
+        {
+          "skuId": "demo-sku-900102-60",
+          "skuCode": "900102-600",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 6,
+          "price": 449.99,
+          "priceWithoutTaxes": 374.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "6'0 (183 cm)",
+          "sizeGridId": "ZSURF2",
+          "sizeValueLabel": "6'0 (183 cm)",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9001,
+              "label": "taille de planche",
+              "sizeGroupItems": [
+                { "id": 90011, "label": "5'8", "order": 100 },
+                { "id": 90012, "label": "5'10", "order": 200 },
+                { "id": 90013, "label": "6'0", "order": 300 }
+              ]
+            }
+          ],
+          "volume": "34 L",
+          "weight": {
+            "unitText": "kg",
+            "value": 3.1
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Planche de surf performance shortboard expert blanc graphite 6'0",
+          "gtins": ["3700000090203"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.71,
+    "count": 87,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-surf-expert",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "surfing_equipment",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 449.99,
+    "priceMin": 349.99,
+    "priceMax": 449.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "boardType": "Shortboard performance polyvalente",
+    "lengthRange": "172 à 183 cm (5'8 à 6'0)",
+    "width": "46.5 à 48.3 cm selon la taille",
+    "thickness": "6.3 cm",
+    "volumeRange": "28 à 34 L",
+    "finSystem": "3 ailerons démontables — FCS II compatible",
+    "finBox": "2 boîtiers latéraux + 1 boîtier central compatibles FCS II",
+    "construction": "Noyau EPS haute densité + lattes de renfort bois + stratifié époxy haute performance",
+    "deck": "Résine antidérapante ; pad de traction recommandé (vendu séparément)",
+    "leashIncluded": "Non (vendu séparément)",
+    "maxUserWeight": "95 kg",
+    "skillLevel": "expert"
+  },
+  "materials": [
+    { "part": "Noyau", "material": "Polystyrène expansé (EPS) haute densité", "percentage": 55 },
+    { "part": "Stratification", "material": "Résine époxy + fibre de verre", "percentage": 30 },
+    { "part": "Renfort", "material": "Bois de paulownia", "percentage": 10 },
+    { "part": "Boîtiers", "material": "Polymère renforcé compatible FCS II", "percentage": 5 }
+  ],
+  "dimensions": {
+    "length": 183,
+    "width": 48.3,
+    "height": 6.3,
+    "unit": "cm",
+    "note": "Dimensions de la taille 6'0"
+  },
+  "weightSpec": {
+    "value": 2.9,
+    "unit": "kg",
+    "note": "Poids moyen toutes tailles confondues"
+  },
+  "relatedAccessories": [
+    { "name": "Leash de surf performance", "supermodelId": "900301", "relation": "indispensable" },
+    { "name": "Ailerons de surf FCS II", "supermodelId": "900302", "relation": "rechange" },
+    { "name": "Wax de surf", "supermodelId": "900303", "relation": "entretien" },
+    { "name": "Sac de transport pour planche de surf", "supermodelId": "900305", "relation": "transport" },
+    { "name": "Combinaison de surf homme", "supermodelId": "900201", "relation": "équipement" }
+  ],
+  "surfing": {
+    "surfType": ["shortboard", "planche performance"],
+    "surferLevel": "expert",
+    "usageConditions": "Vagues de 1 à 3 m, spots de reef, point break et beach break puissants. Conçue pour le surf engagé, les manœuvres rapides et les sections critiques.",
+    "recommendedWaterTemperature": "> 14°C (combinaison 4/3 ou 3/2 selon la saison)",
+    "uvProtection": "Finition époxy protégée contre les UV — protection du shape, pas de protection UV pour le surfeur",
+    "saltWaterResistance": "Oui — stratifié époxy haute performance résistant au sel et à l'eau de mer",
+    "durability": "Construction époxy renforcée : durée de vie élevée pour un surfeur engagé. Inspection et réparation rapide des impacts recommandées pour préserver le noyau EPS.",
+    "safetyTips": [
+      "Toujours utiliser un leash adapté à la puissance de la vague pour éviter que la planche ne dérive.",
+      "Les ailerons démontables ont des bords affûtés : manipulez-les avec précaution et rangez-les protégés.",
+      "Vérifiez le serrage des vis des boîtiers d'ailerons avant chaque session.",
+      "Adaptez votre spot et votre planche à votre niveau réel : ne surfez pas des vagues au-delà de vos capacités."
+    ],
+    "usageTips": [
+      "Placez votre main et vos pieds en position centrale pour ramer efficacement et capturer la vague tôt.",
+      "Collez au lip dès le take-off pour générer de la vitesse avant le premier virage.",
+      "Changez le profil des ailerons selon la taille de vague : plus petits pour le small, plus grands pour le gros.",
+      "Rincez et séchez la planche après chaque session et vérifiez l'absence de ding avant de ranger."
+    ],
+    "recommendedEquipment": [
+      "Leash de surf adapté à la taille de la planche",
+      "Combinaison de surf 4/3 ou 3/2 selon la température de l'eau",
+      "Wax adapté à la température de l'eau",
+      "Crème solaire résistante à l'eau",
+      "Sac de transport pour protéger la planche"
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "honnête, sans survendre : produit destiné aux surfeurs confirmés",
+      "keyPoints": [
+        "Planche destinée à un usage avancé : volume de 28 à 34 L seulement",
+        "Nécessite de maîtriser le take-off et les virages",
+        "3 ailerons démontables compatibles FCS II",
+        "Pour progresser sereinement, privilégier d'abord une planche plus volumineuse"
+      ],
+      "sampleDescription": "Cette planche est conçue pour des surfeurs avancés : ses volumes de 28 à 34 L et son outline resserré demandent de la technique. Si vous débutez, elle ne facilitera pas votre progression — mieux vaut commencer par une planche plus large et plus volumineuse. Ce modèle s'adresse à ceux qui maîtrisent déjà le take-off et les virages."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté performance et progression",
+      "keyPoints": [
+        "Noyau EPS haute densité + stratifié époxy pour la légèreté et le dynamisme",
+        "Rocker progressif et outline resserré pour enchaîner les manœuvres",
+        "3 ailerons démontables compatibles FCS II pour ajuster la glisse",
+        "Volumes de 28 à 34 L pour les surfeurs confirmés",
+        "Poids de 2,7 à 3,1 kg selon la taille"
+      ],
+      "sampleDescription": "Pour franchir un cap, cette shortboard performance associe un noyau EPS haute densité à un stratifié époxy léger et nerveux. Son rocker progressif et son outline resserré vous aident à enchaîner les virages dans la section critique. Les trois ailerons démontables compatibles FCS II vous permettent d'adapter la planche aux conditions, avec des volumes de 28 à 34 L pour les surfeurs confirmés."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Dimensions : 5'8/5'10/6'0 pour 28/31/34 L",
+        "Noyau EPS + lattes paulownia + stratifié époxy haute performance",
+        "3 boîtiers compatibles FCS II (2 latéraux + 1 central)",
+        "Poids 2,7 à 3,1 kg selon la taille",
+        "Charge utilisateur max 95 kg"
+      ],
+      "sampleDescription": "Shortboard Olaian performance, noyau EPS haute densité + lattes paulownia + stratifié époxy. Tailles 5'8 (28 L), 5'10 (31 L) et 6'0 (34 L). Configuration thruster à 3 ailerons démontables sur boîtiers compatibles FCS II. Largeur 46,5 à 48,3 cm, épaisseur 6,3 cm, poids 2,7 à 3,1 kg. Ailerons vendus séparément, leash non fourni. Charge utilisateur max 95 kg."
+    }
+  }
+}

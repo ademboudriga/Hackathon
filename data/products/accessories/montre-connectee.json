@@ -1,0 +1,502 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900401",
+  "webLabel": "Montre connectée GPS multisport KIPRUN 500",
+  "brandId": "4702",
+  "brandLabel": "KIPRUN",
+  "brandLogoId": "107231",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b107231/k$demo-kiprun-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/kiprun",
+  "mainParentCategory": "electronique-0001-category-demo",
+  "categoriesNames": [
+    ["Montres connectées"],
+    ["Montres connectées", "Montres GPS multisport"],
+    ["Sport", "Montres connectées", "Montres GPS multisport"]
+  ],
+  "categories": [
+    "elec-cat-0001",
+    "elec-cat-0002",
+    "elec-cat-0003"
+  ],
+  "categoryLocationTriggers": [
+    "Montres connectées",
+    "Montres GPS multisport",
+    "Running",
+    "Cyclisme",
+    "Natation",
+    "Surf"
+  ],
+  "commercialProductNature": {
+    "id": "960",
+    "label": "montre connectée"
+  },
+  "productNatureGroupLevel1": {
+    "id": "141",
+    "label": "électronique"
+  },
+  "productNatureGroupLevel2": {
+    "id": "560",
+    "label": "montres et capteurs connectés"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "ELECTRONIQUE",
+  "natureLabel": "montre connectée",
+  "productNatureId": "92001",
+  "catchline": "Suivez toutes vos séances grâce à un GPS précis, une fréquence cardiaque au poignet et une autonomie allant jusqu'à 14 jours.",
+  "description": "La montre connectée KIPRUN 500 accompagne tous les sportifs, du joggeur du dimanche au traileur exigeant. Elle intègre un GPS multi-constellation (GPS, GLONASS, GALILEO) pour un tracé de course précis, un cardiofréquencemètre optique au poignet et plus de 40 profils sportifs dont la natation et le surf. Son écran tactile couleur transréflectif reste lisible en plein soleil et à l'eau salée. Étanche à 50 m (5 ATM), elle enregistre vos sessions de natation et vos sessions dans les vagues. Autonomie : jusqu'à 14 jours en montre connectée, 24 h en mode GPS continu. Synchronisation smartphone iOS/Android via Bluetooth, avec notifications d'appels et de messages.",
+  "designedFor": "le sportif polyvalent qui souhaite une montre GPS fiable pour la course, le vélo, la natation et les sports de glisse, avec un bon rapport qualité-prix.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    },
+    {
+      "id": "a1b2c3d4-0000-0000-0000-enfant00001",
+      "name": "Enfant"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7101",
+          "label": "noir",
+          "hexa": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7102",
+          "label": "bleu nuit",
+          "hexa": "#1E2A44"
+        }
+      ]
+    },
+    {
+      "channels": ["WEB"],
+      "values": [
+        {
+          "id": "7103",
+          "label": "menthe",
+          "hexa": "#3FB59A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "45 g",
+  "maintenanceAdv": "Nettoyez la montre et le bracelet avec un chiffon doux légèrement humide. Rincez à l'eau douce après un usage en eau salée ou en piscine chlorée. Ne pas utiliser de solvant, d'alcool ni de produit abrasif. Séchez le capteur cardio avant de la ranger.",
+  "careInstructions": [
+    {
+      "id": "911",
+      "name": "Rincer à l'eau claire après un usage en mer ou en piscine."
+    },
+    {
+      "id": "912",
+      "name": "Nettoyer avec un chiffon doux non abrasif."
+    },
+    {
+      "id": "913",
+      "name": "Recharger via le cable magnétique fourni, en évitant la surchauffe."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.60",
+    "production": "28.40",
+    "total": "31.20",
+    "transport": "1.90",
+    "use": "0.30"
+  },
+  "labTests": "Les montres KIPRUN sont testées en laboratoire : étanchéité 5 ATM, chute sur béton à 1 m, chocs thermiques, et précision du GPS en conditions réelles (ville, forêt, montagne). Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "701",
+      "productBenefitLabel": "précision GPS",
+      "productBenefitValue": "GPS + GLONASS + GALILEO pour un tracé fidèle même en zone boisée.",
+      "productBenefitPicto": "82710"
+    },
+    {
+      "productBenefitId": "702",
+      "productBenefitLabel": "autonomie",
+      "productBenefitValue": "Jusqu'à 14 jours en usage connecté, 24 h en GPS continu.",
+      "productBenefitPicto": "82711"
+    },
+    {
+      "productBenefitId": "703",
+      "productBenefitLabel": "étanchéité",
+      "productBenefitValue": "Étanche 5 ATM : natation, surf et sports nautiques sans souci.",
+      "productBenefitPicto": "82712"
+    },
+    {
+      "productBenefitId": "704",
+      "productBenefitLabel": "suivi cardio",
+      "productBenefitValue": "Capteur optique au poignet pour enregistrer votre fréquence cardiaque en continu.",
+      "productBenefitPicto": "82713"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "GPS MULTI-CONSTELLATION",
+      "functionalityValue": "La montre capte simultanément les signaux GPS, GLONASS et GALILEO afin d'améliorer la précision du tracé, même en environnement urbain dense ou en forêt. Retrouvez distance, allure, vitesse et dénivelé de chaque séance."
+    },
+    {
+      "functionalityTitle": "PLUS DE 40 PROFILS SPORTIFS",
+      "functionalityValue": "Course, trail, vélo, natation en piscine et en mer, surf, marche, fitness... Sélectionnez votre sport et la montre adapte automatiquement les données affichées et les métriques enregistrées."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "920",
+      "structurationTypeLabel": "type d'écran",
+      "structurationValueId": "9401",
+      "structurationValueLabel": "couleur transréflectif tactile"
+    },
+    {
+      "structurationValueStructurationTypeId": "921",
+      "structurationTypeLabel": "étanchéité",
+      "structurationValueId": "9402",
+      "structurationValueLabel": "5 ATM (50 m)"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 137,
+      "sportLabel": "running"
+    },
+    {
+      "sportId": 201,
+      "sportLabel": "cyclisme"
+    },
+    {
+      "sportId": 305,
+      "sportLabel": "natation"
+    },
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "180",
+      "sportGroupLabel": "running"
+    },
+    {
+      "sportGroupId": "181",
+      "sportGroupLabel": "cyclisme"
+    },
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-multi-discipline-001",
+      "name": "Multisport"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-multi-activity-001",
+      "name": "Running"
+    },
+    {
+      "id": "demo-multi-activity-002",
+      "name": "Natation"
+    },
+    {
+      "id": "demo-multi-activity-003",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/montre-connectee-gps-multisport-kiprun-500-noir/900401/900401-noir",
+  "supermodelPath": "montre-connectee-gps-multisport-kiprun-500/_/R-p-900401",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900401",
+      "varianceCode": "demo-900401-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Montre connectée GPS multisport KIPRUN 500 noir",
+      "url": "p/montre-connectee-gps-multisport-kiprun-500-noir/900401/900401-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7101",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7101",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "composition": "Boîtier : 100.0% Polymère technique renforcé\nÉcran : 100.0% Verre minéral\nBracelet : 100.0% Silicone",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/montre-connectee/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/montre-connectee/face"
+              }
+            },
+            {
+              "url": "/images/products/montre-connectee/ecran.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "ecran",
+                "resource": "/images/products/montre-connectee/ecran"
+              }
+            },
+            {
+              "url": "/images/products/montre-connectee/bracelet.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "bracelet",
+                "resource": "/images/products/montre-connectee/bracelet"
+              }
+            },
+            {
+              "url": "/images/products/montre-connectee/capteur.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "capteur",
+                "resource": "/images/products/montre-connectee/capteur"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900401-u",
+          "skuCode": "900401-U",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 60,
+          "price": 149.99,
+          "priceWithoutTaxes": 124.99,
+          "promoPrice": 129.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZUNIQUE",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9002,
+              "label": "taille montre",
+              "sizeGroupItems": [
+                { "id": 90021, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.045
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Montre connectée GPS multisport KIPRUN 500 noir",
+          "gtins": ["3700000090401"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.51,
+    "count": 214,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-montre-connectee",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+
+  "productType": "wearable",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 149.99,
+    "priceMin": 149.99,
+    "priceMax": 149.99,
+    "promoPrice": 129.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "gps": "GPS + GLONASS + GALILEO (multi-constellation)",
+    "batteryLife": "Jusqu'à 14 jours (montre connectée), 24 h (GPS continu)",
+    "waterResistance": "5 ATM (50 m)",
+    "display": "Écran couleur transréflectif tactile 1,2 pouce",
+    "sensors": "Cardiofréquencemètre optique, altimètre barométrique, accéléromètre, boussole",
+    "sportProfiles": "Plus de 40 profils sportifs (course, vélo, natation, surf, fitness...)",
+    "connectivity": "Bluetooth, ANT+, Wi-Fi (synchronisation)",
+    "notifications": "Appels, SMS, notifications d'applications",
+    "compatibility": "iOS et Android",
+    "charging": "Câble de recharge magnétique fourni"
+  },
+  "materials": [
+    { "part": "Boîtier", "material": "Polymère technique renforcé fibre de verre", "percentage": 45 },
+    { "part": "Écran", "material": "Verre minéral", "percentage": 15 },
+    { "part": "Bracelet", "material": "Silicone", "percentage": 30 },
+    { "part": "Électronique", "material": "Cartes, batterie Li-ion, capteurs", "percentage": 10 }
+  ],
+  "dimensions": {
+    "length": 4.5,
+    "width": 4.5,
+    "height": 1.28,
+    "unit": "cm",
+    "braceletLength": "13 à 22 cm",
+    "note": "Boîtier 45 x 45 x 12,8 mm"
+  },
+  "weightSpec": {
+    "value": 45,
+    "unit": "g",
+    "note": "Avec bracelet silicone"
+  },
+  "relatedAccessories": [
+    { "name": "Lunettes de soleil sport", "supermodelId": "900402", "relation": "complément" },
+    { "name": "Chaussures de running", "supermodelId": "900501", "relation": "équipement" },
+    { "name": "Maillot de natation", "supermodelId": "900504", "relation": "équipement" }
+  ],
+  "sportSpecific": {
+    "activities": ["course à pied", "trail", "vélo", "natation", "surf", "marche", "fitness"],
+    "waterActivitySupport": "Oui — profils natation piscine/mer et surf avec suivi des sessions",
+    "recommendedWaterTemperature": null,
+    "gpsAccuracyNote": "Précision GPS optimale en extérieur dégagé ; le signal peut être atténué en interieur ou sous couvert dense.",
+    "usageTips": [
+      "Chargez complètement la montre avant une longue sortie GPS.",
+      "Activez le mode GPS haute précision pour les sorties de plus d'une heure.",
+      "Rincez la montre à l'eau douce après chaque session en mer.",
+      "Mettez à jour le firmware via l'application pour bénéficier des derniers profils sportifs."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple et rassurant",
+      "keyPoints": [
+        "Suivi simple de vos séances (distance, vitesse, durée)",
+        "GPS précis pour ne pas se perdre",
+        "Cardio au poignet pour connaître son rythme",
+        "Étanche : utilisable en natation et en mer",
+        "14 jours d'autonomie, recharge facile"
+      ],
+      "sampleDescription": "Vous voulez suivre vos séances de sport sans vous compliquer la vie ? Cette montre connectée enregistre votre distance, votre vitesse et votre fréquence cardiaque grâce à son GPS précis et son capteur au poignet. Elle est étanche, donc vous pouvez la garder pour nager ou surfer. Sa batterie tient environ deux semaines : vous la rechargez rarement."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté progression",
+      "keyPoints": [
+        "GPS multi-constellation pour un tracé fiable",
+        "Plus de 40 profils sportifs (course, vélo, natation, surf)",
+        "Altimètre barométrique pour le dénivelé",
+        "Autonomie 14 j / 24 h en GPS",
+        "Synchronisation et notifications smartphone"
+      ],
+      "sampleDescription": "Polyvalente, la KIPRUN 500 combine un GPS multi-constellation fiable, un cardiofréquencemètre optique et un altimètre barométrique pour suivre précisément dénivelé et allure. Avec plus de 40 profils sportifs dont la natation et le surf, elle couvre l'ensemble de votre pratique. Comptez jusqu'à 14 jours d'autonomie en usage connecté et 24 h en GPS continu."
+    },
+    "expert": {
+      "tone": "technique et factuel",
+      "keyPoints": [
+        "GPS + GLONASS + GALILEO",
+        "Cardio optique, altimètre barométrique, accéléromètre, boussole",
+        "Écran transréflectif 1,2\" toujours lisible au soleil",
+        "Étanchéité 5 ATM (50 m)",
+        "Bluetooth / ANT+ / Wi-Fi",
+        "Poids 45 g, boîtier 45 x 45 x 12,8 mm"
+      ],
+      "sampleDescription": "Montre GPS multisport KIPRUN 500 : réception GPS/GLONASS/GALILEO, cardio optique au poignet, altimètre barométrique, accéléromètre et boussole. Écran couleur transréflectif tactile 1,2\". Étanchéité 5 ATM (50 m), profils natation et surf. Connectivité Bluetooth/ANT+/Wi-Fi, autonomie 14 j (montre connectée) / 24 h (GPS continu). Boîtier 45 x 45 x 12,8 mm, 45 g. Recharge magnétique."
+    }
+  }
+}

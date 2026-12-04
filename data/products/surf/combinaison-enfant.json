@@ -1,0 +1,558 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900203",
+  "webLabel": "Combinaison de surf enfant shorty 2/2 mm",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Combinaisons de surf"],
+    ["Surf", "Combinaisons de surf", "Combinaisons enfant"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0005",
+    "surf-cat-0008"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Combinaisons de surf",
+    "Combinaisons enfant",
+    "Eau chaude",
+    "École de surf enfant"
+  ],
+  "commercialProductNature": {
+    "id": "913",
+    "label": "combinaison de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "textile de sport"
+  },
+  "productNatureGroupLevel2": {
+    "id": "513",
+    "label": "combinaisons nautiques"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "combinaison de surf",
+  "productNatureId": "91005",
+  "catchline": "Une combinaison shorty enfant légère et anti-UV, pensée pour les baignades et les premières vagues en eau chaude.",
+  "description": "Ce shorty enfant 2/2 mm en néoprène est conçu pour les activités aquatiques en eau chaude, au-dessus de 20°C. Léger et souple, il protège le corps du frottement et des coups de soleil grâce à sa protection UV UPF 50+. Les manches courtes et les jambes courtes laissent une grande liberté de mouvement pour nager et jouer dans les vagues, tandis que la fermeture dorsale (zip dos) rend l'enfilage rapide et facile, même pour les plus jeunes. Les coutures plates limitent les irritations et la couleur vive améliore la visibilité de l'enfant dans l'eau.",
+  "designedFor": "l'enfant débutant qui veut jouer dans les vagues et la baignade en eau chaude tout en étant protégé du soleil et du frottement.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "a1b2c3d4-0000-0000-0000-enfant00001",
+      "name": "Enfant"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7501",
+          "label": "bleu cyan",
+          "hexa": "#1CA6C9"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7502",
+          "label": "corail",
+          "hexa": "#F0644B"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "0.4 kg",
+  "maintenanceAdv": "Rincez le shorty à l'eau douce après chaque baignade pour retirer le sel, le sable et le chlore. Séchez-le à l'ombre, sans le laisser au soleil direct. N'utilisez ni sèche-linge ni javel, et rangez-le à plat pour préserver la souplesse du néoprène et la protection UV.",
+  "careInstructions": [
+    {
+      "id": "941",
+      "name": "Rincer à l'eau douce après chaque baignade ou session."
+    },
+    {
+      "id": "942",
+      "name": "Sécher à l'ombre à plat, loin du soleil direct."
+    },
+    {
+      "id": "943",
+      "name": "Ne pas utiliser de sèche-linge, d'eau de javel ni de solvant."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "20",
+      "careSymbolLabel": "Lavage à la main uniquement.",
+      "careSymbolPicto": "82514"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.35",
+    "production": "4.60",
+    "total": "5.40",
+    "transport": "0.30",
+    "use": "0.15"
+  },
+  "labTests": "Les combinaisons enfant Olaian sont testées en laboratoire (tenue de la protection UV UPF 50+, résistance au chlore et au sel, solidité des coutures, sécurité des fermetures) et en conditions réelles par nos équipes et nos écoles de surf partenaires. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "641",
+      "productBenefitLabel": "protection UV",
+      "productBenefitValue": "Protection anti-UV UPF 50+ pour couvrir la peau lors des baignades.",
+      "productBenefitPicto": "82740"
+    },
+    {
+      "productBenefitId": "642",
+      "productBenefitLabel": "sécurité",
+      "productBenefitValue": "Couleurs vives qui améliorent la visibilité de l'enfant dans l'eau.",
+      "productBenefitPicto": "82741"
+    },
+    {
+      "productBenefitId": "643",
+      "productBenefitLabel": "liberté de mouvement",
+      "productBenefitValue": "Shorty manches et jambes courtes pour nager et jouer sans contrainte.",
+      "productBenefitPicto": "82742"
+    },
+    {
+      "productBenefitId": "644",
+      "productBenefitLabel": "facilité d'enfilage",
+      "productBenefitValue": "Fermeture zip dos pour habiller l'enfant rapidement.",
+      "productBenefitPicto": "82743"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "SHORTY 2/2 MM POUR L'EAU CHAUDE",
+      "functionalityValue": "Léger et souple, ce shorty protège le corps du frottement avec la planche et des petits chocs dans l'eau. Il est adapté aux baignades et aux premières vagues lorsque l'eau dépasse 20°C. Les manches et jambes courtes laissent l'enfant bouger librement."
+    },
+    {
+      "functionalityTitle": "PROTECTION ANTI-UV UPF 50+",
+      "functionalityValue": "Le néoprène et sa finition offrent une protection anti-UV UPF 50+ sur les zones couvertes, un vrai plus pour les longues journées à la plage. Les couleurs vives améliorent la visibilité de l'enfant dans l'eau."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3346",
+      "structurationValueLabel": "néoprène 2 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "912",
+      "structurationTypeLabel": "épaisseur combinaison",
+      "structurationValueId": "9308",
+      "structurationValueLabel": "2/2 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "913",
+      "structurationTypeLabel": "fermeture combinaison",
+      "structurationValueId": "9309",
+      "structurationValueLabel": "zip dos"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-005",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-005",
+      "name": "Baignade et surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/combinaison-de-surf-enfant-shorty-22-mm-bleu-cyan/900203/900203-cyan",
+  "supermodelPath": "combinaison-de-surf-enfant-shorty-22-mm/_/R-p-900203",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 3,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900203",
+      "varianceCode": "demo-900203-col-cyan",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Combinaison de surf enfant shorty 2/2 mm bleu cyan",
+      "url": "p/combinaison-de-surf-enfant-shorty-22-mm-bleu-cyan/900203/900203-cyan",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "bleu cyan",
+          "colorHexa": "#1CA6C9"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "bleu cyan",
+          "colorHexa": "#1CA6C9"
+        }
+      ],
+      "composition": "Extérieur : 100.0% Néoprène\nDoublure : 100.0% Polyester\nAssemblage : 100.0% Fil nylon",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/combinaison-enfant/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/combinaison-enfant/face"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-enfant/dos.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "dos",
+                "resource": "/images/products/combinaison-enfant/dos"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-enfant/zip-dos.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "zip-dos",
+                "resource": "/images/products/combinaison-enfant/zip-dos"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-enfant/coutures.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "coutures",
+                "resource": "/images/products/combinaison-enfant/coutures"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900203-46",
+          "skuCode": "900203-46",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 40,
+          "price": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "4-6 ans",
+          "sizeGridId": "ZSURF5",
+          "sizeValueLabel": "4-6 ans",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9005,
+              "label": "taille combinaison enfant",
+              "sizeGroupItems": [
+                { "id": 90051, "label": "4-6 ans", "order": 100 },
+                { "id": 90052, "label": "8-10 ans", "order": 200 },
+                { "id": 90053, "label": "12-14 ans", "order": 300 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.3
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf enfant shorty 2/2 mm bleu cyan 4-6 ans",
+          "gtins": ["3700000090411"]
+        },
+        {
+          "skuId": "demo-sku-900203-810",
+          "skuCode": "900203-810",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 55,
+          "price": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "promoPrice": 49.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "8-10 ans",
+          "sizeGridId": "ZSURF5",
+          "sizeValueLabel": "8-10 ans",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9005,
+              "label": "taille combinaison enfant",
+              "sizeGroupItems": [
+                { "id": 90051, "label": "4-6 ans", "order": 100 },
+                { "id": 90052, "label": "8-10 ans", "order": 200 },
+                { "id": 90053, "label": "12-14 ans", "order": 300 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.4
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf enfant shorty 2/2 mm bleu cyan 8-10 ans",
+          "gtins": ["3700000090412"]
+        },
+        {
+          "skuId": "demo-sku-900203-1214",
+          "skuCode": "900203-1214",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 33,
+          "price": 59.99,
+          "priceWithoutTaxes": 49.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "12-14 ans",
+          "sizeGridId": "ZSURF5",
+          "sizeValueLabel": "12-14 ans",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9005,
+              "label": "taille combinaison enfant",
+              "sizeGroupItems": [
+                { "id": 90051, "label": "4-6 ans", "order": 100 },
+                { "id": 90052, "label": "8-10 ans", "order": 200 },
+                { "id": 90053, "label": "12-14 ans", "order": 300 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.5
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf enfant shorty 2/2 mm bleu cyan 12-14 ans",
+          "gtins": ["3700000090413"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.63,
+    "count": 142,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-combinaison-enfant",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "technical",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 59.99,
+    "priceMin": 59.99,
+    "priceMax": 59.99,
+    "promoPrice": 49.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "thickness": "2/2 mm",
+    "wetsuitType": "Shorty enfant, manches courtes et jambes courtes",
+    "recommendedWaterTemperature": "> 20°C (eau chaude)",
+    "closure": "zip dos",
+    "uvProtection": "UPF 50+ sur les zones couvertes",
+    "neoprene": "néoprène 2 mm",
+    "lining": "doublure polyester douce au contact de la peau",
+    "seams": "coutures plates limitant les irritations",
+    "thermalProtection": "protection thermique légère, adaptée aux baignades en eau chaude",
+    "visibility": "couleurs vives pour une meilleure visibilité de l'enfant dans l'eau"
+  },
+  "materials": [
+    { "part": "Extérieur", "material": "Néoprène", "percentage": 70 },
+    { "part": "Doublure", "material": "Polyester", "percentage": 22 },
+    { "part": "Assemblage", "material": "Fil nylon", "percentage": 8 }
+  ],
+  "dimensions": {
+    "unit": "cm",
+    "note": "Dimensions variables selon la taille ; la taille 8-10 ans mesure environ 60 cm de longueur de dos et 32 cm de tour de poitrine à plat."
+  },
+  "weightSpec": {
+    "value": 0.4,
+    "unit": "kg",
+    "note": "Poids moyen toutes tailles confondues (0,3 à 0,5 kg selon la taille)"
+  },
+  "relatedAccessories": [
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "équipement" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection" },
+    { "name": "Casque / protection nautique", "supermodelId": "900404", "relation": "sécurité" },
+    { "name": "Poncho de surf", "supermodelId": "900304", "relation": "confort" }
+  ],
+  "surfing": {
+    "surfType": ["combinaison de surf", "shorty enfant"],
+    "surferLevel": "débutant",
+    "usageConditions": "Eau chaude, baignade et premières vagues en été. Idéal pour les enfants qui restent longtemps dans l'eau ou qui fréquentent un club de surf.",
+    "recommendedWaterTemperature": "> 20°C",
+    "uvProtection": "Protection anti-UV UPF 50+ sur les zones couvertes : limite les coups de soleil pendant les baignades. Complétez avec une crème solaire sur le visage, le cou, les mains et les pieds.",
+    "saltWaterResistance": "Oui — néoprène et coutures plates résistant à l'eau salée et au chlore.",
+    "durability": "Durée de vie estimée : 1 à 2 saisons d'utilisation régulière en été. Le néoprène 2 mm reste souple et protège le corps du frottement avec la planche.",
+    "safetyTips": [
+      "Ne jamais laisser un enfant seul dans l'eau : la surveillance permanente d'un adulte est indispensable.",
+      "La combinaison ne remplace pas un dispositif de flottaison : adaptez la surveillance et l'équipement au niveau de l'enfant.",
+      "Privilégiez les zones de baignade surveillée et respectez les consignes des maîtres-nageurs.",
+      "Protégez les zones non couvertes (visage, cou, mains) avec une crème solaire résistante à l'eau."
+    ],
+    "usageTips": [
+      "Enfilez le shorty en fermant le zip dans le dos pour faciliter l'habillage.",
+      "Rincez à l'eau douce après la baignade pour retirer le sel, le sable et le chlore.",
+      "Séchez à l'ombre et rangez à plat pour préserver la protection UV et la souplesse.",
+      "Faites porter un lycra anti-UV ou de la crème solaire sur les zones découvertes lors des longues expositions."
+    ],
+    "recommendedEquipment": [
+      "Planche de surf mousse adaptée à la taille de l'enfant",
+      "Crème solaire nautique résistante à l'eau",
+      "Casque de protection nautique pour les premières sessions",
+      "Poncho de surf pour se changer après la baignade"
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté protection",
+      "keyPoints": [
+        "Protection anti-UV UPF 50+ pour les baignades",
+        "Léger et souple : l'enfant nage et joue librement",
+        "Fermeture zip dans le dos, facile à enfiler",
+        "Couleurs vives pour mieux repérer l'enfant dans l'eau",
+        "Idéal pour une eau au-dessus de 20°C"
+      ],
+      "sampleDescription": "Pour les journées de plage et les premières vagues, ce shorty enfant est léger et facile à enfiler grâce à sa fermeture dans le dos. Il protège du soleil (UPF 50+) sur les zones couvertes et limite le frottement avec la planche. Ses couleurs vives aident à repérer votre enfant dans l'eau. Parfait quand l'eau dépasse 20°C."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté protection et confort",
+      "keyPoints": [
+        "Shorty 2/2 mm, manches et jambes courtes",
+        "Protection anti-UV UPF 50+",
+        "Fermeture zip dos et coutures plates",
+        "Très léger : de 0,3 à 0,5 kg selon la taille",
+        "Eau recommandée : au-dessus de 20°C"
+      ],
+      "sampleDescription": "Le shorty enfant Olaian 2/2 mm est pensé pour l'eau chaude (plus de 20°C). Léger et souple, il laisse l'enfant nager et jouer librement grâce à ses manches et jambes courtes. Il offre une protection anti-UV UPF 50+ sur les zones couvertes, une fermeture zip dans le dos pour un habillage rapide et des coutures plates qui limitent les irritations. Disponible de 4-6 ans à 12-14 ans."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Épaisseur 2/2 mm, shorty manches et jambes courtes",
+        "Néoprène 2 mm, doublure polyester",
+        "Fermeture zip dos, coutures plates",
+        "Protection anti-UV UPF 50+",
+        "Tailles 4-6, 8-10 et 12-14 ans, poids 0,3 à 0,5 kg"
+      ],
+      "sampleDescription": "Shorty enfant Olaian 2/2 mm. Manches et jambes courtes, néoprène 2 mm, doublure polyester. Fermeture zip dans le dos, coutures plates. Protection anti-UV UPF 50+ sur les zones couvertes. Tailles 4-6 ans, 8-10 ans et 12-14 ans, poids de 0,3 à 0,5 kg. Température d'eau recommandée : supérieure à 20°C. Surveillance d'un adulte indispensable."
+    }
+  }
+}

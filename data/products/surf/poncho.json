@@ -1,0 +1,537 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900304",
+  "webLabel": "Poncho de surf en microfibre",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Textiles de surf"],
+    ["Surf", "Textiles de surf", "Ponchos et serviettes"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0015",
+    "surf-cat-0016"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Textiles de surf",
+    "Ponchos et serviettes",
+    "Après-session",
+    "Se changer"
+  ],
+  "commercialProductNature": {
+    "id": "914",
+    "label": "poncho de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "textile"
+  },
+  "productNatureGroupLevel2": {
+    "id": "515",
+    "label": "textiles de surf"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "TEXTILE",
+  "natureLabel": "poncho de surf",
+  "productNatureId": "91005",
+  "catchline": "Se changer rapidement et au chaud après la session, sans se déshabiller dehors sous le vent.",
+  "description": "Le poncho de surf en microfibre éponge permet de se changer debout, à l'abri des regards, directement sur le parking ou la plage. Sa coupe ample, avec capuche, laisse passer les bras et descend jusqu'aux genoux pour se sécher et enfiler ses vêtements à l'abri du vent. La microfibre éponge absorbe l'eau tout en séchant beaucoup plus vite qu'une serviette classique. Léger et peu encombrant, il se glisse dans le sac de planche et se garde au chaud entre deux sessions.",
+  "designedFor": "le surfeur qui veut se changer confortablement et se sécher vite après chaque session, en toute discrétion.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    },
+    {
+      "id": "a1b2c3d4-0000-0000-0000-enfant00001",
+      "name": "Enfant"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7501",
+          "label": "bleu océan",
+          "hexa": "#1E5AA8"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7502",
+          "label": "gris chiné",
+          "hexa": "#8A8D91"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7503",
+          "label": "corail",
+          "hexa": "#E8735A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "0.68 kg",
+  "maintenanceAdv": "Lavez le poncho en machine à 30 degrés avec des couleurs similaires. Évitez l'adoucissant, qui réduit la capacité d'absorption de la microfibre. Séchez-le à l'air libre ou en sèche-linge à basse température : il sèche très vite. Ne pas repasser.",
+  "careInstructions": [
+    {
+      "id": "951",
+      "name": "Laver en machine à 30°C, programme normal."
+    },
+    {
+      "id": "952",
+      "name": "Ne pas utiliser d'adoucissant pour préserver l'absorption."
+    },
+    {
+      "id": "953",
+      "name": "Sécher à l'air libre ou en sèche-linge basse température."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "16",
+      "careSymbolLabel": "Séchage en sèche-linge à basse température (60°C max).",
+      "careSymbolPicto": "82504"
+    },
+    {
+      "careSymbolId": "17",
+      "careSymbolLabel": "Température maximale de lavage de 30°C. Traitement normal.",
+      "careSymbolPicto": "82523"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.15",
+    "production": "6.40",
+    "total": "7.20",
+    "transport": "0.45",
+    "use": "0.20"
+  },
+  "labTests": "La microfibre éponge est testée en laboratoire sur sa capacité d'absorption, sa vitesse de séchage et sa tenue au lavage (résistance du tissu et de la couleur après cycles). Les coutures et la capuche sont soumises à des essais de traction. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "641",
+      "productBenefitLabel": "absorption",
+      "productBenefitValue": "La microfibre éponge absorbe l'eau efficacement pour vous sécher vite après la session.",
+      "productBenefitPicto": "82750"
+    },
+    {
+      "productBenefitId": "642",
+      "productBenefitLabel": "séchage rapide",
+      "productBenefitValue": "Sèche nettement plus vite qu'une serviette classique, même à l'air libre.",
+      "productBenefitPicto": "82751"
+    },
+    {
+      "productBenefitId": "643",
+      "productBenefitLabel": "discrétion",
+      "productBenefitValue": "Coupe ample avec capuche : se changer debout sans se déshabiller à découvert.",
+      "productBenefitPicto": "82752"
+    },
+    {
+      "productBenefitId": "644",
+      "productBenefitLabel": "confort thermique",
+      "productBenefitValue": "Tissu épais qui coupe le vent et garde la chaleur au sortir de l'eau.",
+      "productBenefitPicto": "82753"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "SE CHANGER DEBOUT, EN TOUTE DISCRETION",
+      "functionalityValue": "Sa coupe ample et sa capuche vous permettent de passer les bras sous le poncho pour retirer la combinaison et enfiler des vêtements secs, sans vous exposer au vent ni aux regards."
+    },
+    {
+      "functionalityTitle": "MICROFIBRE QUI ABSORBE ET SECHE VITE",
+      "functionalityValue": "La microfibre éponge retient l'eau et la restitue au lavage tout en séchant bien plus vite qu'une serviette classique. Résultat : un poncho près du corps en quelques minutes et prêt à resservir le lendemain."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3348",
+      "structurationValueLabel": "microfibre"
+    },
+    {
+      "structurationValueStructurationTypeId": "932",
+      "structurationTypeLabel": "type de vêtement",
+      "structurationValueId": "9330",
+      "structurationValueLabel": "poncho avec capuche"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    },
+    {
+      "sportId": 513,
+      "sportLabel": "bodyboard"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-poncho",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-poncho",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/poncho-de-surf-en-microfibre-bleu-ocean/900304/900304-bleu",
+  "supermodelPath": "poncho-de-surf-en-microfibre/_/R-p-900304",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900304",
+      "varianceCode": "demo-900304-col-bleu",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Poncho de surf en microfibre bleu océan",
+      "url": "p/poncho-de-surf-en-microfibre-bleu-ocean/900304/900304-bleu",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "bleu océan",
+          "colorHexa": "#1E5AA8"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "bleu océan",
+          "colorHexa": "#1E5AA8"
+        }
+      ],
+      "composition": "Tissu principal : 88.0% Polyester\nTissu principal : 12.0% Polyamide",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/poncho/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/poncho/face"
+              }
+            },
+            {
+              "url": "/images/products/poncho/capuche.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "capuche",
+                "resource": "/images/products/poncho/capuche"
+              }
+            },
+            {
+              "url": "/images/products/poncho/portee.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "portee",
+                "resource": "/images/products/poncho/portee"
+              }
+            },
+            {
+              "url": "/images/products/poncho/microfibre.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "microfibre",
+                "resource": "/images/products/poncho/microfibre"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900304-sm",
+          "skuCode": "900304-SM",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 73,
+          "price": 34.99,
+          "priceWithoutTaxes": 29.16,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "S/M",
+          "sizeGridId": "ZPONCH1",
+          "sizeValueLabel": "S/M",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9013,
+              "label": "taille du poncho",
+              "sizeGroupItems": [
+                { "id": 90131, "label": "S/M", "order": 100 },
+                { "id": 90132, "label": "L/XL", "order": 200 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.60
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Poncho de surf en microfibre bleu océan S/M",
+          "gtins": ["3700000090305"]
+        },
+        {
+          "skuId": "demo-sku-900304-lxl",
+          "skuCode": "900304-LXL",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 61,
+          "price": 34.99,
+          "priceWithoutTaxes": 29.16,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "L/XL",
+          "sizeGridId": "ZPONCH1",
+          "sizeValueLabel": "L/XL",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9013,
+              "label": "taille du poncho",
+              "sizeGroupItems": [
+                { "id": 90131, "label": "S/M", "order": 100 },
+                { "id": 90132, "label": "L/XL", "order": 200 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.68
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Poncho de surf en microfibre bleu océan L/XL",
+          "gtins": ["3700000090306"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.57,
+    "count": 262,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-poncho-surf",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "simple",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 34.99,
+    "priceMin": 34.99,
+    "priceMax": 34.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "material": "Microfibre éponge (polyester/polyamide)",
+    "absorption": "Absorbe efficacement l'eau de la combinaison et de la peau",
+    "quickDry": "Séchage rapide, environ 2 heures à l'air libre",
+    "size": "S/M et L/XL, coupe ample jusqu'aux genoux",
+    "hood": "Oui — capuche intégrée",
+    "weight": "0,60 kg (S/M) / 0,68 kg (L/XL)",
+    "finish": "Ouverture pour les bras et bas de poncho légèrement évasé"
+  },
+  "materials": [
+    { "part": "Tissu principal", "material": "Polyester", "percentage": 88 },
+    { "part": "Tissu principal", "material": "Polyamide", "percentage": 12 }
+  ],
+  "dimensions": {
+    "length": 110,
+    "width": 90,
+    "unit": "cm",
+    "note": "Dimensions de la taille L/XL, capuche incluse"
+  },
+  "weightSpec": {
+    "value": 0.68,
+    "unit": "kg",
+    "note": "Taille L/XL, soit 0,60 kg en S/M"
+  },
+  "relatedAccessories": [
+    { "name": "Combinaison de surf homme", "supermodelId": "900201", "relation": "équipement" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection" },
+    { "name": "Sac de transport pour planche de surf", "supermodelId": "900305", "relation": "transport" },
+    { "name": "Leash de surf 7 mm", "supermodelId": "900301", "relation": "complément" }
+  ],
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple et rassurant",
+      "keyPoints": [
+        "Se changer debout après la session, à l'abri du vent",
+        "Capuche et coupe ample pour se protéger des regards",
+        "Microfibre éponge qui absorbe et sèche vite",
+        "Taille S/M ou L/XL",
+        "Lavable en machine à 30°C"
+      ],
+      "sampleDescription": "Après le surf, le poncho vous permet de vous changer debout et au chaud, sans être exposé au vent ni aux regards. Sa capuche et sa coupe ample vous couvrent pendant que vous retirez la combinaison. La microfibre éponge vous sèche vite et sèche elle-même rapidement. Choisissez la taille S/M ou L/XL et lavez-le en machine à 30 degrés."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté usage et durabilité",
+      "keyPoints": [
+        "Coupe ample avec capuche jusqu'aux genoux",
+        "Microfibre qui absorbe et sèche plus vite qu'une serviette",
+        "Passage des bras pour se changer discrètement",
+        "Lavage 30°C sans adoucissant pour garder l'absorption",
+        "Séchage rapide à l'air libre ou en machine basse température"
+      ],
+      "sampleDescription": "Ce poncho combine une coupe ample avec capuche et une microfibre éponge absorbante qui sèche bien plus vite qu'une serviette classique. Vous retirez la combinaison à couvert, puis le poncho vous sèche rapidement. Pour préserver l'absorption, lavez à 30 degrés sans adoucissant et séchez à l'air libre ou à basse température."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "88% polyester / 12% polyamide (microfibre éponge)",
+        "Tailles S/M et L/XL, longueur du L/XL 110 cm",
+        "Capuche intégrée, ouverture pour les bras",
+        "Poids 0,60 kg (S/M) / 0,68 kg (L/XL)",
+        "Lavage 30°C, séchage basse température, ne pas repasser"
+      ],
+      "sampleDescription": "Poncho de surf Olaian, microfibre éponge 88% polyester / 12% polyamide. Tailles S/M et L/XL, longueur 110 cm en L/XL pour une coupe ample jusqu'aux genoux. Capuche intégrée, ouverture pour les bras. Poids 0,60 kg (S/M) et 0,68 kg (L/XL). Entretien : lavage machine 30°C, séchage basse température (60°C max), ne pas repasser. Éviter l'adoucissant pour préserver l'absorption."
+    }
+  },
+  "surfing": {
+    "surfType": ["tous"],
+    "surferLevel": "tous niveaux",
+    "usageConditions": "Usage post-session : se changer et se sécher au sortir de l'eau, par tous les temps et sur tous les spots.",
+    "recommendedWaterTemperature": "Toutes températures — le poncho sert surtout au sortir de l'eau, notamment par temps frais et venteux.",
+    "uvProtection": "Usage de couverture au sortir de l'eau ; ne remplace pas une protection solaire.",
+    "saltWaterResistance": "Oui — matière prévue pour un contact répété avec l'eau salée et le sable.",
+    "durability": "Bonne tenue au lavage si l'on évite l'adoucissant. La microfibre conserve son absorption dans le temps ; un rinçage régulier suffit.",
+    "safetyTips": [
+      "Se changer à l'abri du vent pour éviter d'attraper froid après la session.",
+      "Poser ses affaires sèches sous le poncho avant de retirer la combinaison.",
+      "Ne pas s'installer trop près de l'eau pendant la manipulation.",
+      "Rincer le poncho après un contact prolongé avec le sable."
+    ],
+    "usageTips": [
+      "Enfiler le poncho par la tête avant d'ouvrir la combinaison.",
+      "Utiliser la capuche pour se couvrir pendant qu'on se sèche.",
+      "Sécher le poncho déplié à l'air libre plutôt qu'en boule.",
+      "Laver à 30°C sans adoucissant pour garder la capacité d'absorption."
+    ],
+    "recommendedEquipment": [
+      "Combinaison de surf adaptée à la température de l'eau",
+      "Planche de surf et leash",
+      "Sac de transport pour la planche et les affaires",
+      "Crème solaire résistante à l'eau"
+    ]
+  }
+}

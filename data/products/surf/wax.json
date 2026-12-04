@@ -1,0 +1,450 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900303",
+  "webLabel": "Wax de surf tempéré",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Accessoires de surf"],
+    ["Surf", "Accessoires de surf", "Entretien de la planche"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0013",
+    "surf-cat-0014"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Accessoires de surf",
+    "Entretien de la planche",
+    "Wax de surf",
+    "Grip du deck"
+  ],
+  "commercialProductNature": {
+    "id": "913",
+    "label": "wax de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "131",
+    "label": "entretien"
+  },
+  "productNatureGroupLevel2": {
+    "id": "514",
+    "label": "entretien du matériel de surf"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "ENTRETIEN",
+  "natureLabel": "wax de surf",
+  "productNatureId": "91004",
+  "catchline": "Le pain de wax qui rend le deck de votre planche adhérent dans les eaux tempérées, pour des appuis sûrs à chaque session.",
+  "description": "Le wax est un pain de paraffine que l'on frotte sur le deck de la planche pour créer une surface adhérente : vos pieds ne glissent plus au take-off ni dans les virages. Cette version tempérée est formulée pour les eaux entre 18 et 24 degrés, où le wax trop dur ou trop mou tient mal. Le pain de 85 g se frotte en fine pellicule, puis se retaille avec un peigne pour redessiner la rugosité. Il s'utilise sur toutes les planches en polyester comme en résine époxy, et se retire à l'aide d'un dissolvant ou en grattant à plat.",
+  "designedFor": "le surfeur qui pratique dans des eaux tempérées et veut garder des appuis sûrs sur sa planche.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7401",
+          "label": "blanc",
+          "hexa": "#F4F2EA"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "1",
+  "communicationWeight": "0.085 kg",
+  "maintenanceAdv": "Le wax est un consommable : au fil des sessions, il s'use et se charge de sable. Retirez-le une à deux fois par saison avec un dissolvant adapté, puis laissez sécher le deck avant de remettre une nouvelle couche. Conservez le pain à l'abri de la chaleur pour éviter qu'il ne fonde.",
+  "careInstructions": [
+    {
+      "id": "941",
+      "name": "Conserver à l'abri de la chaleur et du soleil direct."
+    },
+    {
+      "id": "942",
+      "name": "Retirer l'ancien wax au dissolvant avant d'en remettre."
+    },
+    {
+      "id": "943",
+      "name": "Appliquer en fine couche et entretenir avec le peigne."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.02",
+    "production": "0.60",
+    "total": "0.75",
+    "transport": "0.10",
+    "use": "0.03"
+  },
+  "labTests": "La formule tempérée est testée en laboratoire sur la tenue de la pellicule dans une plage d'eau de 18 à 24 degrés, sur la dureté du pain selon la température et sur la facilité de grattage au peigne. Des tests en conditions réelles sont réalisés sur le terrain. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "631",
+      "productBenefitLabel": "adhérence",
+      "productBenefitValue": "Formule tempérée qui garde de la rugosité dans les eaux entre 18 et 24 degrés.",
+      "productBenefitPicto": "82740"
+    },
+    {
+      "productBenefitId": "632",
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Compatible avec toutes les planches, polyester comme résine époxy.",
+      "productBenefitPicto": "82741"
+    },
+    {
+      "productBenefitId": "633",
+      "productBenefitLabel": "facilité d'application",
+      "productBenefitValue": "Le pain se frotte en fine couche et se retaille facilement au peigne.",
+      "productBenefitPicto": "82742"
+    },
+    {
+      "productBenefitId": "634",
+      "productBenefitLabel": "format",
+      "productBenefitValue": "Pain compact de 85 g, glissé dans la poche ou dans le sac de planche.",
+      "productBenefitPicto": "82743"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "UNE FORMULE ADAPTEE A L'EAU TEMPEREE",
+      "functionalityValue": "Le wax trop dur ne colle pas dans une eau douce, le wax trop mou fond et devient glissant. Cette version tempérée est calibrée pour une eau entre 18 et 24 degrés : elle crée la bonne rugosité pour garder de l'appui."
+    },
+    {
+      "functionalityTitle": "UN DECK ADHERENT, ENTRETENU AU PEIGNE",
+      "functionalityValue": "Le wax se frotte en fine pellicule sur le deck. Une fois la surface marquée, on repasse le peigne pour redessiner des stries régulières qui évacuent l'eau et redonnent de l'accroche sous les pieds."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3346",
+      "structurationValueLabel": "paraffine"
+    },
+    {
+      "structurationValueStructurationTypeId": "931",
+      "structurationTypeLabel": "type de wax",
+      "structurationValueId": "9320",
+      "structurationValueLabel": "tempéré (eau 18-24°C)"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-wax",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-wax",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/wax-de-surf-tempere-blanc/900303/900303-blanc",
+  "supermodelPath": "wax-de-surf-tempere/_/R-p-900303",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900303",
+      "varianceCode": "demo-900303-col-blanc",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Wax de surf tempéré blanc",
+      "url": "p/wax-de-surf-tempere-blanc/900303/900303-blanc",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "blanc",
+          "colorHexa": "#F4F2EA"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "blanc",
+          "colorHexa": "#F4F2EA"
+        }
+      ],
+      "composition": "Paraffine : 90.0% Cire de paraffine\nAdditifs : 10.0% Cires et agents de tenue",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/wax/pain.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "pain",
+                "resource": "/images/products/wax/pain"
+              }
+            },
+            {
+              "url": "/images/products/wax/ouverture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "ouverture",
+                "resource": "/images/products/wax/ouverture"
+              }
+            },
+            {
+              "url": "/images/products/wax/application.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "application",
+                "resource": "/images/products/wax/application"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900303-u",
+          "skuCode": "900303-U",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 120,
+          "price": 4.99,
+          "priceWithoutTaxes": 4.16,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZUNIQUE",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9012,
+              "label": "taille du pain",
+              "sizeGroupItems": [
+                { "id": 90121, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.085
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Wax de surf tempéré blanc taille unique",
+          "gtins": ["3700000090304"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.28,
+    "count": 405,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-wax-surf",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "simple",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": false,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 4.99,
+    "priceMin": 4.99,
+    "priceMax": 4.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "waxType": "Wax tempéré (base paraffine)",
+    "waterTemperatureRange": "18 à 24 °C",
+    "weight": "85 g le pain",
+    "compatibility": "Toutes planches (polyester et résine époxy)",
+    "fragrance": "Notes de coco et de monoï",
+    "color": "Blanc naturel",
+    "application": "Frotter en fine couche puis entretenir au peigne",
+    "removal": "Dissolvant de wax ou grattage à plat"
+  },
+  "materials": [
+    { "part": "Base", "material": "Cire de paraffine", "percentage": 90 },
+    { "part": "Additifs", "material": "Cires et agents de tenue", "percentage": 10 }
+  ],
+  "dimensions": {
+    "length": 11,
+    "width": 7,
+    "height": 2.5,
+    "unit": "cm",
+    "note": "Format du pain de wax de 85 g"
+  },
+  "weightSpec": {
+    "value": 0.085,
+    "unit": "kg",
+    "note": "Pain de 85 g"
+  },
+  "relatedAccessories": [
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "indispensable" },
+    { "name": "Leash de surf 7 mm", "supermodelId": "900301", "relation": "complément" },
+    { "name": "Ailerons de surf thruster", "supermodelId": "900302", "relation": "complément" },
+    { "name": "Sac de transport pour planche de surf", "supermodelId": "900305", "relation": "transport" }
+  ],
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple et concret",
+      "keyPoints": [
+        "Rend le dessus de la planche adhérent",
+        "Formule tempérée pour une eau entre 18 et 24 degrés",
+        "S'utilise sur toutes les planches",
+        "Petit pain de 85 g facile à transporter",
+        "À retirer au dissolvant avant d'en remettre"
+      ],
+      "sampleDescription": "Sans wax, le dessus de votre planche est glissant et vous risquez de glisser au moment de vous lever. Ce pain de wax se frotte sur le deck pour créer une surface qui accroche sous les pieds. Prenez la version tempérée si vous surfez dans une eau entre 18 et 24 degrés. Il fonctionne sur toutes les planches et tient dans une poche."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté choix et entretien",
+      "keyPoints": [
+        "Formule calibrée pour 18-24 °C : ni trop dure, ni trop molle",
+        "Application en fine pellicule puis entretien au peigne",
+        "Compatible polyester et résine époxy",
+        "Se retire au dissolvant pour repartir sur une base propre",
+        "Notes de coco et de monoï"
+      ],
+      "sampleDescription": "Le bon wax dépend de la température de l'eau : cette version tempérée est formulée pour une eau entre 18 et 24 degrés. Une fois frottée en fine couche, on redessine des stries au peigne pour rester adhérent session après session. Elle convient aux planches en polyester comme en résine époxy. Retirez-la au dissolvant une à deux fois par saison."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Base paraffine, plage de tenue 18-24 °C",
+        "Pain de 85 g",
+        "Application : fine couche, entretien au peigne",
+        "Compatible tous decks (polyester, époxy)",
+        "Retrait au dissolvant ou grattage à plat"
+      ],
+      "sampleDescription": "Wax Olaian tempéré, base paraffine formulée pour une plage d'eau de 18 à 24 °C. Pain de 85 g, application en fine couche puis entretien des stries au peigne. Compatible decks polyester et résine époxy. Retrait au dissolvant de wax ou par grattage à plat avant réapplication. À stocker à l'abri de la chaleur."
+    }
+  },
+  "surfing": {
+    "surfType": ["shortboard", "funboard", "longboard", "planche d'école"],
+    "surferLevel": "tous niveaux",
+    "usageConditions": "Produit consommable d'entretien, à appliquer sur des eaux entre 18 et 24 degrés. Convient à toutes les planches et à tous les niveaux.",
+    "recommendedWaterTemperature": "18 à 24 °C (wax tempéré)",
+    "uvProtection": "Sans objet — produit d'entretien appliqué sur le deck.",
+    "saltWaterResistance": "Oui — formule prévue pour un usage répété en eau salée.",
+    "durability": "Consommable : la couche s'use et se charge de sable. Prévoir un retrait complet une à deux fois par saison, un pain dure plusieurs mois selon la fréquence de pratique.",
+    "safetyTips": [
+      "Appliquer le wax sur une planche propre et sèche pour qu'il tienne.",
+      "Ne pas laisser le pain au soleil, il fond et devient inutilisable.",
+      "Retirer l'ancien wax dans un endroit aéré, de préférence dehors.",
+      "Ne pas appliquer de wax sur une planche mouillée."
+    ],
+    "usageTips": [
+      "Frotter le pain sur le deck en mouvements croisés.",
+      "Redessiner les stries au peigne dès que la surface devient lisse.",
+      "Nettoyer le deck au dissolvant avant de remettre une couche.",
+      "Choisir la gamme de wax selon la température réelle de l'eau du spot."
+    ],
+    "recommendedEquipment": [
+      "Planche de surf (toutes marques)",
+      "Peigne à wax pour entretenir la surface",
+      "Dissolvant de wax pour le retrait complet",
+      "Leash de surf pour la sécurité"
+    ]
+  }
+}

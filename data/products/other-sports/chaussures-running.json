@@ -1,0 +1,650 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900501",
+  "webLabel": "Chaussures de running route homme et femme KALENJI",
+  "brandId": "2601",
+  "brandLabel": "KALENJI",
+  "brandLogoId": "102001",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b102001/k$demo-kalenji-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/kalenji",
+  "mainParentCategory": "running-0001-category-demo",
+  "categoriesNames": [
+    ["Running"],
+    ["Running", "Chaussures de running"],
+    ["Running", "Chaussures de running", "Chaussures de running route"]
+  ],
+  "categories": [
+    "run-cat-0001",
+    "run-cat-0002",
+    "run-cat-0003"
+  ],
+  "categoryLocationTriggers": [
+    "Running",
+    "Chaussures de running",
+    "Chaussures de running route",
+    "Course à pied",
+    "Jogging"
+  ],
+  "commercialProductNature": {
+    "id": "970",
+    "label": "chaussure de running"
+  },
+  "productNatureGroupLevel1": {
+    "id": "128",
+    "label": "chaussure"
+  },
+  "productNatureGroupLevel2": {
+    "id": "515",
+    "label": "chaussures de sport"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "chaussure de running route",
+  "productNatureId": "91501",
+  "catchline": "Une chaussure de running route polyvalente avec un amorti en mousse EVA confortable, pensée pour vos sorties régulières sur bitume.",
+  "description": "Ces chaussures de running sont conçues pour la course à pied sur route, à un rythme régulier. Leur semelle intermédiaire en mousse EVA absorbe les chocs à chaque foulée et offre un amorti confortable qui limite la fatigue sur les distances courtes à moyennes. Le drop de 9 mm encourage une foulée fluide, que vous soyez attaque talon ou médio-pied. La tige respirante en mesh laisse passer l'air et évacue l'humidité, tandis que la semelle extérieure en caoutchouc assure l'accroche sur bitume sec ou humide.",
+  "designedFor": "le coureur sur route qui s'entraîne régulièrement et recherche une chaussure amortissante, confortable et polyvalente pour ses sorties de 5 à 15 km.",
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7501",
+          "label": "noir gris",
+          "hexa": "#2B2B2B"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7502",
+          "label": "bleu blanc",
+          "hexa": "#2A4C8F"
+        }
+      ]
+    },
+    {
+      "channels": ["WEB"],
+      "values": [
+        {
+          "id": "7503",
+          "label": "gris fluo",
+          "hexa": "#8E9AA6"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "280 g",
+  "maintenanceAdv": "Retirez la semelle intérieure et les lacets, puis lavez les chaussures à la main dans une bassine d'eau tiède savonneuse avec une brosse douce. N'utilisez ni machine à laver ni sèche-linge, et évitez de les faire tremper trop longtemps. Faites-les sécher à l'air libre, à l'ombre, bourrées de papier journal pour absorber l'humidité.",
+  "careInstructions": [
+    {
+      "id": "951",
+      "name": "Nettoyer à la main avec une brosse douce et de l'eau savonneuse."
+    },
+    {
+      "id": "952",
+      "name": "Retirer la semelle intérieure pour le lavage."
+    },
+    {
+      "id": "953",
+      "name": "Sécher à l'air libre, à l'ombre, sans sèche-linge."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "17",
+      "careSymbolLabel": "Température maximale de lavage de 40°C. Traitement normal.",
+      "careSymbolPicto": "82523"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "16",
+      "careSymbolLabel": "Séchage en sèche-linge à basse température (60°C max).",
+      "careSymbolPicto": "82504"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.45",
+    "production": "12.60",
+    "total": "14.10",
+    "transport": "0.85",
+    "use": "0.20"
+  },
+  "labTests": "Nos chaussures KALENJI sont testées en laboratoire sur banc d'essai (amorti, résistance à l'abrasion de la semelle, retour d'énergie) et en conditions réelles par des coureurs de tous niveaux sur route et bitume humide. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "741",
+      "productBenefitLabel": "amorti",
+      "productBenefitValue": "Semelle intermédiaire en mousse EVA qui absorbe les chocs à chaque foulée.",
+      "productBenefitPicto": "82750"
+    },
+    {
+      "productBenefitId": "742",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Tige en mesh respirant et semelle intérieure moelleuse pour un bon maintien du pied.",
+      "productBenefitPicto": "82751"
+    },
+    {
+      "productBenefitId": "743",
+      "productBenefitLabel": "accroche",
+      "productBenefitValue": "Semelle extérieure en caoutchouc avec sculpture adaptée au bitume sec ou humide.",
+      "productBenefitPicto": "82752"
+    },
+    {
+      "productBenefitId": "744",
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Drop de 9 mm et foulée universelle : convient au talon comme au médio-pied.",
+      "productBenefitPicto": "82753"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "AMORTI EN MOUSSE EVA",
+      "functionalityValue": "La mousse EVA (éthylène-acétate de vinyle) de la semelle intermédiaire absorbe une partie de l'énergie de l'impact à chaque foulée et la restitue en souplesse. Résultat : moins de vibrations remontées dans les articulations et une sensation de confort sur les distances courtes à moyennes."
+    },
+    {
+      "functionalityTitle": "DROP DE 9 MM ET FOULÉE UNIVERSELLE",
+      "functionalityValue": "Le drop (différence de hauteur entre talon et avant-pied) de 9 mm place le pied dans une position naturelle et convient à la majorité des coureurs, qu'ils attaquent par le talon ou par le médio-pied. Cette polyvalence permet d'utiliser la chaussure aussi bien pour les séances d'endurance que pour les sorties tranquilles."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "3",
+      "structurationValueLabel": "intermédiaire"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3355",
+      "structurationValueLabel": "mousse EVA"
+    },
+    {
+      "structurationValueStructurationTypeId": "950",
+      "structurationTypeLabel": "type de terrain",
+      "structurationValueId": "9701",
+      "structurationValueLabel": "route"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 137,
+      "sportLabel": "running"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "180",
+      "sportGroupLabel": "running"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-run-discipline-001",
+      "name": "Course à pied sur route"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-run-activity-001",
+      "name": "Course à pied"
+    },
+    {
+      "id": "demo-run-activity-002",
+      "name": "Jogging"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/chaussures-de-running-route-homme-et-femme-kalenji-noir-gris/900501/900501-noir",
+  "supermodelPath": "chaussures-de-running-route-homme-et-femme-kalenji/_/R-p-900501",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 5,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900501",
+      "varianceCode": "demo-900501-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Chaussures de running route homme et femme KALENJI noir gris",
+      "url": "p/chaussures-de-running-route-homme-et-femme-kalenji-noir-gris/900501/900501-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "noir gris",
+          "colorHexa": "#2B2B2B"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "noir gris",
+          "colorHexa": "#2B2B2B"
+        }
+      ],
+      "composition": "Tige : 100.0% Polyester (mesh)\nSemelle intermédiaire : 100.0% Mousse EVA\nSemelle extérieure : 100.0% Caoutchouc\nDoublure : 100.0% Textile",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/chaussures-running/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/chaussures-running/face"
+              }
+            },
+            {
+              "url": "/images/products/chaussures-running/profil.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profil",
+                "resource": "/images/products/chaussures-running/profil"
+              }
+            },
+            {
+              "url": "/images/products/chaussures-running/semelle.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "semelle",
+                "resource": "/images/products/chaussures-running/semelle"
+              }
+            },
+            {
+              "url": "/images/products/chaussures-running/dessus.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "dessus",
+                "resource": "/images/products/chaussures-running/dessus"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900501-39",
+          "skuCode": "900501-39",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 40,
+          "price": 69.99,
+          "priceWithoutTaxes": 58.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "39",
+          "sizeGridId": "ZRUN1",
+          "sizeValueLabel": "39",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9006,
+              "label": "pointure",
+              "sizeGroupItems": [
+                { "id": 90061, "label": "39", "order": 100 },
+                { "id": 90062, "label": "41", "order": 200 },
+                { "id": 90063, "label": "43", "order": 300 },
+                { "id": 90064, "label": "45", "order": 400 },
+                { "id": 90065, "label": "47", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.26
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Chaussures de running route homme et femme KALENJI noir gris 39",
+          "gtins": ["3700000090501"]
+        },
+        {
+          "skuId": "demo-sku-900501-41",
+          "skuCode": "900501-41",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 58,
+          "price": 69.99,
+          "priceWithoutTaxes": 58.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "41",
+          "sizeGridId": "ZRUN1",
+          "sizeValueLabel": "41",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9006,
+              "label": "pointure",
+              "sizeGroupItems": [
+                { "id": 90061, "label": "39", "order": 100 },
+                { "id": 90062, "label": "41", "order": 200 },
+                { "id": 90063, "label": "43", "order": 300 },
+                { "id": 90064, "label": "45", "order": 400 },
+                { "id": 90065, "label": "47", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.275
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Chaussures de running route homme et femme KALENJI noir gris 41",
+          "gtins": ["3700000090502"]
+        },
+        {
+          "skuId": "demo-sku-900501-43",
+          "skuCode": "900501-43",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 64,
+          "price": 69.99,
+          "priceWithoutTaxes": 58.33,
+          "promoPrice": 59.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "43",
+          "sizeGridId": "ZRUN1",
+          "sizeValueLabel": "43",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9006,
+              "label": "pointure",
+              "sizeGroupItems": [
+                { "id": 90061, "label": "39", "order": 100 },
+                { "id": 90062, "label": "41", "order": 200 },
+                { "id": 90063, "label": "43", "order": 300 },
+                { "id": 90064, "label": "45", "order": 400 },
+                { "id": 90065, "label": "47", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.28
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Chaussures de running route homme et femme KALENJI noir gris 43",
+          "gtins": ["3700000090503"]
+        },
+        {
+          "skuId": "demo-sku-900501-45",
+          "skuCode": "900501-45",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 21,
+          "price": 69.99,
+          "priceWithoutTaxes": 58.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "45",
+          "sizeGridId": "ZRUN1",
+          "sizeValueLabel": "45",
+          "sizeValueSortOrder": "4",
+          "sizeGroups": [
+            {
+              "id": 9006,
+              "label": "pointure",
+              "sizeGroupItems": [
+                { "id": 90061, "label": "39", "order": 100 },
+                { "id": 90062, "label": "41", "order": 200 },
+                { "id": 90063, "label": "43", "order": 300 },
+                { "id": 90064, "label": "45", "order": 400 },
+                { "id": 90065, "label": "47", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.29
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Chaussures de running route homme et femme KALENJI noir gris 45",
+          "gtins": ["3700000090504"]
+        },
+        {
+          "skuId": "demo-sku-900501-47",
+          "skuCode": "900501-47",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 12,
+          "price": 69.99,
+          "priceWithoutTaxes": 58.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "47",
+          "sizeGridId": "ZRUN1",
+          "sizeValueLabel": "47",
+          "sizeValueSortOrder": "5",
+          "sizeGroups": [
+            {
+              "id": 9006,
+              "label": "pointure",
+              "sizeGroupItems": [
+                { "id": 90061, "label": "39", "order": 100 },
+                { "id": 90062, "label": "41", "order": 200 },
+                { "id": 90063, "label": "43", "order": 300 },
+                { "id": 90064, "label": "45", "order": 400 },
+                { "id": 90065, "label": "47", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.30
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Chaussures de running route homme et femme KALENJI noir gris 47",
+          "gtins": ["3700000090505"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.41,
+    "count": 531,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-chaussures-running",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "technical",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 69.99,
+    "priceMin": 69.99,
+    "priceMax": 69.99,
+    "promoPrice": 59.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "cushioning": "Mousse EVA (semelle intermédiaire), amorti moyen",
+    "drop": "9 mm",
+    "weightPerShoe": "260 à 300 g selon la pointure (280 g en taille 43)",
+    "terrain": "Route et bitume, sec ou humide",
+    "outsole": "Caoutchouc avec sculpture de surface type trame adhérente",
+    "strideType": "Universel (attaque talon ou médio-pied)",
+    "upper": "Mesh polyester respirant, sans couture sur le médio-pied",
+    "fit": "Chaussant standard, demi-pointure recommandée en cas de doute",
+    "recommendedMileage": "5 à 15 km par séance, jusqu'à environ 60 km par semaine",
+    "lifespan": "Environ 600 à 800 km avant de perdre son amorti optimal",
+    "closing": "Laçage classique, 7 oeillets"
+  },
+  "materials": [
+    { "part": "Tige", "material": "Polyester (mesh)", "percentage": 40 },
+    { "part": "Semelle intermédiaire", "material": "Mousse EVA", "percentage": 30 },
+    { "part": "Semelle extérieure", "material": "Caoutchouc", "percentage": 20 },
+    { "part": "Doublure et semelle intérieure", "material": "Textile + mousse", "percentage": 10 }
+  ],
+  "dimensions": {
+    "length": 30.0,
+    "width": 11.0,
+    "height": 12.0,
+    "unit": "cm",
+    "note": "Dimensions approximatives de la pointure 43 (chaussure montée)"
+  },
+  "weightSpec": {
+    "value": 280,
+    "unit": "g",
+    "note": "Poids d'une chaussure en pointure 43"
+  },
+  "relatedAccessories": [
+    { "name": "Lunettes de soleil de sport verres polarisés catégorie 3", "supermodelId": "900402", "relation": "complément" },
+    { "name": "Montre connectée GPS multisport KIPRUN 500", "supermodelId": "900401", "relation": "suivi d'entraînement" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection solaire" }
+  ],
+  "sportSpecific": {
+    "activities": ["course à pied", "running route", "jogging", "endurance"],
+    "waterActivitySupport": "Non — chaussure destinée à la course sur route. Non conçue pour un usage aquatique.",
+    "recommendedWaterTemperature": null,
+    "terrain": "Route et bitume. Non destinée au trail ni aux sentiers techniques (absence de crampons profonds).",
+    "recommendedMileage": "Sorties de 5 à 15 km, jusqu'à environ 60 km par semaine à rythme régulier.",
+    "usageTips": [
+      "Choisissez une pointure laissant environ un demi-centimètre entre le bout du pied et l'avant de la chaussure.",
+      "Après chaque sortie, laissez les chaussures s'aérer à l'air libre et retirez la semelle intérieure pour les sécher.",
+      "Renouvelez vos chaussures lorsque l'amorti devient plat ou après environ 600 à 800 km.",
+      "Alternez deux paires de chaussures pour les entraînements fréquents afin de préserver l'amorti de chacune."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté confort",
+      "keyPoints": [
+        "Amorti en mousse EVA pour protéger les articulations",
+        "Confort immédiat, prête pour vos premières courses",
+        "Tige respirante qui évacue la transpiration",
+        "Bon accroche sur route sèche ou humide",
+        "Convient aux hommes et aux femmes"
+      ],
+      "sampleDescription": "Vous débutez la course à pied ? Ces chaussures vous accompagnent en douceur : leur semelle en mousse EVA amortit chaque pas et réduit les vibrations dans les jambes. La tige en mesh laisse respirer votre pied et la semelle accroche bien sur le bitume. Leur chaussant universel convient aux hommes comme aux femmes. Il ne reste plus qu'à courir."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté régularité et progression",
+      "keyPoints": [
+        "Amorti mousse EVA pour les sorties régulières",
+        "Drop de 9 mm : position naturelle du pied",
+        "Tige mesh respirante et légère",
+        "Semelle extérieure en caoutchouc adhérente",
+        "Pointures 39 à 47, poids environ 280 g"
+      ],
+      "sampleDescription": "Conçues pour la course route régulière, ces chaussures associent une semelle intermédiaire en mousse EVA, un drop de 9 mm et une tige en mesh respirant. L'amorti limite la fatigue à chaque foulée et le drop encourage une gestuelle fluide, du talon au médio-pied. Pour vos séances de 5 à 15 km sur bitume, la semelle en caoutchouc garantit la motricité. Disponibles de la pointure 39 à 47."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Semelle intermédiaire mousse EVA, amorti moyen",
+        "Drop 9 mm, foulée universelle",
+        "Poids 260 à 300 g par chaussure selon pointure",
+        "Semelle extérieure caoutchouc, usage route sec/humide",
+        "Durabilité estimée 600 à 800 km"
+      ],
+      "sampleDescription": "Chaussure KALENJI running route : semelle intermédiaire en mousse EVA à amorti moyen, drop 9 mm, géométrie adaptée à une foulée universelle (talon/médio-pied). Semelle extérieure en caoutchouc sculpté pour le bitume sec ou humide. Tige en mesh polyester sans couture, laçage classique 7 oeillets. Poids de 260 g (39) à 300 g (47), soit environ 280 g en 43. Amorti à remplacer vers 600 à 800 km. Usage recommandé : 5 à 15 km par séance, jusqu'à environ 60 km/semaine."
+    }
+  }
+}

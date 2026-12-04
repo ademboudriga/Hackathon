@@ -1,0 +1,518 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900301",
+  "webLabel": "Leash de surf 7 mm",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Accessoires de surf"],
+    ["Surf", "Accessoires de surf", "Leashs de surf"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0010",
+    "surf-cat-0011"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Accessoires de surf",
+    "Leashs de surf",
+    "Sécurité en surf",
+    "Cordon de sécurité"
+  ],
+  "commercialProductNature": {
+    "id": "911",
+    "label": "leash de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "129",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "513",
+    "label": "accessoires de surf"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "leash de surf",
+  "productNatureId": "91002",
+  "catchline": "Le cordon de sécurité indispensable pour ne plus perdre votre planche et surfer en respectant les autres usagers du spot.",
+  "description": "Le leash relie votre cheville au tail de la planche pour éviter qu'elle ne dérive vers le large ou vers un autre surfeur après une chute. Son cordon uréthane de 7 mm résiste à la traction, absorbe les à-coups sans vriller et retrouve sa forme. L'attache cheville en néoprène se ferme par un large velcro pour rester en place pendant les manœuvres. La double fixation avec rail saver protège le tail des frottements du cordon. Disponible en 7'0 pour les planches jusqu'à 7 pieds et en 8'0 pour les longboards et funboards.",
+  "designedFor": "tout surfeur qui veut surfer en sécurité, protéger sa planche et respecter les autres usagers du line-up.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7201",
+          "label": "noir",
+          "hexa": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7202",
+          "label": "bleu océan",
+          "hexa": "#1E5AA8"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "0.28 kg",
+  "maintenanceAdv": "Rincez le leash à l'eau douce après chaque session pour retirer le sel et le sable piégés dans le velcro. Faites sécher le cordon détendu et à l'abri du soleil direct pour éviter qu'il ne se déforme. Contrôlez régulièrement l'état du velcro, des coutures et du rail saver avant de repartir à l'eau.",
+  "careInstructions": [
+    {
+      "id": "921",
+      "name": "Rincer à l'eau douce après chaque session en mer."
+    },
+    {
+      "id": "922",
+      "name": "Sécher détendu et à l'ombre, jamais sur un point chaud."
+    },
+    {
+      "id": "923",
+      "name": "Vérifier le velcro et le rail saver avant chaque utilisation."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.05",
+    "production": "2.10",
+    "total": "2.35",
+    "transport": "0.15",
+    "use": "0.05"
+  },
+  "labTests": "Les leashes Olaian sont testés en laboratoire sur banc de traction (charge de rupture), sur la tenue du velcro en cycles répétés et sur l'absorption des à-coups. Des tests complémentaires sont menés en conditions réelles par nos équipes de surf et nos écoles partenaires. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "611",
+      "productBenefitLabel": "sécurité",
+      "productBenefitValue": "Relie la planche au surfeur et évite qu'elle ne dérive vers les autres pratiquants après une chute.",
+      "productBenefitPicto": "82720"
+    },
+    {
+      "productBenefitId": "612",
+      "productBenefitLabel": "résistance",
+      "productBenefitValue": "Cordon uréthane de 7 mm avec une charge de rupture allant jusqu'à 200 kg.",
+      "productBenefitPicto": "82721"
+    },
+    {
+      "productBenefitId": "613",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Attache cheville en néoprène à large velcro, qui ne serre pas la cheville et ne tourne pas.",
+      "productBenefitPicto": "82722"
+    },
+    {
+      "productBenefitId": "614",
+      "productBenefitLabel": "protection",
+      "productBenefitValue": "Rail saver en double fixation qui protège le tail de la planche des frottements du cordon.",
+      "productBenefitPicto": "82723"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "UN CORDON QUI ABSORBE SANS VRILLER",
+      "functionalityValue": "Le cordon uréthane de 7 mm se déforme puis reprend sa forme sous tension : il encaisse les à-coups d'une chute sans vriller ni fouetter, afin de limiter les risques sur vous comme sur les autres surfeurs."
+    },
+    {
+      "functionalityTitle": "DOUBLE FIXATION AVEC RAIL SAVER",
+      "functionalityValue": "Le rail saver se glisse autour du tail pour répartir la traction sur une plus grande surface. Le cordon ne coupe plus la fibre de la planche et protège les bords lors des sessions répétées."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "396",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3350",
+      "structurationValueLabel": "uréthane"
+    },
+    {
+      "structurationValueStructurationTypeId": "930",
+      "structurationTypeLabel": "type d'attache",
+      "structurationValueId": "9301",
+      "structurationValueLabel": "attache cheville velcro"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-leash",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-leash",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/leash-de-surf-7mm-noir/900301/900301-noir",
+  "supermodelPath": "leash-de-surf-7mm/_/R-p-900301",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900301",
+      "varianceCode": "demo-900301-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Leash de surf 7 mm noir",
+      "url": "p/leash-de-surf-7mm-noir/900301/900301-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7201",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7201",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "composition": "Cordon : 100.0% Uréthane (PU)\nAttache cheville : 100.0% Néoprène\nVelcro et fixations : 100.0% Polyamide et polycarbonate",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/leash/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/leash/face"
+              }
+            },
+            {
+              "url": "/images/products/leash/cordon.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "cordon",
+                "resource": "/images/products/leash/cordon"
+              }
+            },
+            {
+              "url": "/images/products/leash/cheville.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "cheville",
+                "resource": "/images/products/leash/cheville"
+              }
+            },
+            {
+              "url": "/images/products/leash/rail-saver.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "rail-saver",
+                "resource": "/images/products/leash/rail-saver"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900301-7",
+          "skuCode": "900301-7",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 88,
+          "price": 19.99,
+          "priceWithoutTaxes": 16.66,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "7'0 (213 cm)",
+          "sizeGridId": "ZLEASH1",
+          "sizeValueLabel": "7'0 (213 cm)",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9010,
+              "label": "longueur du leash",
+              "sizeGroupItems": [
+                { "id": 90101, "label": "7'0", "order": 100 },
+                { "id": 90102, "label": "8'0", "order": 200 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.28
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Leash de surf 7 mm noir 7'0",
+          "gtins": ["3700000090301"]
+        },
+        {
+          "skuId": "demo-sku-900301-8",
+          "skuCode": "900301-8",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 54,
+          "price": 22.99,
+          "priceWithoutTaxes": 19.16,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "8'0 (244 cm)",
+          "sizeGridId": "ZLEASH1",
+          "sizeValueLabel": "8'0 (244 cm)",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9010,
+              "label": "longueur du leash",
+              "sizeGroupItems": [
+                { "id": 90101, "label": "7'0", "order": 100 },
+                { "id": 90102, "label": "8'0", "order": 200 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.30
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Leash de surf 7 mm noir 8'0",
+          "gtins": ["3700000090302"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.35,
+    "count": 187,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-leash-surf",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "surfing_equipment",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 22.99,
+    "priceMin": 19.99,
+    "priceMax": 22.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "cordType": "Cordon uréthane (polyuréthane)",
+    "cordDiameter": "7 mm",
+    "cordLength": "7'0 (213 cm) et 8'0 (244 cm)",
+    "ankleStrapWidth": "5 cm (largeur du velcro cheville)",
+    "anleStrapMaterial": "Néoprène",
+    "attachmentType": "Double fixation avec rail saver + attache cheville",
+    "tensileStrength": "Jusqu'à 200 kg (résistance à la traction)",
+    "swivel": "Attache rotative anti-torsion côté rail saver",
+    "railSaver": "Oui — protège le tail de la planche",
+    "skillLevel": "tous niveaux"
+  },
+  "materials": [
+    { "part": "Cordon", "material": "Uréthane (PU)", "percentage": 60 },
+    { "part": "Attache cheville", "material": "Néoprène", "percentage": 25 },
+    { "part": "Fixations et velcro", "material": "Polycarbonate et polyamide", "percentage": 15 }
+  ],
+  "dimensions": {
+    "length": 213,
+    "width": 5,
+    "unit": "cm",
+    "note": "Cordon 7'0 déployé, largeur du velcro cheville 5 cm"
+  },
+  "weightSpec": {
+    "value": 0.28,
+    "unit": "kg",
+    "note": "Leash 7'0, soit 0,30 kg pour la version 8'0"
+  },
+  "relatedAccessories": [
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "indispensable" },
+    { "name": "Wax de surf tempéré", "supermodelId": "900303", "relation": "entretien" },
+    { "name": "Ailerons de surf thruster", "supermodelId": "900302", "relation": "complément" },
+    { "name": "Sac de transport pour planche de surf", "supermodelId": "900305", "relation": "transport" }
+  ],
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté sécurité",
+      "keyPoints": [
+        "Empêche la planche de partir à la dérive après une chute",
+        "Protège les autres surfeurs du line-up",
+        "Attache cheville large au velcro : facile à enfiler",
+        "Deux longueurs : 7'0 et 8'0",
+        "Rinçage à l'eau douce, aucune machine"
+      ],
+      "sampleDescription": "Le leash, c'est le cordon que vous attachez à la cheville et au tail de la planche. Si vous tombez, il retient votre planche : vous la récupérez tout de suite et elle ne part pas vers les autres surfeurs. L'attache velcro est large et confortable, facile à mettre. Prenez la taille 7'0 pour une planche jusqu'à 7 pieds, la 8'0 pour une plus grande planche."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté pratique et durabilité",
+      "keyPoints": [
+        "Cordon uréthane 7 mm qui absorbe les à-coups sans vriller",
+        "Charge de rupture jusqu'à 200 kg",
+        "Double fixation avec rail saver pour protéger le tail",
+        "Attache rotative anti-torsion",
+        "Sécher détendu à l'ombre pour préserver le cordon"
+      ],
+      "sampleDescription": "Un bon leash, c'est un cordon qui encaisse la tension sans vriller et une fixation qui ne stresse pas la planche. Ce modèle combine un uréthane de 7 mm, une charge de rupture allant jusqu'à 200 kg et un rail saver qui répartit la traction sur le tail. L'attache rotative limite les torsions du cordon pendant les manœuvres. Rincez-le et faites-le sécher détendu après chaque session."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Cordon uréthane 7 mm, longueurs 7'0 (213 cm) et 8'0 (244 cm)",
+        "Charge de rupture mesurée jusqu'à 200 kg",
+        "Autour cheville néoprène, velcro 5 cm, attaches polycarbonate",
+        "Double fixation avec rail saver et attache rotative anti-torsion",
+        "Poids 0,28 kg (7'0) / 0,30 kg (8'0)"
+      ],
+      "sampleDescription": "Leash Olaian : cordon uréthane 7 mm, longueurs 213 cm (7'0) et 244 cm (8'0), charge de rupture jusqu'à 200 kg. Autour de cheville en néoprène, velcro large de 5 cm, attaches en polycarbonate avec rotule anti-torsion. Double fixation avec rail saver protégeant le tail. Poids 0,28 kg en 7'0 et 0,30 kg en 8'0. Entretien : rinçage eau douce, séchage détendu à l'ombre."
+    }
+  },
+  "surfing": {
+    "surfType": ["shortboard", "funboard", "longboard", "planche d'école"],
+    "surferLevel": "tous niveaux",
+    "usageConditions": "Tous types de vagues et tous spots, en eau froide comme en eau chaude. Le leash doit être choisi en fonction de la longueur de la planche.",
+    "recommendedWaterTemperature": "Toutes températures — uréthane et néoprène conçus pour l'eau froide comme pour l'eau chaude.",
+    "uvProtection": "Traitement anti-UV sur le cordon pour limiter son vieillissement au soleil.",
+    "saltWaterResistance": "Oui — matériaux prévus pour un usage répété en eau salée.",
+    "durability": "Bonne tenue dans le temps si le leash est rincé à l'eau douce et séché détendu. Surveiller l'usure du velcro et du cordon ; à remplacer en cas de fissure ou de perte d'élasticité.",
+    "safetyTips": [
+      "Choisir la longueur de leash adaptée à la taille de la planche : trop court, il gêne ; trop long, il s'emmêle.",
+      "Vérifier l'état du cordon et du velcro avant chaque session.",
+      "Ne jamais s'enrouler le leash autour du bras ou du cou.",
+      "Ne pas s'attacher à la planche d'un autre surfeur."
+    ],
+    "usageTips": [
+      "Attacher le rail saver au tail avant de fixer la cheville.",
+      "Positionner le velcro bien à plat sur la cheville pour éviter les irritations.",
+      "Rincer à l'eau douce après chaque session pour protéger cordon et velcro.",
+      "Faire sécher le leash détendu, à l'abri du soleil direct."
+    ],
+    "recommendedEquipment": [
+      "Planche de surf adaptée à votre niveau",
+      "Wax adapté à la température de l'eau",
+      "Combinaison de surf selon la température de l'eau",
+      "Poncho de surf pour se changer"
+    ]
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900404",
+  "webLabel": "Casque de protection nautique surf et sports de glisse",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0002-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Protections de surf"],
+    ["Surf", "Protections de surf", "Casques de surf"]
+  ],
+  "categories": [
+    "surf-cat-0101",
+    "surf-cat-0102",
+    "surf-cat-0103"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Protections de surf",
+    "Casques de surf",
+    "Kitesurf",
+    "Bodyboard",
+    "Zones rocheuses"
+  ],
+  "commercialProductNature": {
+    "id": "978",
+    "label": "casque de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "protection"
+  },
+  "productNatureGroupLevel2": {
+    "id": "513",
+    "label": "protection nautique"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "casque de surf",
+  "productNatureId": "91004",
+  "catchline": "Un casque léger et rembourré qui protège la tête des impacts sur les fonds rocheux et aux abords des reefs, pendant les sessions de glisse engagées.",
+  "description": "Pensé pour les zones à risque (fonds rocheux, reefs, shore-breaks puissants), ce casque de protection nautique absorbe les chocs de la tête contre les rochers et limite les risques de coupure lors des chutes dans les vagues. Sa coque en ABS est résistante aux impacts et à l'abrasion, tandis que ses mousses intérieures amovibles et lavables permettent d'ajuster l'épaisseur et d'entretenir le casque facilement. Le système de sangles réglables assure un maintien précis sans gêner la vision ni l'audition, et les ouvertures de ventilation évacuent l'eau et la chaleur.",
+  "designedFor": "le pratiquant de sports de glisse qui surfe à proximité de rochers et de reefs et souhaite protéger sa tête pendant les sessions engagées.",
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7401",
+          "label": "noir",
+          "hexa": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7402",
+          "label": "bleu marine",
+          "hexa": "#1B2A4A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "370 g",
+  "maintenanceAdv": "Rincez le casque à l'eau douce après chaque session en mer pour retirer le sel et le sable, puis laissez-le sécher à l'air libre, à l'ombre. Retirez les mousses intérieures pour les laver séparément à la main. N'utilisez ni solvant ni produit abrasif, et ne le stockez pas dans un endroit chaud (voiture fermée au soleil).",
+  "careInstructions": [
+    {
+      "id": "941",
+      "name": "Rincer à l'eau douce après chaque utilisation en mer."
+    },
+    {
+      "id": "942",
+      "name": "Laver les mousses amovibles à la main, à l'eau claire."
+    },
+    {
+      "id": "943",
+      "name": "Sécher à l'air libre, à l'ombre, avant stockage."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.30",
+    "production": "7.60",
+    "total": "8.60",
+    "transport": "0.55",
+    "use": "0.15"
+  },
+  "labTests": "Les casques Olaian sont testés en laboratoire (absorption des chocs, résistance à la perforation, solidité des sangles et des boucles) et en conditions réelles par nos équipes et nos écoles de surf sur les spots rocheux de la côte basque. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "731",
+      "productBenefitLabel": "protection des impacts",
+      "productBenefitValue": "La coque ABS et les mousses absorbent les chocs contre les rochers et les fonds durs.",
+      "productBenefitPicto": "82740"
+    },
+    {
+      "productBenefitId": "732",
+      "productBenefitLabel": "maintien",
+      "productBenefitValue": "Système de cales et sangles réglables qui garde le casque en place dans les vagues.",
+      "productBenefitPicto": "82741"
+    },
+    {
+      "productBenefitId": "733",
+      "productBenefitLabel": "hygiène",
+      "productBenefitValue": "Mousses intérieures amovibles et lavables pour un entretien facile.",
+      "productBenefitPicto": "82742"
+    },
+    {
+      "productBenefitId": "734",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Ventilation et poids contenu : le casque se fait oublier pendant la session.",
+      "productBenefitPicto": "82743"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "COQUE ABS RÉSISTANTE AUX CHOCS",
+      "functionalityValue": "La coque en acrylonitrile butadiène styrène (ABS) combine rigidité et résistance aux impacts et à l'abrasion. Elle encaisse les chocs de la tête contre les rochers et les fonds durs, et protège la peau des coupures et égratignures en cas de chute dans les vagues."
+    },
+    {
+      "functionalityTitle": "MOUSSES AMOVIBLES ET SYSTÈME DE MAINTIEN",
+      "functionalityValue": "Les mousses intérieures, dont une cale arrière réglable, s'adaptent à la morphologie et se retirent pour être lavées séparément. Les sangles réglables et la boucle de menton gardent le casque stable même sous l'impact des vagues."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3360",
+      "structurationValueLabel": "ABS"
+    },
+    {
+      "structurationValueStructurationTypeId": "910",
+      "structurationTypeLabel": "type de protection",
+      "structurationValueId": "9303",
+      "structurationValueLabel": "casque de surf"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    },
+    {
+      "sportId": 513,
+      "sportLabel": "bodyboard"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-002",
+      "name": "Surf de reef"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-002",
+      "name": "Surf"
+    },
+    {
+      "id": "demo-surf-activity-003",
+      "name": "Bodyboard"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/casque-de-protection-nautique-surf-et-sports-de-glisse-noir/900404/900404-noir",
+  "supermodelPath": "casque-de-protection-nautique-surf-et-sports-de-glisse/_/R-p-900404",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900404",
+      "varianceCode": "demo-900404-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Casque de protection nautique surf et sports de glisse noir",
+      "url": "p/casque-de-protection-nautique-surf-et-sports-de-glisse-noir/900404/900404-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "composition": "Coque : 100.0% Acrylonitrile butadiène styrène (ABS)\nMousses intérieures : 100.0% Mousse EVA\nSangles : 100.0% Polyester\nBoucles : 100.0% Polyamide (PA)",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/casque-protection-nautique/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/casque-protection-nautique/face"
+              }
+            },
+            {
+              "url": "/images/products/casque-protection-nautique/profil.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profil",
+                "resource": "/images/products/casque-protection-nautique/profil"
+              }
+            },
+            {
+              "url": "/images/products/casque-protection-nautique/interieur.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "interieur",
+                "resource": "/images/products/casque-protection-nautique/interieur"
+              }
+            },
+            {
+              "url": "/images/products/casque-protection-nautique/sangles.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "sangles",
+                "resource": "/images/products/casque-protection-nautique/sangles"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900404-sm",
+          "skuCode": "900404-SM",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 54,
+          "price": 49.99,
+          "priceWithoutTaxes": 41.66,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "S/M",
+          "sizeGridId": "ZCASQ1",
+          "sizeValueLabel": "S/M",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9005,
+              "label": "taille casque",
+              "sizeGroupItems": [
+                { "id": 90051, "label": "S/M", "order": 100 },
+                { "id": 90052, "label": "L/XL", "order": 200 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.37
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Casque de protection nautique surf et sports de glisse noir S/M",
+          "gtins": ["3700000090406"]
+        },
+        {
+          "skuId": "demo-sku-900404-lxl",
+          "skuCode": "900404-LXL",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 33,
+          "price": 49.99,
+          "priceWithoutTaxes": 41.66,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "L/XL",
+          "sizeGridId": "ZCASQ1",
+          "sizeValueLabel": "L/XL",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9005,
+              "label": "taille casque",
+              "sizeGroupItems": [
+                { "id": 90051, "label": "S/M", "order": 100 },
+                { "id": 90052, "label": "L/XL", "order": 200 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.40
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Casque de protection nautique surf et sports de glisse noir L/XL",
+          "gtins": ["3700000090407"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.27,
+    "count": 89,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-casque-nautique",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "protection",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 49.99,
+    "priceMin": 49.99,
+    "priceMax": 49.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "shellMaterial": "Coque ABS moulée",
+    "weightRange": "370 à 400 g selon la taille",
+    "sizes": "S/M (52-56 cm) et L/XL (57-61 cm)",
+    "retentionSystem": "Sangles réglables avec boucle de menton + cale arrière ajustable",
+    "innerFoam": "Mousses EVA amovibles et lavables",
+    "ventilation": "Ouvertures d'évacuation d'eau et d'aération",
+    "earCoverage": "Protection des oreilles partielle, vision et audition préservées",
+    "certification": "Conforme à la norme EN 1385 (casques pour sports d'eau vive et de glisse)",
+    "finish": "Coque mate, liseré réfléchissant",
+    "waterDrainage": "Oui — l'eau s'évacue par les ouvertures basses"
+  },
+  "materials": [
+    { "part": "Coque", "material": "Acrylonitrile butadiène styrène (ABS)", "percentage": 55 },
+    { "part": "Mousses intérieures", "material": "Mousse EVA", "percentage": 25 },
+    { "part": "Sangles", "material": "Polyester", "percentage": 12 },
+    { "part": "Boucles et cales", "material": "Polyamide (PA)", "percentage": 8 }
+  ],
+  "dimensions": {
+    "length": 24.0,
+    "width": 19.0,
+    "height": 16.0,
+    "unit": "cm",
+    "note": "Dimensions extérieures de la taille L/XL"
+  },
+  "weightSpec": {
+    "value": 0.38,
+    "unit": "kg",
+    "note": "Poids moyen toutes tailles confondues"
+  },
+  "relatedAccessories": [
+    { "name": "Combinaison de surf homme", "supermodelId": "900201", "relation": "équipement" },
+    { "name": "Leash de surf", "supermodelId": "900301", "relation": "indispensable" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection solaire" },
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "équipement" }
+  ],
+  "surfing": {
+    "surfType": ["surf", "bodyboard", "kitesurf", "tous sports de glisse"],
+    "surferLevel": "tous niveaux",
+    "usageConditions": "Zones rocheuses et reefs, shore-breaks puissants, pratique engagée où le risque d'impact avec le fond ou les rochers est élevé. Recommandé dès que la profondeur est faible ou que le spot est caillouteux.",
+    "recommendedWaterTemperature": "Toutes températures (le casque protège des chocs, pas du froid)",
+    "uvProtection": "Protection mécanique de la tête contre les chocs ; la coque ne remplace pas une protection solaire pour la peau découverte",
+    "saltWaterResistance": "Oui — coque ABS et mousses EVA traitées contre le sel et le sable",
+    "durability": "Élevée : coque ABS résistante aux chocs et à l'abrasion. Durée de vie estimée : 3 à 5 saisons selon l'usage. À remplacer après tout impact violent.",
+    "safetyTips": [
+      "Vérifiez le serrage des sangles avant d'entrer dans l'eau : le casque doit rester en place lors des chutes.",
+      "Même casqué, ne surestimez pas votre niveau : restez à distance des zones rocheuses que vous ne maîtrisez pas.",
+      "Après tout choc violent contre un rocher, inspectez la coque et remplacez le casque s'il est fissuré ou déformé.",
+      "Ne jamais tourner le dos à l'océan et respectez les zones de baignade surveillée.",
+      "En cas de chute sur un reef, protégez votre tête en la rentrant dans les épaules et ne lâchez pas votre planche vers les autres surfeurs."
+    ],
+    "usageTips": [
+      "Réglez les sangles et la cale arrière avant la session pour un maintien stable sans compression.",
+      "Rincez le casque à l'eau douce après chaque session pour retirer le sel et le sable et préserver les mousses.",
+      "Retirez les mousses intérieures pour les laver séparément à la main, puis séchez l'ensemble à l'ombre.",
+      "Ne laissez pas le casque chauffer dans une voiture fermée au soleil : l'ABS et la mousse peuvent se déformer.",
+      "Portez un bonnet ou un lycra sous le casque si nécessaire pour le confort et l'hygiène."
+    ],
+    "recommendedEquipment": [
+      "Combinaison de surf adaptée à la température de l'eau",
+      "Leash de surf adapté à la taille de la planche",
+      "Crème solaire résistante à l'eau pour le visage et le cou",
+      "Planche adaptée au spot (planche mousse pour débuter sur les spots rocheux)"
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté sécurité",
+      "keyPoints": [
+        "Protège la tête des chocs contre les rochers",
+        "Maintien stable grâce aux sangles réglables",
+        "Mousses lavables pour rester propre",
+        "Léger et ventilé, il se fait oublier",
+        "Recommandé sur les spots rocheux et peu profonds"
+      ],
+      "sampleDescription": "Si vous surfez près des rochers ou sur des spots peu profonds, ce casque protège votre tête des chocs et des coupures. Il se règle avec des sangles pour bien tenir dans les vagues, et ses mousses se retirent pour être lavées. Léger et ventilé, il ne vous gêne pas pendant la session. Un vrai plus pour pratiquer plus sereinement."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté pratique engagée",
+      "keyPoints": [
+        "Coque ABS résistante aux chocs et à l'abrasion",
+        "Système de cales et sangles réglables pour le maintien",
+        "Mousses EVA amovibles et lavables",
+        "Ventilation et évacuation d'eau",
+        "Taille S/M (52-56 cm) et L/XL (57-61 cm)"
+      ],
+      "sampleDescription": "Pour les sessions près des reefs et des fonds durs, ce casque combine une coque ABS résistante aux impacts et un système de cales et sangles réglables qui le garde en place dans les vagues. Les mousses EVA se retirent pour être lavées, et les ouvertures de ventilation évacuent l'eau et la chaleur. Disponible en S/M et L/XL. Le maintien et l'hygiène sont pensés pour une pratique régulière en zone rocheuse."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Coque ABS moulée, conformité EN 1385",
+        "Poids 370 à 400 g selon taille",
+        "Tailles S/M 52-56 cm, L/XL 57-61 cm",
+        "Mousses EVA amovibles, cale arrière ajustable",
+        "Boucles PA, sangles polyester, évacuation d'eau par ouvertures basses"
+      ],
+      "sampleDescription": "Casque de protection nautique OLAIAN : coque ABS moulée conforme à la norme EN 1385 (casques pour sports d'eau vive et de glisse). Poids 370 g (S/M) à 400 g (L/XL). Système de maintien par sangles réglables avec boucle de menton et cale arrière ajustable. Mousses EVA intérieures amovibles et lavables. Ouvertures d'évacuation d'eau en partie basse. À inspecter après tout impact violent et à remplacer si la coque est fissurée."
+    }
+  }
+}

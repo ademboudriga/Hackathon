@@ -1,0 +1,591 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900101",
+  "webLabel": "Planche de surf mousse 7'0 débutant",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Planches de surf"],
+    ["Surf", "Planches de surf", "Planches de surf pour débutant"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0002",
+    "surf-cat-0003"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Planches de surf",
+    "Planches de surf pour débutant",
+    "École de surf",
+    "Débuter le surf"
+  ],
+  "commercialProductNature": {
+    "id": "905",
+    "label": "planche de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "129",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "512",
+    "label": "planche de surf et bodyboard"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "planche de surf",
+  "productNatureId": "91001",
+  "catchline": "La planche en mousse idéale pour apprendre à surfer et prendre vos premières vagues en toute sérénité.",
+  "description": "Conçue pour les surfeurs débutants, cette planche en mousse (soft-top) offre une flottabilité généreuse et une grande stabilité qui facilitent le take-off. Sa mousse dense résiste aux chocs contre les rochers et aux frottements répétés avec la planche pendant les chutes, tandis que ses 3 ailerons fixes assurent une bonne tenue de trajectoire sans réglage. Le nose arrondi et la carène plate permettent de ramer facilement et de capter les vagues dès les premières sorties. Un leash et un grip sont fournis.",
+  "designedFor": "le surfeur débutant qui souhaite apprendre à surfer sur des vagues de 0,5 à 1,5 m et progresser en toute sécurité.",
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7001",
+          "label": "blanc bleu",
+          "hexa": "#E3F0FA"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7002",
+          "label": "blanc rouge",
+          "hexa": "#F7E3E3"
+        }
+      ]
+    },
+    {
+      "channels": ["CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7003",
+          "label": "noir vert",
+          "hexa": "#12211C"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "4.6 kg",
+  "maintenanceAdv": "Rincez la planche à l'eau claire après chaque session pour retirer le sel, le sable et le sable collé. Séchez-la à l'abri du soleil direct avant de la ranger. Évitez de la laisser chauffer dans une voiture fermée au risque de déformer la mousse.",
+  "careInstructions": [
+    {
+      "id": "901",
+      "name": "Rincer à l'eau douce après chaque utilisation."
+    },
+    {
+      "id": "902",
+      "name": "Sécher à l'ombre avant stockage."
+    },
+    {
+      "id": "903",
+      "name": "Stocker à plat ou sur un support, à l'abri du soleil."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.35",
+    "production": "14.20",
+    "total": "15.60",
+    "transport": "0.90",
+    "use": "0.15"
+  },
+  "labTests": "Nos planches de surf Olaian sont testées en laboratoire (résistance aux chocs, tenue des ailerons, flottabilité) et sur le terrain par nos équipes de surf et nos écoles partenaires dans les vagues de la côte basque. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "601",
+      "productBenefitLabel": "stabilité",
+      "productBenefitValue": "Large et épaisse, elle offre une grande stabilité pour se lever facilement.",
+      "productBenefitPicto": "82701"
+    },
+    {
+      "productBenefitId": "602",
+      "productBenefitLabel": "sécurité",
+      "productBenefitValue": "Mousse souple et ailerons fixes : moins de risque de blessure pour vous et vos voisins de line-up.",
+      "productBenefitPicto": "82702"
+    },
+    {
+      "productBenefitId": "603",
+      "productBenefitLabel": "durabilité",
+      "productBenefitValue": "Noyau EPS haute densité et 3 lattes de renfort qui limitent le cintrage.",
+      "productBenefitPicto": "82703"
+    },
+    {
+      "productBenefitId": "604",
+      "productBenefitLabel": "facilité de rame",
+      "productBenefitValue": "Nose arrondi et carène plate pour ramer plus vite et capter les vagues sans effort.",
+      "productBenefitPicto": "82704"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "UNE PLANCHE POUR APPRENDRE SANS APPREHENSION",
+      "functionalityValue": "La planche mousse est le support recommandé pour débuter le surf : son revêtement souple réduit le risque de choc, sa forte flottabilité facilite le take-off et sa largeur permet de garder l'équilibre dès les premières vagues. Livrée avec leash et grip, elle ne nécessite aucun réglage."
+    },
+    {
+      "functionalityTitle": "AILERONS FIXES THRUSTER",
+      "functionalityValue": "Trois ailerons fixes (configuration thruster) assurent une bonne accroche et une trajectoire stable. Aucun entretien, aucune clé nécessaire, rien ne se perd dans l'eau."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3343",
+      "structurationValueLabel": "mousse EPS"
+    },
+    {
+      "structurationValueStructurationTypeId": "910",
+      "structurationTypeLabel": "type de planche",
+      "structurationValueId": "9301",
+      "structurationValueLabel": "planche mousse (soft-top)"
+    },
+    {
+      "structurationValueStructurationTypeId": "911",
+      "structurationTypeLabel": "nombre d'ailerons",
+      "structurationValueId": "9302",
+      "structurationValueLabel": "3 ailerons fixes"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    },
+    {
+      "sportId": 513,
+      "sportLabel": "bodyboard"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-001",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-001",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/planche-de-surf-mousse-700-debutant-blanc-bleu/900101/900101-bb640",
+  "supermodelPath": "planche-de-surf-mousse-700-debutant/_/R-p-900101",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 3,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900101",
+      "varianceCode": "demo-900101-col-bb",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Planche de surf mousse 7'0 débutant blanc bleu",
+      "url": "p/planche-de-surf-mousse-700-debutant-blanc-bleu/900101/900101-bb640",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7001",
+          "colorLabel": "blanc bleu",
+          "colorHexa": "#E3F0FA"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7001",
+          "colorLabel": "blanc bleu",
+          "colorHexa": "#E3F0FA"
+        }
+      ],
+      "composition": "Noyau : 100.0% Polystyrène expansé (EPS)\nRevêtement : 100.0% Mousse polyéthylène (PE)\nRenforts : 100.0% Fibre de verre + résine époxy",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/planche-surf-debutant/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/planche-surf-debutant/face"
+              }
+            },
+            {
+              "url": "/images/products/planche-surf-debutant/profile.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profile",
+                "resource": "/images/products/planche-surf-debutant/profile"
+              }
+            },
+            {
+              "url": "/images/products/planche-surf-debutant/carene.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "carene",
+                "resource": "/images/products/planche-surf-debutant/carene"
+              }
+            },
+            {
+              "url": "/images/products/planche-surf-debutant/ailerons.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "ailerons",
+                "resource": "/images/products/planche-surf-debutant/ailerons"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900101-640",
+          "skuCode": "900101-640",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 42,
+          "price": 219.99,
+          "priceWithoutTaxes": 183.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "6'4 (192 cm)",
+          "sizeGridId": "ZSURF1",
+          "sizeValueLabel": "6'4 (192 cm)",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9001,
+              "label": "taille de planche",
+              "sizeGroupItems": [
+                { "id": 90011, "label": "6'4", "order": 100 },
+                { "id": 90012, "label": "6'8", "order": 200 },
+                { "id": 90013, "label": "7'0", "order": 300 }
+              ]
+            }
+          ],
+          "volume": "48 L",
+          "weight": {
+            "unitText": "kg",
+            "value": 4.2
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Planche de surf mousse 7'0 débutant blanc bleu 6'4",
+          "gtins": ["3700000090101"]
+        },
+        {
+          "skuId": "demo-sku-900101-680",
+          "skuCode": "900101-680",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 28,
+          "price": 249.99,
+          "priceWithoutTaxes": 208.33,
+          "promoPrice": 219.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "6'8 (203 cm)",
+          "sizeGridId": "ZSURF1",
+          "sizeValueLabel": "6'8 (203 cm)",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9001,
+              "label": "taille de planche",
+              "sizeGroupItems": [
+                { "id": 90011, "label": "6'4", "order": 100 },
+                { "id": 90012, "label": "6'8", "order": 200 },
+                { "id": 90013, "label": "7'0", "order": 300 }
+              ]
+            }
+          ],
+          "volume": "55 L",
+          "weight": {
+            "unitText": "kg",
+            "value": 4.6
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Planche de surf mousse 7'0 débutant blanc bleu 6'8",
+          "gtins": ["3700000090102"]
+        },
+        {
+          "skuId": "demo-sku-900101-700",
+          "skuCode": "900101-700",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 15,
+          "price": 279.99,
+          "priceWithoutTaxes": 233.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "7'0 (213 cm)",
+          "sizeGridId": "ZSURF1",
+          "sizeValueLabel": "7'0 (213 cm)",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9001,
+              "label": "taille de planche",
+              "sizeGroupItems": [
+                { "id": 90011, "label": "6'4", "order": 100 },
+                { "id": 90012, "label": "6'8", "order": 200 },
+                { "id": 90013, "label": "7'0", "order": 300 }
+              ]
+            }
+          ],
+          "volume": "62 L",
+          "weight": {
+            "unitText": "kg",
+            "value": 5.1
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Planche de surf mousse 7'0 débutant blanc bleu 7'0",
+          "gtins": ["3700000090103"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.62,
+    "count": 318,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-surf-debutant",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+
+  "productType": "surfing_equipment",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 279.99,
+    "priceMin": 219.99,
+    "priceMax": 279.99,
+    "promoPrice": 219.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "boardType": "Planche mousse (soft-top)",
+    "lengthRange": "192 à 213 cm (6'4 à 7'0)",
+    "width": "57.1 cm",
+    "thickness": "9.4 cm",
+    "volumeRange": "48 à 62 L",
+    "finSystem": "3 ailerons fixes (thruster)",
+    "finBox": "Ailerons moulés, non démontables",
+    "construction": "Noyau EPS haute densité + 3 lattes de renfort bois + sandwich fibre de verre/époxy",
+    "deck": "Grip EVA antidérapant intégré",
+    "leashIncluded": "Oui",
+    "maxUserWeight": "90 kg",
+    "skillLevel": "débutant"
+  },
+  "materials": [
+    { "part": "Noyau", "material": "Polystyrène expansé (EPS)", "percentage": 60 },
+    { "part": "Revêtement", "material": "Mousse polyéthylène (PE)", "percentage": 25 },
+    { "part": "Renforts", "material": "Fibre de verre + résine époxy", "percentage": 10 },
+    { "part": "Lattes", "material": "Bois de paulownia", "percentage": 5 }
+  ],
+  "dimensions": {
+    "length": 213,
+    "width": 57.1,
+    "height": 9.4,
+    "unit": "cm",
+    "note": "Dimensions de la taille 7'0"
+  },
+  "weightSpec": {
+    "value": 4.6,
+    "unit": "kg",
+    "note": "Poids moyen toutes tailles confondues"
+  },
+  "relatedAccessories": [
+    { "name": "Leash de surf 7'0", "supermodelId": "900301", "relation": "indispensable" },
+    { "name": "Sac de transport pour planche de surf", "supermodelId": "900305", "relation": "transport" },
+    { "name": "Wax de surf tropical", "supermodelId": "900303", "relation": "entretien" },
+    { "name": "Ailerons de surf thruster", "supermodelId": "900302", "relation": "rechange" },
+    { "name": "Combinaison de surf homme", "supermodelId": "900201", "relation": "équipement" }
+  ],
+  "surfing": {
+    "surfType": ["longboard", "funboard", "planche d'école"],
+    "surferLevel": "débutant",
+    "usageConditions": "Vagues de 0,5 à 1,5 m, spots de sable, eau calme à modérée. Idéale pour les écoles de surf et les premières sorties.",
+    "recommendedWaterTemperature": "> 16°C (toute température avec une combinaison adaptée)",
+    "uvProtection": "Revêtement résistant aux UV — protection de la planche, pas de protection UV pour le surfeur",
+    "saltWaterResistance": "Oui — mousse PE et résine époxy traitées contre le sel",
+    "durability": "Élevée pour une planche mousse : noyau EPS haute densité et lattes de renfort limitant le cintrage. Durée de vie estimée : 2 à 3 saisons d'utilisation régulière.",
+    "safetyTips": [
+      "Toujours utiliser un leash pour éviter que la planche ne dérive vers d'autres surfeurs.",
+      "Ne jamais tourner le dos à l'océan et respecter les zones de baignade surveillée.",
+      "Tenir la planche sur le côté en traversant la zone de déferlement.",
+      "Ne pas surfer seul : privilégier des spots fréquentés et adaptés à son niveau."
+    ],
+    "usageTips": [
+      "Positionnez-vous au centre de la planche pour ramer et gardez les pieds relevés.",
+      "Pour le take-off : rames, mains sous les épaules, puis poussez sur les bras et posez les pieds au milieu du deck.",
+      "Rincez la planche à l'eau douce après chaque session pour préserver la mousse.",
+      "Rangez la planche à l'ombre, sur un support, pour éviter la déformation par la chaleur."
+    ],
+    "recommendedEquipment": [
+      "Leash de surf adapté à la taille de la planche",
+      "Combinaison de surf 3/2 ou 4/3 selon la température de l'eau",
+      "Wax adapté à la température de l'eau",
+      "Crème solaire résistante à l'eau",
+      "Poncho de surf pour se changer"
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté bénéfices pratiques",
+      "keyPoints": [
+        "Flottabilité et stabilité qui facilitent le take-off",
+        "Mousse souple qui réduit le risque de blessure",
+        "Livrée avec leash et grip, prête à l'emploi",
+        "Aucun réglage ni entretien complexe"
+      ],
+      "sampleDescription": "Vous débutez le surf ? Cette planche en mousse est faite pour vous : elle flotte bien, elle est large et stable, donc vous vous levez plus facilement sur vos premières vagues. Sa mousse souple est douce et limite les chocs. Elle arrive avec le leash et le grip, aucun réglage nécessaire : vous allez à l'eau et vous surfez."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté performance et progression",
+      "keyPoints": [
+        "Noyau EPS haute densité + lattes de renfort pour lutter contre le cintrage",
+        "3 ailerons fixes thruster pour l'accroche et la tenue de trajectoire",
+        "Nose arrondi et carène plate pour ramer vite et capter tôt",
+        "Volumes de 48 à 62 L selon la taille",
+        "Max utilisateur 90 kg"
+      ],
+      "sampleDescription": "Pensée pour progresser, cette planche mousse combine un noyau EPS haute densité, trois lattes de renfort et une configuration thruster à 3 ailerons fixes. Le nose arrondi et la carène plate vous font gagner en vitesse de rame et en précocité de take-off. Volumes disponibles de 48 à 62 L pour s'adapter à votre gabarit et à votre niveau."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Dimensions : 6'4/6'8/7'0 pour 48/55/62 L",
+        "Construction sandwich fibre de verre/époxy sur noyau EPS",
+        "Ailerons fixes thruster (non démontables)",
+        "Deck grip EVA intégré",
+        "Limite utilisateur : 90 kg"
+      ],
+      "sampleDescription": "Planche mousse Olaian, construction EPS + lattes paulownia + sandwich verre/époxy. Tailles 6'4 (48 L), 6'8 (55 L) et 7'0 (62 L). Configuration thruster 3 ailerons fixes, box moulés non démontables. Deck EVA antidérapant intégré, leash fourni. Largeur 57,1 cm, épaisseur 9,4 cm. Charge utilisateur max 90 kg."
+    }
+  }
+}

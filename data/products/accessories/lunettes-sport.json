@@ -1,0 +1,558 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900402",
+  "webLabel": "Lunettes de soleil de sport verres polarisés catégorie 3",
+  "brandId": "2587",
+  "brandLabel": "DECATHLON",
+  "brandLogoId": "101024",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b101024/k$bccc04b079dfd91ba4b41c8c01d03ee0/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/decathlon",
+  "mainParentCategory": "accessoire-0001-category-demo",
+  "categoriesNames": [
+    ["Accessoires sport"],
+    ["Accessoires sport", "Lunettes de sport"],
+    ["Accessoires sport", "Lunettes de sport", "Lunettes de soleil de sport"]
+  ],
+  "categories": [
+    "acc-cat-0001",
+    "acc-cat-0002",
+    "acc-cat-0003"
+  ],
+  "categoryLocationTriggers": [
+    "Lunettes de sport",
+    "Lunettes de soleil",
+    "Running",
+    "Cyclisme",
+    "Trail",
+    "Outdoor"
+  ],
+  "commercialProductNature": {
+    "id": "975",
+    "label": "lunettes de sport"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "protection"
+  },
+  "productNatureGroupLevel2": {
+    "id": "520",
+    "label": "protection des yeux"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "EQUIPEMENT",
+  "natureLabel": "lunettes de soleil de sport",
+  "productNatureId": "93002",
+  "catchline": "Des lunettes de soleil de sport légères, polarisées et anti-UV, qui restent en place pendant l'effort et protègent vos yeux du soleil et des projections.",
+  "description": "Ces lunettes de soleil de sport sont conçues pour vous accompagner en course, à vélo et en plein air. Leurs verres polarisés de catégorie 3 filtrent l'éblouissement réfléchi par la route, l'eau ou la neige, tout en garantissant une protection UV 100% (UV400). La monture en TR90 est à la fois légère et résistante aux chocs, avec une forme enveloppante qui couvre largement le champ de vision et limite les entrées latérales de lumière et de poussière. Les embouts de branches et le nez antidérapants assurent un maintien stable même en transpirant.",
+  "designedFor": "le sportif qui court, pédale ou pratique des activités outdoor et recherche une protection solaire fiable, un maintien stable et un bon rapport qualité-prix.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7201",
+          "label": "noir",
+          "hexa": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7202",
+          "label": "bleu",
+          "hexa": "#1E4E8C"
+        }
+      ]
+    },
+    {
+      "channels": ["WEB"],
+      "values": [
+        {
+          "id": "7203",
+          "label": "gris fumé",
+          "hexa": "#4A4A4A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "26 g",
+  "maintenanceAdv": "Nettoyez les verres avec le microfibre fourni ou un chiffon doux, sans produit abrasif ni solvant. Évitez de poser les lunettes verres contre une surface dure : rangez-les dans leur étui pour préserver le traitement anti-rayures et anti-buée.",
+  "careInstructions": [
+    {
+      "id": "921",
+      "name": "Nettoyer les verres avec le chiffon microfibre fourni."
+    },
+    {
+      "id": "922",
+      "name": "Ranger les lunettes dans leur étui après utilisation."
+    },
+    {
+      "id": "923",
+      "name": "Ne pas exposer durablement à une source de chaleur."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.10",
+    "production": "4.80",
+    "total": "5.40",
+    "transport": "0.35",
+    "use": "0.15"
+  },
+  "labTests": "Nos lunettes de sport sont testées en laboratoire : transmission lumineuse et catégorie de filtre conformes, filtration UV 400, résistance aux chocs (bille, chute) et tenue du traitement anti-buée après nettoyage répété. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "711",
+      "productBenefitLabel": "confort visuel",
+      "productBenefitValue": "Verres polarisés catégorie 3 qui suppriment les reflets et réduisent la fatigue oculaire.",
+      "productBenefitPicto": "82720"
+    },
+    {
+      "productBenefitId": "712",
+      "productBenefitLabel": "protection UV",
+      "productBenefitValue": "Filtration 100% des UV (UV400) sur tout le spectre UVA, UVB et UVC.",
+      "productBenefitPicto": "82721"
+    },
+    {
+      "productBenefitId": "713",
+      "productBenefitLabel": "maintien",
+      "productBenefitValue": "Embouts de branches et nez antidérapants : les lunettes ne bougent pas pendant l'effort.",
+      "productBenefitPicto": "82722"
+    },
+    {
+      "productBenefitId": "714",
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Monture TR90 de 26 g seulement : oubliées dès qu'elles sont portées.",
+      "productBenefitPicto": "82723"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "VERRES POLARISÉS CATÉGORIE 3",
+      "functionalityValue": "La polarisation filtre la lumière réfléchie par les surfaces planes (route, eau, neige) et améliore la perception des contrastes. La catégorie 3 convient à un usage par forte luminosité et en plein soleil, tout en restant utilisable pour la conduite de jour."
+    },
+    {
+      "functionalityTitle": "MONTURE ENVELOPPANTE EN TR90",
+      "functionalityValue": "Le TR90 est un polymère thermoplastique souple et très léger, qui reprend sa forme après déformation et résiste aux chocs. Sa géométrie enveloppante couvre le champ de vision et limite les entrées de lumière latérales et les projections de poussière ou d'insectes."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "930",
+      "structurationTypeLabel": "type de verre",
+      "structurationValueId": "9501",
+      "structurationValueLabel": "verres polarisés catégorie 3"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3350",
+      "structurationValueLabel": "TR90"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 137,
+      "sportLabel": "running"
+    },
+    {
+      "sportId": 201,
+      "sportLabel": "cyclisme"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "180",
+      "sportGroupLabel": "running"
+    },
+    {
+      "sportGroupId": "181",
+      "sportGroupLabel": "cyclisme"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-sport-discipline-glass-001",
+      "name": "Sport outdoor"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-sport-activity-glass-001",
+      "name": "Course à pied"
+    },
+    {
+      "id": "demo-sport-activity-glass-002",
+      "name": "Cyclisme"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/lunettes-de-soleil-de-sport-polarisees-categorie-3-noir/900402/900402-noir",
+  "supermodelPath": "lunettes-de-soleil-de-sport-polarisees-categorie-3/_/R-p-900402",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 1,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900402",
+      "varianceCode": "demo-900402-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Lunettes de soleil de sport verres polarisés catégorie 3 noir",
+      "url": "p/lunettes-de-soleil-de-sport-polarisees-categorie-3-noir/900402/900402-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7201",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7201",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "composition": "Monture : 100.0% TR90 (polyamide thermoplastique)\nVerres : 100.0% Polycarbonate polarisé\nEmbouts et nez : 100.0% Élastomère TPR\nCharnières : 100.0% Métal",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/lunettes-sport/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/lunettes-sport/face"
+              }
+            },
+            {
+              "url": "/images/products/lunettes-sport/profil.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profil",
+                "resource": "/images/products/lunettes-sport/profil"
+              }
+            },
+            {
+              "url": "/images/products/lunettes-sport/detail-verres.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "detail-verres",
+                "resource": "/images/products/lunettes-sport/detail-verres"
+              }
+            },
+            {
+              "url": "/images/products/lunettes-sport/embouts.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "embouts",
+                "resource": "/images/products/lunettes-sport/embouts"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900402-noir",
+          "skuCode": "900402-NOIR",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 75,
+          "price": 19.99,
+          "priceWithoutTaxes": 16.66,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZUNIQUE",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille lunettes",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.026
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Lunettes de soleil de sport verres polarisés catégorie 3 noir",
+          "gtins": ["3700000090402"]
+        },
+        {
+          "skuId": "demo-sku-900402-bleu",
+          "skuCode": "900402-BLEU",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 48,
+          "price": 24.99,
+          "priceWithoutTaxes": 20.83,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZUNIQUE",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille lunettes",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.026
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Lunettes de soleil de sport verres polarisés catégorie 3 bleu",
+          "gtins": ["3700000090403"]
+        },
+        {
+          "skuId": "demo-sku-900402-gris",
+          "skuCode": "900402-GRIS",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 22,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZUNIQUE",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille lunettes",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.026
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Lunettes de soleil de sport verres polarisés catégorie 3 gris fumé",
+          "gtins": ["3700000090404"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.34,
+    "count": 176,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-lunettes-sport",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "protection",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 19.99,
+    "priceMin": 19.99,
+    "priceMax": 29.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "filterCategory": "Catégorie 3 (usage en plein soleil, forte luminosité)",
+    "uvProtection": "100% UV400 (UVA, UVB, UVC)",
+    "lenses": "Verres polarisés, teinte uniforme, traitement anti-rayures extérieur",
+    "frame": "TR90 (polyamide thermoplastique), poids total 26 g",
+    "coverage": "Large et enveloppante (base 8), protection latérale renforcée",
+    "antiFog": "Traitement anti-buée sur la face interne des verres",
+    "retention": "Embouts de branches et nez antidérapants en élastomère TPR",
+    "lensWidth": "62 mm (largeur verre)",
+    "bridge": "14 mm (écart nez)",
+    "templeLength": "125 mm (branche)",
+    "interchangeableLenses": "Non"
+  },
+  "materials": [
+    { "part": "Verres", "material": "Polycarbonate polarisé", "percentage": 30 },
+    { "part": "Monture", "material": "TR90 (polyamide thermoplastique)", "percentage": 55 },
+    { "part": "Embouts et nez", "material": "Élastomère TPR", "percentage": 10 },
+    { "part": "Charnières et vis", "material": "Métal", "percentage": 5 }
+  ],
+  "dimensions": {
+    "length": 14.5,
+    "width": 14.0,
+    "height": 4.2,
+    "unit": "cm",
+    "note": "Dimensions pliées (branches incluses)"
+  },
+  "weightSpec": {
+    "value": 26,
+    "unit": "g",
+    "note": "Poids total lunettes montées"
+  },
+  "relatedAccessories": [
+    { "name": "Casque de vélo", "supermodelId": "900502", "relation": "compatibilité" },
+    { "name": "Montre connectée GPS multisport KIPRUN 500", "supermodelId": "900401", "relation": "complément" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection solaire" },
+    { "name": "Chaussures de running", "supermodelId": "900501", "relation": "équipement" }
+  ],
+  "sportSpecific": {
+    "activities": ["course à pied", "trail", "vélo route", "VTT", "randonnée", "sports outdoor"],
+    "waterActivitySupport": "Non — produit non destiné à un usage aquatique ou subaquatique.",
+    "recommendedWaterTemperature": null,
+    "protectionNote": "Catégorie de filtre 3 : adaptée à une exposition solaire forte en extérieur. La filtration UV400 protège les yeux des UVA, UVB et UVC.",
+    "usageTips": [
+      "Portez les lunettes dès que l'intensité lumineuse est élevée, même par temps couvert (les UV traversent les nuages).",
+      "En terrain enneigé, en altitude ou sur l'eau, la réverbération augmente fortement : gardez les verres en place.",
+      "Nettoyez les verres avec le microfibre fourni pour préserver le traitement anti-buée.",
+      "Rangez les lunettes dans leur étui pour éviter les rayures lors du transport."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté bénéfices pratiques",
+      "keyPoints": [
+        "Protection UV 100% pour vos yeux",
+        "Verres polarisés qui coupent les reflets et l'éblouissement",
+        "Légères (26 g) et bien maintenues pendant l'effort",
+        "Livrées avec étui et chiffon microfibre",
+        "Petit prix pour une véritable protection solaire"
+      ],
+      "sampleDescription": "Ces lunettes de sport protègent vos yeux du soleil et des reflets. Leurs verres polarisés réduisent l'éblouissement de la route ou de l'eau, et leur monture légère ne glisse pas quand vous courez ou pédalez. Votre regard reste au repos, même en pleine lumière. Un essentiel simple et abordable pour toutes vos sorties."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté performance et confort",
+      "keyPoints": [
+        "Verres polarisés catégorie 3 : contraste amélioré, éblouissement coupé",
+        "Filtration UV400 sur tout le spectre",
+        "Monture enveloppante base 8 pour une protection latérale",
+        "Embouts et nez antidérapants en TPR",
+        "Traitement anti-buée et anti-rayures"
+      ],
+      "sampleDescription": "Pensées pour l'effort, ces lunettes associent des verres polarisés catégorie 3 à une monture enveloppante base 8. Résultat : moins d'éblouissement, meilleur contraste et une protection latérale contre la lumière et les projections. Le nez et les embouts en TPR garantissent le maintien, et le traitement anti-buée préserve la vision claire. Filtration UV400 sur l'ensemble des verres."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Filtre catégorie 3, verres polarisés, UV400 (UVA/UVB/UVC)",
+        "Monture TR90 base 8, 26 g",
+        "Verre 62 mm, nez 14 mm, branche 125 mm",
+        "Anti-buée interne, anti-rayures externe",
+        "Embouts/nez TPR antidérapants, verres non interchangeables"
+      ],
+      "sampleDescription": "Lunettes de sport DECATHLON : verres polycarbonate polarisés catégorie 3 avec filtration UV400. Monture TR90 base 8, 26 g, largeur verre 62 mm, pont 14 mm, branches 125 mm. Traitement anti-buée sur la face interne et anti-rayures à l'extérieur. Nez et embouts en élastomère TPR pour le maintien. Verres non interchangeables. Livrées avec étui et microfibre."
+    }
+  }
+}

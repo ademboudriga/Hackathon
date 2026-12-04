@@ -1,0 +1,732 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900504",
+  "webLabel": "Maillot de natation 1 pièce NABAIJI",
+  "brandId": "2847",
+  "brandLabel": "NABAIJI",
+  "brandLogoId": "102345",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b102345/k$demo-nabaiji-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/nabaiji",
+  "mainParentCategory": "natation-0001-category-demo",
+  "categoriesNames": [
+    ["Natation"],
+    ["Natation", "Maillots de bain"],
+    ["Natation", "Maillots de bain", "Maillots de bain une pièce"]
+  ],
+  "categories": [
+    "natation-cat-0001",
+    "natation-cat-0002",
+    "natation-cat-0003"
+  ],
+  "categoryLocationTriggers": [
+    "Natation",
+    "Maillots de bain",
+    "Natation piscine",
+    "Natation mer",
+    "Maillot une pièce"
+  ],
+  "commercialProductNature": {
+    "id": "980",
+    "label": "maillot de natation"
+  },
+  "productNatureGroupLevel1": {
+    "id": "150",
+    "label": "textile"
+  },
+  "productNatureGroupLevel2": {
+    "id": "540",
+    "label": "maillots de bain et de natation"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "TEXTILE",
+  "natureLabel": "maillot de natation",
+  "productNatureId": "93003",
+  "catchline": "Un maillot une pièce résistant au chlore, pensé pour enchaîner les longueurs en piscine comme les baignades en mer.",
+  "description": "Ce maillot de natation une pièce NABAIJI est conçu pour les nageuses qui enchaînent les séances. Sa matière Xtra Life Lycra (78% polyamide recyclé, 22% élasthanne) résiste jusqu'à environ 100 heures en piscine chlorée en préservant sa forme et son élasticité. Les bretelles et la coupe une pièce maintiennent le maillot en place pendant les mouvements de nage, sans gêner l'amplitude. La doublure avant assure un bon confort et une opacité durable dans l'eau. Le séchage est rapide et la matière offre une protection UV UPF 50+ pour les baignades en extérieur et en mer.",
+  "designedFor": "la nageuse qui cherche un maillot une pièce durable et gainant, adapté aux séances régulières en piscine comme aux baignades en mer.",
+  "genders": [
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7401",
+          "label": "noir",
+          "hexa": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7402",
+          "label": "bleu marine",
+          "hexa": "#16305A"
+        }
+      ]
+    },
+    {
+      "channels": ["CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7403",
+          "label": "rose",
+          "hexa": "#D6488B"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "150 g",
+  "maintenanceAdv": "Rincez le maillot à l'eau claire après chaque séance en piscine ou en mer pour éliminer chlore et sel. Lavez à la main ou en machine à 30-40°C. N'utilisez pas d'adoucissant ni de séchage en machine à haute température. Séchez à plat, à l'ombre.",
+  "careInstructions": [
+    {
+      "id": "951",
+      "name": "Rincer à l'eau claire après chaque utilisation."
+    },
+    {
+      "id": "952",
+      "name": "Laver à 40°C maximum, programme délicat."
+    },
+    {
+      "id": "953",
+      "name": "Ne pas utiliser d'adoucissant."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "17",
+      "careSymbolLabel": "Température maximale de lavage de 40°C. Traitement normal.",
+      "careSymbolPicto": "82523"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.15",
+    "production": "4.80",
+    "total": "5.40",
+    "transport": "0.35",
+    "use": "0.10"
+  },
+  "labTests": "Les maillots NABAIJI sont testés en laboratoire : résistance au chlore, tenue de l'élasticité après lavages répétés, résistance à l'abrasion, opacité au mouillé et tenue des couleurs à l'eau salée. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "821",
+      "productBenefitLabel": "résistance au chlore",
+      "productBenefitValue": "Matière Xtra Life Lycra qui conserve sa forme jusqu'à environ 100 h d'exposition au chlore.",
+      "productBenefitPicto": "82740"
+    },
+    {
+      "productBenefitId": "822",
+      "productBenefitLabel": "maintien",
+      "productBenefitValue": "Coupe une pièce et bretelles qui tiennent en place pendant les mouvements de nage.",
+      "productBenefitPicto": "82741"
+    },
+    {
+      "productBenefitId": "823",
+      "productBenefitLabel": "séchage rapide",
+      "productBenefitValue": "Matière qui sèche vite pour ranger ou renfiler le maillot facilement.",
+      "productBenefitPicto": "82742"
+    },
+    {
+      "productBenefitId": "824",
+      "productBenefitLabel": "protection UV",
+      "productBenefitValue": "Protection UPF 50+ pour les séances en plein air et les baignades en mer.",
+      "productBenefitPicto": "82743"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "MATIÈRE XTRA LIFE LYCRA",
+      "functionalityValue": "Le maillot est tricoté en Xtra Life Lycra (78% polyamide recyclé, 22% élasthanne), une matière reconnue pour sa résistance au chlore et sa capacité à conserver son élasticité. Il garde sa forme et son maintien sur la durée, séance après séance."
+    },
+    {
+      "functionalityTitle": "COUPE UNE PIÈCE ET DOUBLURE",
+      "functionalityValue": "La coupe une pièce avec doublure avant enveloppe la silhouette et reste en place pendant les mouvements de nage. La doublure apporte confort et opacité, même mouillée."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "950",
+      "structurationTypeLabel": "type de maillot",
+      "structurationValueId": "9701",
+      "structurationValueLabel": "maillot une pièce"
+    },
+    {
+      "structurationValueStructurationTypeId": "951",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "9702",
+      "structurationValueLabel": "Xtra Life Lycra"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 305,
+      "sportLabel": "natation"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "182",
+      "sportGroupLabel": "natation"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-natation-discipline-001",
+      "name": "Natation loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-natation-activity-001",
+      "name": "Natation piscine"
+    },
+    {
+      "id": "demo-natation-activity-002",
+      "name": "Natation mer"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/maillot-de-natation-1-piece-nabaiji-noir/900504/900504-noir",
+  "supermodelPath": "maillot-de-natation-1-piece-nabaiji/_/R-p-900504",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 3,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 7,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900504",
+      "varianceCode": "demo-900504-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Maillot de natation 1 pièce NABAIJI noir",
+      "url": "p/maillot-de-natation-1-piece-nabaiji-noir/900504/900504-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "noir",
+          "colorHexa": "#1A1A1A"
+        }
+      ],
+      "composition": "78.0% Polyamide recyclé\n22.0% Élasthanne",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/maillot-natation/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/maillot-natation/face"
+              }
+            },
+            {
+              "url": "/images/products/maillot-natation/dos.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "dos",
+                "resource": "/images/products/maillot-natation/dos"
+              }
+            },
+            {
+              "url": "/images/products/maillot-natation/matiere.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "matiere",
+                "resource": "/images/products/maillot-natation/matiere"
+              }
+            },
+            {
+              "url": "/images/products/maillot-natation/bretelles.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "bretelles",
+                "resource": "/images/products/maillot-natation/bretelles"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900504-32",
+          "skuCode": "900504-32",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 25,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "32",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "32",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.13
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 32",
+          "gtins": ["370000900504001"]
+        },
+        {
+          "skuId": "demo-sku-900504-34",
+          "skuCode": "900504-34",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 41,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "34",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "34",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.135
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 34",
+          "gtins": ["370000900504002"]
+        },
+        {
+          "skuId": "demo-sku-900504-36",
+          "skuCode": "900504-36",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 58,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "36",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "36",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.14
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 36",
+          "gtins": ["370000900504003"]
+        },
+        {
+          "skuId": "demo-sku-900504-38",
+          "skuCode": "900504-38",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 52,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "38",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "38",
+          "sizeValueSortOrder": "4",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.145
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 38",
+          "gtins": ["370000900504004"]
+        },
+        {
+          "skuId": "demo-sku-900504-40",
+          "skuCode": "900504-40",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 39,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "40",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "40",
+          "sizeValueSortOrder": "5",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.15
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 40",
+          "gtins": ["370000900504005"]
+        },
+        {
+          "skuId": "demo-sku-900504-42",
+          "skuCode": "900504-42",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 22,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "42",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "42",
+          "sizeValueSortOrder": "6",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.155
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 42",
+          "gtins": ["370000900504006"]
+        },
+        {
+          "skuId": "demo-sku-900504-44",
+          "skuCode": "900504-44",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 0,
+          "price": 29.99,
+          "priceWithoutTaxes": 24.99,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "44",
+          "sizeGridId": "ZNAGE1",
+          "sizeValueLabel": "44",
+          "sizeValueSortOrder": "7",
+          "sizeGroups": [
+            {
+              "id": 9103,
+              "label": "taille maillot",
+              "sizeGroupItems": [
+                { "id": 91031, "label": "32", "order": 100 },
+                { "id": 91032, "label": "34", "order": 200 },
+                { "id": 91033, "label": "36", "order": 300 },
+                { "id": 91034, "label": "38", "order": 400 },
+                { "id": 91035, "label": "40", "order": 500 },
+                { "id": 91036, "label": "42", "order": 600 },
+                { "id": 91037, "label": "44", "order": 700 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.16
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Maillot de natation 1 pièce NABAIJI noir 44",
+          "gtins": ["370000900504007"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.58,
+    "count": 203,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-maillot-natation",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "simple",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 29.99,
+    "priceMin": 29.99,
+    "priceMax": 29.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "material": "Xtra Life Lycra : 78% polyamide recyclé / 22% élasthanne",
+    "chlorineResistance": "Jusqu'à environ 100 h en piscine chlorée",
+    "cut": "Une pièce",
+    "straps": "Bretelles intégrées, dos nage",
+    "lining": "Doublure avant intégrée",
+    "quickDry": "Oui — séchage rapide",
+    "uvProtection": "UPF 50+",
+    "sizes": "32 à 44",
+    "opening": "Enfilage par le haut, sans fermeture"
+  },
+  "materials": [
+    { "part": "Matière principale", "material": "Polyamide recyclé", "percentage": 78 },
+    { "part": "Matière principale", "material": "Élasthanne", "percentage": 22 }
+  ],
+  "dimensions": {
+    "length": 62,
+    "width": 34,
+    "height": 2,
+    "unit": "cm",
+    "note": "Dimensions approximatives du maillot en taille 38 à plat"
+  },
+  "weightSpec": {
+    "value": 150,
+    "unit": "g",
+    "note": "Poids approximatif en taille 40"
+  },
+  "relatedAccessories": [
+    { "name": "Lunettes de natation", "supermodelId": "900505", "relation": "indispensable" },
+    { "name": "Montre connectée GPS multisport KIPRUN 500", "supermodelId": "900401", "relation": "équipement" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection" }
+  ],
+  "sportSpecific": {
+    "activities": ["natation piscine", "natation mer"],
+    "usageConditions": "Adapté aux séances en piscine chlorée comme aux baignades en mer et en eau libre.",
+    "chlorineResistance": "Oui — matière Xtra Life Lycra résistante au chlore, jusqu'à environ 100 h.",
+    "uvProtection": "UPF 50+ pour les séances en extérieur.",
+    "quickDry": "Oui",
+    "usageTips": [
+      "Rincez le maillot à l'eau claire après chaque séance pour éliminer chlore et sel.",
+      "Évitez l'eau chaude et le sèche-linge qui altèrent l'élasticité de la matière.",
+      "Séchez à plat et à l'ombre pour préserver les couleurs.",
+      "Pour les baignades en mer, combinez-le avec des lunettes de natation et une protection solaire."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté durabilité",
+      "keyPoints": [
+        "Résiste au chlore : ne se détend pas malgré les séances",
+        "Coupe une pièce qui maintient bien au corps",
+        "Séchage rapide, facile à entretenir",
+        "Protection UV UPF 50+ pour l'extérieur",
+        "Tailles 32 à 44"
+      ],
+      "sampleDescription": "Ce maillot une pièce est parfait pour nager régulièrement : sa matière résiste au chlore de la piscine et ne se détend pas avec le temps. Il maintient bien le corps pendant les mouvements de nage et sèche vite après la séance. Sa protection UV UPF 50+ est un plus pour les baignades en mer ou en extérieur. Disponible du 32 au 44."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté pratique régulière",
+      "keyPoints": [
+        "Matière Xtra Life Lycra (78% polyamide recyclé / 22% élasthanne)",
+        "Réduit l'affaissement : résiste environ 100 h au chlore",
+        "Coupe une pièce avec bretelles et doublure avant",
+        "Séchage rapide et protection UPF 50+",
+        "Adapté piscine et mer"
+      ],
+      "sampleDescription": "Pensé pour la nage régulière, ce maillot une pièce NABAIJI utilise une matière Xtra Life Lycra, résistante à environ 100 heures de chlore, qui conserve forme et élasticité. La coupe une pièce, les bretelles et la doublure avant assurent maintien et confort. Le séchage est rapide et la protection UV UPF 50+ convient aux séances en extérieur. Il s'utilise en piscine comme en mer."
+    },
+    "expert": {
+      "tone": "technique et factuel",
+      "keyPoints": [
+        "Composition : 78% polyamide recyclé / 22% élasthanne",
+        "Résistance au chlore : environ 100 h",
+        "Coupe une pièce, doublure avant",
+        "Séchage rapide, UPF 50+",
+        "Tailles 32 à 44"
+      ],
+      "sampleDescription": "Maillot de natation une pièce NABAIJI, matière Xtra Life Lycra composée de 78% polyamide recyclé et 22% élasthanne. Résistance au chlore d'environ 100 heures, coupe une pièce avec bretelles et doublure avant intégrée. Séchage rapide, protection UV UPF 50+. Plage de tailles du 32 au 44, maintien prévu pour les mouvements de nage en piscine et en mer."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Decathlon Smart Sport — E-commerce sportif intelligent : Smart Description, Surfing Experience et IA contextuelle. Nuit de l'Info 2026." />
+    <meta name="theme-color" content="#003B5C" />
+    <title>Decathlon Smart Sport — Surfing & Smart Description</title>
+    <script>
+      try {
+        const prefs = JSON.parse(localStorage.getItem('dss_prefs') || '{}');
+        const root = document.documentElement;
+        const clamp = (value, min, max, fallback) => {
+          const number = Number(value);
+          return Number.isFinite(number) ? Math.min(max, Math.max(min, number)) : fallback;
+        };
+        root.classList.toggle('dark', prefs.theme === 'dark');
+        root.classList.toggle('anti-overload', prefs.antiOverload === true);
+        root.classList.toggle('simple-mode', prefs.simpleMode === true);
+        root.classList.toggle('dyslexia-font', prefs.dyslexiaFont === true);
+        root.classList.toggle('focus-mode', prefs.focusMode === true);
+        root.classList.toggle('ocean-sound-enabled', prefs.oceanSound === true);
+        root.dataset.colorVision = ['standard', 'protanopia', 'deuteranopia', 'tritanopia'].includes(prefs.colorVision)
+          ? prefs.colorVision
+          : 'standard';
+        root.style.setProperty('--font-scale', clamp(prefs.fontScale, 0.85, 1.6, 1));
+        root.style.setProperty('--line-height-body', clamp(prefs.lineSpacing, 1.3, 2, 1.55));
+        root.style.setProperty('--letter-spacing-body', `${clamp(prefs.letterSpacing, 0, 0.12, 0)}em`);
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

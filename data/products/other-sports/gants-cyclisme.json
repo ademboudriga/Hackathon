@@ -1,0 +1,595 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900503",
+  "webLabel": "Gants de cyclisme courts VAN RYSEL",
+  "brandId": "2140",
+  "brandLabel": "VAN RYSEL",
+  "brandLogoId": "75119",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b75119/k$demo-van-rysel-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/van-rysel",
+  "mainParentCategory": "velo-0001-category-demo",
+  "categoriesNames": [
+    ["Vélo"],
+    ["Vélo", "Gants de vélo"],
+    ["Vélo", "Gants de vélo", "Gants de cyclisme courts"]
+  ],
+  "categories": [
+    "velo-cat-0010",
+    "velo-cat-0011",
+    "velo-cat-0012"
+  ],
+  "categoryLocationTriggers": [
+    "Vélo",
+    "Gants de vélo",
+    "Cyclisme",
+    "Vélo route"
+  ],
+  "commercialProductNature": {
+    "id": "975",
+    "label": "gants de cyclisme"
+  },
+  "productNatureGroupLevel1": {
+    "id": "150",
+    "label": "textile"
+  },
+  "productNatureGroupLevel2": {
+    "id": "530",
+    "label": "gants et accessoires de cyclisme"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "TEXTILE",
+  "natureLabel": "gants de cyclisme",
+  "productNatureId": "93002",
+  "catchline": "Des gants courts et respirants pour garder une bonne prise sur le guidon et protéger les mains des vibrations.",
+  "description": "Ces gants de cyclisme courts VAN RYSEL sont conçus pour les sorties par temps chaud. La paume rembourrée de gel absorbe les vibrations de la route et limite les points de pression pour un meilleur confort sur les longues distances. Le dos en maille respirante évacue la transpiration, tandis que les bandes velcro ajustent fermement le poignet. Des zones antidérapantes en silicone garantissent une bonne prise sur les poignets et le guidon. Le bout des index est compatible avec les écrans tactiles, pour consulter un compteur ou un smartphone sans retirer les gants.",
+  "designedFor": "le cycliste qui recherche un gant court d'été confortable et respirant, avec un bon maintien et une protection contre les vibrations du guidon.",
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    },
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7301",
+          "label": "noir",
+          "hexa": "#111111"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7302",
+          "label": "noir rouge",
+          "hexa": "#C8102E"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "58 g",
+  "maintenanceAdv": "Lavez les gants à la main ou en machine à 30-40°C avec un programme délicat. Fermez les velcros avant lavage pour éviter qu'ils n'accrochent la maille. Ne pas utiliser d'adoucissant. Séchage à basse température, à l'abri du soleil direct.",
+  "careInstructions": [
+    {
+      "id": "941",
+      "name": "Fermer les velcros avant le lavage."
+    },
+    {
+      "id": "942",
+      "name": "Laver à 40°C maximum, programme délicat."
+    },
+    {
+      "id": "943",
+      "name": "Ne pas utiliser d'adoucissant."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "17",
+      "careSymbolLabel": "Température maximale de lavage de 40°C. Traitement normal.",
+      "careSymbolPicto": "82523"
+    },
+    {
+      "careSymbolId": "16",
+      "careSymbolLabel": "Séchage en sèche-linge à basse température (60°C max).",
+      "careSymbolPicto": "82504"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.10",
+    "production": "3.20",
+    "total": "3.60",
+    "transport": "0.25",
+    "use": "0.05"
+  },
+  "labTests": "Les gants VAN RYSEL sont testés en laboratoire : résistance à l'abrasion de la paume, tenue des coutures, maintien du rembourrage gel après lavages répétés et déperlance du dos en maille. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "811",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Rembourrage gel sur la paume qui absorbe les vibrations de la route.",
+      "productBenefitPicto": "82730"
+    },
+    {
+      "productBenefitId": "812",
+      "productBenefitLabel": "respirabilité",
+      "productBenefitValue": "Dos en maille respirante pour évacuer la transpiration par temps chaud.",
+      "productBenefitPicto": "82731"
+    },
+    {
+      "productBenefitId": "813",
+      "productBenefitLabel": "adhérence",
+      "productBenefitValue": "Zones antidérapantes en silicone pour garder une bonne prise sur le guidon.",
+      "productBenefitPicto": "82732"
+    },
+    {
+      "productBenefitId": "814",
+      "productBenefitLabel": "praticité",
+      "productBenefitValue": "Bout des index compatible avec les écrans tactiles.",
+      "productBenefitPicto": "82733"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "PAUME REMBOURRÉE GEL",
+      "functionalityValue": "Le rembourrage gel situé sous la paume absorbe les vibrations transmises par le guidon et répartit la pression, ce qui réduit les fourmillements et les points de compression lors des longues sorties."
+    },
+    {
+      "functionalityTitle": "FERMETURE VELCRO ET PRISE ANTIDÉRAPANTE",
+      "functionalityValue": "La bande velcro ajuste le gant au poignet pour un maintien ferme. Des inserts en silicone sur la paume augmentent l'adhérence sur les poignets et le guidon, y compris lorsque la main transpire."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "940",
+      "structurationTypeLabel": "type de gant",
+      "structurationValueId": "9601",
+      "structurationValueLabel": "gant court été"
+    },
+    {
+      "structurationValueStructurationTypeId": "941",
+      "structurationTypeLabel": "rembourrage",
+      "structurationValueId": "9602",
+      "structurationValueLabel": "gel"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 201,
+      "sportLabel": "cyclisme"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "181",
+      "sportGroupLabel": "cyclisme"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-velo-discipline-002",
+      "name": "Cyclisme route"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-velo-activity-004",
+      "name": "Vélo route"
+    },
+    {
+      "id": "demo-velo-activity-005",
+      "name": "Vélo ville"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/gants-cyclisme-courts-van-rysel-noir/900503/900503-noir",
+  "supermodelPath": "gants-cyclisme-courts-van-rysel/_/R-p-900503",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 4,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900503",
+      "varianceCode": "demo-900503-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Gants de cyclisme courts VAN RYSEL noir",
+      "url": "p/gants-cyclisme-courts-van-rysel-noir/900503/900503-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "noir",
+          "colorHexa": "#111111"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "noir",
+          "colorHexa": "#111111"
+        }
+      ],
+      "composition": "Paume : 60.0% Polyamide, 40.0% Polyuréthane\nDos : 85.0% Polyester, 15.0% Élasthanne\nRembourrage : 100.0% Gel polyuréthane\nFermeture : 100.0% Nylon (velcro)",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/gants-cyclisme/paume.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "paume",
+                "resource": "/images/products/gants-cyclisme/paume"
+              }
+            },
+            {
+              "url": "/images/products/gants-cyclisme/dos.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "dos",
+                "resource": "/images/products/gants-cyclisme/dos"
+              }
+            },
+            {
+              "url": "/images/products/gants-cyclisme/fermeture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "fermeture",
+                "resource": "/images/products/gants-cyclisme/fermeture"
+              }
+            },
+            {
+              "url": "/images/products/gants-cyclisme/detail.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "detail",
+                "resource": "/images/products/gants-cyclisme/detail"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900503-s",
+          "skuCode": "900503-S",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 55,
+          "price": 14.99,
+          "priceWithoutTaxes": 12.49,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "S",
+          "sizeGridId": "ZGANT1",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9102,
+              "label": "taille gant",
+              "sizeGroupItems": [
+                { "id": 91021, "label": "S", "order": 100 },
+                { "id": 91022, "label": "M", "order": 200 },
+                { "id": 91023, "label": "L", "order": 300 },
+                { "id": 91024, "label": "XL", "order": 400 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.05
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Gants de cyclisme courts VAN RYSEL noir S",
+          "gtins": ["370000900503001"]
+        },
+        {
+          "skuId": "demo-sku-900503-m",
+          "skuCode": "900503-M",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 70,
+          "price": 14.99,
+          "priceWithoutTaxes": 12.49,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "M",
+          "sizeGridId": "ZGANT1",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9102,
+              "label": "taille gant",
+              "sizeGroupItems": [
+                { "id": 91021, "label": "S", "order": 100 },
+                { "id": 91022, "label": "M", "order": 200 },
+                { "id": 91023, "label": "L", "order": 300 },
+                { "id": 91024, "label": "XL", "order": 400 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.057
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Gants de cyclisme courts VAN RYSEL noir M",
+          "gtins": ["370000900503002"]
+        },
+        {
+          "skuId": "demo-sku-900503-l",
+          "skuCode": "900503-L",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 44,
+          "price": 14.99,
+          "priceWithoutTaxes": 12.49,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "L",
+          "sizeGridId": "ZGANT1",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9102,
+              "label": "taille gant",
+              "sizeGroupItems": [
+                { "id": 91021, "label": "S", "order": 100 },
+                { "id": 91022, "label": "M", "order": 200 },
+                { "id": 91023, "label": "L", "order": 300 },
+                { "id": 91024, "label": "XL", "order": 400 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.061
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Gants de cyclisme courts VAN RYSEL noir L",
+          "gtins": ["370000900503003"]
+        },
+        {
+          "skuId": "demo-sku-900503-xl",
+          "skuCode": "900503-XL",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 0,
+          "price": 14.99,
+          "priceWithoutTaxes": 12.49,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "XL",
+          "sizeGridId": "ZGANT1",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": "4",
+          "sizeGroups": [
+            {
+              "id": 9102,
+              "label": "taille gant",
+              "sizeGroupItems": [
+                { "id": 91021, "label": "S", "order": 100 },
+                { "id": 91022, "label": "M", "order": 200 },
+                { "id": 91023, "label": "L", "order": 300 },
+                { "id": 91024, "label": "XL", "order": 400 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.065
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Gants de cyclisme courts VAN RYSEL noir XL",
+          "gtins": ["370000900503004"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.35,
+    "count": 92,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-gants-cyclisme",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "simple",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 14.99,
+    "priceMin": 14.99,
+    "priceMax": 14.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "type": "Gants courts d'été",
+    "padding": "Rembourrage gel sur la paume",
+    "palmMaterial": "Textile synthetic (polyamide / polyuréthane)",
+    "backMaterial": "Maille respirante (polyester / élasthanne)",
+    "closure": "Bande velcro au poignet",
+    "gripZones": "Zone antidérapante en silicone sur la paume",
+    "touchscreen": "Compatible écran tactile (bout des index)",
+    "sizes": "S, M, L, XL",
+    "fit": "Coupe ajustée, préformée pour la position sur le guidon"
+  },
+  "materials": [
+    { "part": "Paume", "material": "Polyamide / polyuréthane", "percentage": 55 },
+    { "part": "Dos", "material": "Polyester / élasthanne", "percentage": 30 },
+    { "part": "Rembourrage", "material": "Gel polyuréthane", "percentage": 10 },
+    { "part": "Fermeture", "material": "Nylon (velcro)", "percentage": 5 }
+  ],
+  "dimensions": {
+    "length": 21,
+    "width": 10,
+    "height": 2,
+    "unit": "cm",
+    "note": "Dimensions approximatives du gant en taille M à plat"
+  },
+  "weightSpec": {
+    "value": 58,
+    "unit": "g",
+    "note": "Poids moyen de la paire en taille M"
+  },
+  "relatedAccessories": [
+    { "name": "Casque de vélo", "supermodelId": "900502", "relation": "sécurité" },
+    { "name": "Lunettes de soleil sport", "supermodelId": "900402", "relation": "complément" },
+    { "name": "Montre connectée GPS multisport KIPRUN 500", "supermodelId": "900401", "relation": "équipement" }
+  ],
+  "sportSpecific": {
+    "activities": ["vélo route", "vélo ville", "cyclisme"],
+    "usageConditions": "Gant court réservé aux températures douces à chaudes ; déconseillé par grand froid.",
+    "protection": "Rembourrage gel contre les vibrations et zones antidérapantes en silicone.",
+    "temperatureRange": "Au-dessus de 12°C (confort optimal entre 18 et 30°C).",
+    "touchscreenCompatibility": "Oui — bout des index utilisable sur les écrans capacitifs.",
+    "usageTips": [
+      "Réglage : serrez le velcro sans comprimer le poignet pour préserver la circulation.",
+      "Retournez les gants avant lavage et fermez les velcros pour ne pas abîmer la maille.",
+      "Rincez à l'eau claire en cas de transpiration importante pour préserver le rembourrage.",
+      "Testez la compatibilité tactile avant de rouler pour consulter votre compteur sans retirer le gant."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, orienté confort et budget",
+      "keyPoints": [
+        "Protège les mains et limite les ampoules",
+        "Paume rembourrée gel pour plus de confort",
+        "Dos respirant : les mains ne transpirent pas trop",
+        "Velcro pour bien ajuster le poignet",
+        "Petit prix pour un bon confort"
+      ],
+      "sampleDescription": "Si vous commencez le vélo, ces gants vous évitent les mains irritées et les ampoules. La paume est rembourrée de gel pour que le guidon soit plus confortable, et le dos en maille laisse respirer la main quand il fait chaud. Le velcro permet de bien serrer au poignet. Un petit accessoire simple et pas cher pour rouler plus confortablement."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté usage régulier",
+      "keyPoints": [
+        "Rembourrage gel qui absorbe les vibrations sur les longues sorties",
+        "Dos en maille respirante et coupe préformée",
+        "Zones antidérapantes en silicone pour la prise",
+        "Velcro pour un maintien ferme du poignet",
+        "Bout des index compatible écran tactile",
+        "Tailles S à XL"
+      ],
+      "sampleDescription": "Pour les sorties régulières par temps chaud, ces gants courts VAN RYSEL combinent une paume rembourrée de gel qui absorbe les vibrations et un dos en maille respirante qui évacue la transpiration. Les inserts en silicone améliorent la prise sur le guidon et le velcro ajuste le poignet. Le bout des index fonctionne sur les écrans tactiles. Disponibles de S à XL."
+    },
+    "expert": {
+      "tone": "technique et factuel",
+      "keyPoints": [
+        "Gant court été : paume synthétique, dos maille polyester/élasthanne",
+        "Rembourrage gel polyuréthane sur la paume",
+        "Zones antidérapantes silicone",
+        "Fermeture velcro nylon au poignet",
+        "Compatible écran tactile",
+        "Tailles S / M / L / XL"
+      ],
+      "sampleDescription": "Gant de cyclisme court VAN RYSEL. Paume en textile synthétique (polyamide/polyuréthane) avec rembourrage gel polyuréthane et inserts antidérapants silicone. Dos en maille respirante polyester/élasthanne. Fermeture velcro nylon. Bout des index compatible écran tactile. Tailles S, M, L et XL, poids moyen 58 g la paire en M."
+    }
+  }
+}

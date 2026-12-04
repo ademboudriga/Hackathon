@@ -1,0 +1,476 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===================================================================
+   Decathlon Smart Sport — Styles globaux et design system
+   =================================================================== */
+
+:root {
+  --ocean-abyss: #082f49;
+  --ocean-depth: #0a4763;
+  --ocean-current: #087f9a;
+  --ocean-turquoise: #54c2bf;
+  --ocean-foam: #e8f5f3;
+  --ocean-sand: #f4efe5;
+  --ocean-coral: #e77e67;
+  --ocean-sun: #f2c75c;
+  --accent: var(--ocean-current);
+  --accent-2: var(--ocean-turquoise);
+  --surface: var(--ocean-foam);
+  --hero-gradient: linear-gradient(125deg, var(--ocean-abyss), var(--ocean-current));
+  --hero-ink: #ffffff;
+  --radius-card: 1.5rem;
+  --radius-control: 0.875rem;
+  --shadow-soft: 0 12px 36px -20px rgb(8 47 73 / 28%);
+  --shadow-lift: 0 22px 48px -24px rgb(8 47 73 / 42%);
+  --space-section: clamp(3.5rem, 8vw, 7rem);
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --line-height-body: 1.55;
+  --letter-spacing-body: 0;
+  --font-scale: 1;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+}
+
+body {
+  @apply bg-deca-sand text-deca-deep dark:bg-deca-navy dark:text-slate-100;
+  font-family: var(--font-body);
+  line-height: var(--line-height-body);
+  letter-spacing: var(--letter-spacing-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dyslexia-font body {
+  font-family: 'Atkinson Hyperlegible', var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Accessibilité : focus visible clair sur tous les éléments interactifs. */
+:focus-visible {
+  @apply outline-none ring-2 ring-deca-blue ring-offset-2 ring-offset-white dark:ring-offset-deca-navy;
+}
+
+html[data-color-vision="protanopia"] {
+  --a11y-negative: #0072b2;
+  --a11y-positive: #a35c00;
+}
+html[data-color-vision="deuteranopia"] {
+  --a11y-negative: #c34e00;
+  --a11y-positive: #0072b2;
+}
+html[data-color-vision="tritanopia"] {
+  --a11y-negative: #a33e00;
+  --a11y-positive: #006b54;
+}
+html[data-color-vision="protanopia"] :is(.text-red-500, .text-red-600, .text-red-700, [class~="dark:text-red-400"]) {
+  color: var(--a11y-negative) !important;
+}
+html[data-color-vision="protanopia"] :is(.text-emerald-600, .text-green-600, [class~="dark:text-emerald-400"]) {
+  color: var(--a11y-positive) !important;
+}
+html[data-color-vision="deuteranopia"] :is(.text-red-500, .text-red-600, .text-red-700, [class~="dark:text-red-400"]) {
+  color: var(--a11y-negative) !important;
+}
+html[data-color-vision="deuteranopia"] :is(.text-emerald-600, .text-green-600, [class~="dark:text-emerald-400"]) {
+  color: var(--a11y-positive) !important;
+}
+html[data-color-vision="tritanopia"] :is(.text-red-500, .text-red-600, .text-red-700, [class~="dark:text-red-400"]) {
+  color: var(--a11y-negative) !important;
+}
+html[data-color-vision="tritanopia"] :is(.text-emerald-600, .text-green-600, [class~="dark:text-emerald-400"]) {
+  color: var(--a11y-positive) !important;
+}
+
+.speech-highlight-caption mark {
+  border-radius: 0.25rem;
+  background: #ffe28a;
+  color: #172b38;
+  padding: 0.05rem 0.2rem;
+}
+
+/* Réduction des animations pour les utilisateurs qui le demandent. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Mode anti-surcharge cognitive : masque les éléments secondaires. */
+.anti-overload .secondary-detail {
+  display: none !important;
+}
+.anti-overload {
+  --tw-prose-body: inherit;
+}
+.anti-overload main {
+  --content-density: comfortable;
+}
+.anti-overload *,
+.anti-overload *::before,
+.anti-overload *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+.anti-overload [style*="transform"],
+.anti-overload [style*="opacity"],
+.anti-overload [style*="clip-path"] {
+  transform: none !important;
+  opacity: 1 !important;
+  clip-path: none !important;
+}
+.anti-overload .ocean-decoration,
+.anti-overload .decorative-wave,
+.anti-overload .product-art-pattern {
+  display: none !important;
+}
+
+/* Scrollbar discrète */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { @apply bg-deca-blue/40 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-deca-blue/70; }
+
+@layer components {
+  .container-app {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold
+           transition-all duration-200 focus-visible:ring-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-deca-ocean text-white hover:bg-deca-deep active:scale-[0.98] shadow-sm;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-deca-deep border border-deca-deep/15 hover:border-deca-blue hover:text-deca-blue
+           dark:bg-white/5 dark:text-slate-100 dark:border-white/15 dark:hover:border-deca-blue;
+  }
+  .btn-ghost {
+    @apply btn text-deca-deep hover:bg-deca-blue/10 dark:text-slate-200 dark:hover:bg-white/10;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700;
+  }
+
+  .card {
+    @apply rounded-2xl bg-white shadow-card border border-deca-deep/5
+           dark:bg-white/5 dark:border-white/10;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-deca-deep/15 bg-white px-3.5 py-2.5 text-sm
+           placeholder:text-slate-400 focus:border-deca-blue focus:ring-2 focus:ring-deca-blue/30
+           dark:bg-white/5 dark:border-white/15 dark:text-slate-100;
+  }
+
+  .label {
+    @apply block text-sm font-semibold mb-1.5 text-deca-deep dark:text-slate-200;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+
+  .section-title {
+    @apply text-2xl sm:text-3xl font-extrabold tracking-tight text-deca-deep dark:text-white;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium
+           border-deca-deep/15 dark:border-white/15 cursor-pointer transition-colors;
+  }
+  .chip-active {
+    /* Fond océan : le blanc sur #0082C3 ne passe pas le ratio AA. */
+    @apply bg-deca-ocean text-white border-deca-ocean;
+  }
+
+  .product-art-banner {
+    background: var(--hero-gradient);
+    border-color: var(--art-tint);
+    color: var(--hero-ink);
+    transition: background 800ms ease, color 400ms ease;
+  }
+  .product-art-accent {
+    color: var(--art-ink);
+  }
+  .product-art-title {
+    color: var(--hero-ink);
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 5.5rem);
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+    text-wrap: balance;
+  }
+  .product-art-page {
+    --art-accent: var(--accent);
+    --art-surface: var(--surface);
+    --art-tint: var(--accent-2);
+    transition: color 500ms ease;
+  }
+  .product-art-pattern {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.38;
+  }
+  .product-art-gallery-frame > .product-art-pattern {
+    z-index: 20;
+    opacity: 0.13;
+    mix-blend-mode: multiply;
+  }
+  .product-art-pattern--stripes {
+    background: repeating-linear-gradient(135deg, transparent 0 18px, color-mix(in srgb, var(--art-accent) 20%, transparent) 19px 21px);
+  }
+  .product-art-pattern--terrain,
+  .product-art-pattern--grid {
+    background-image:
+      linear-gradient(color-mix(in srgb, var(--art-accent) 18%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--art-accent) 18%, transparent) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .product-art-pattern--wave,
+  .product-art-pattern--ribbon {
+    background:
+      radial-gradient(ellipse at 12% 110%, transparent 0 42%, color-mix(in srgb, var(--art-accent) 24%, transparent) 43% 44%, transparent 45% 52%, color-mix(in srgb, var(--art-accent) 17%, transparent) 53% 54%, transparent 55%),
+      radial-gradient(ellipse at 92% -10%, transparent 0 48%, color-mix(in srgb, var(--art-accent) 16%, transparent) 49% 50%, transparent 51%);
+  }
+  .product-art-pattern--slash,
+  .product-art-pattern--diagonal {
+    background: repeating-linear-gradient(145deg, transparent 0 30px, color-mix(in srgb, var(--art-accent) 15%, transparent) 31px 38px, transparent 39px 58px);
+  }
+  .product-art-pattern--ripple,
+  .product-art-pattern--orbit,
+  .product-art-pattern--lens {
+    background: repeating-radial-gradient(circle at 82% 48%, transparent 0 16px, color-mix(in srgb, var(--art-accent) 20%, transparent) 17px 19px, transparent 20px 31px);
+  }
+  .product-art-pattern--curve {
+    background:
+      radial-gradient(ellipse at 100% 100%, color-mix(in srgb, var(--art-accent) 20%, transparent) 0 18%, transparent 19%),
+      radial-gradient(ellipse at 100% 100%, transparent 0 31%, color-mix(in srgb, var(--art-accent) 18%, transparent) 32% 33%, transparent 34% 47%, color-mix(in srgb, var(--art-accent) 12%, transparent) 48% 49%, transparent 50%);
+  }
+  .product-art-pattern--bubbles {
+    background-image: radial-gradient(circle, color-mix(in srgb, var(--art-accent) 24%, transparent) 2px, transparent 3px);
+    background-size: 31px 31px;
+    background-position: 9px 7px;
+  }
+  .product-art-pattern--loop {
+    background:
+      radial-gradient(ellipse at 80% 50%, transparent 0 20%, color-mix(in srgb, var(--art-accent) 19%, transparent) 21% 23%, transparent 24% 35%, color-mix(in srgb, var(--art-accent) 14%, transparent) 36% 38%, transparent 39%);
+  }
+  .product-art-pattern--grain {
+    background-image: radial-gradient(color-mix(in srgb, var(--art-accent) 22%, transparent) 1.2px, transparent 1.5px);
+    background-size: 12px 12px;
+  }
+  .product-art-pattern--layers {
+    background: repeating-linear-gradient(0deg, transparent 0 19px, color-mix(in srgb, var(--art-accent) 16%, transparent) 20px 22px);
+  }
+  .product-art-pattern--prism {
+    background: conic-gradient(from 210deg at 85% 40%, transparent 0 8%, color-mix(in srgb, var(--art-accent) 18%, transparent) 8.5% 9%, transparent 9.5% 17%, color-mix(in srgb, var(--art-accent) 12%, transparent) 17.5% 18%, transparent 18.5%);
+  }
+  .product-art-pattern--sun {
+    background:
+      repeating-conic-gradient(from 0deg at 85% 30%, transparent 0deg 13deg, color-mix(in srgb, var(--art-accent) 13%, transparent) 14deg 16deg, transparent 17deg 30deg),
+      radial-gradient(circle at 85% 30%, color-mix(in srgb, var(--art-accent) 18%, transparent) 0 13%, transparent 13.5%);
+  }
+  .product-art-pattern--shield {
+    background:
+      linear-gradient(30deg, transparent 48%, color-mix(in srgb, var(--art-accent) 17%, transparent) 49% 50%, transparent 51%) 0 0 / 38px 38px,
+      linear-gradient(-30deg, transparent 48%, color-mix(in srgb, var(--art-accent) 17%, transparent) 49% 50%, transparent 51%) 0 0 / 38px 38px;
+  }
+  .product-art-pattern--motion,
+  .product-art-pattern--aero {
+    background: repeating-linear-gradient(165deg, transparent 0 22px, color-mix(in srgb, var(--art-accent) 15%, transparent) 23px 25px, transparent 26px 39px);
+  }
+  .product-art-pattern--mesh {
+    background:
+      repeating-linear-gradient(45deg, transparent 0 12px, color-mix(in srgb, var(--art-accent) 14%, transparent) 13px 14px),
+      repeating-linear-gradient(-45deg, transparent 0 12px, color-mix(in srgb, var(--art-accent) 14%, transparent) 13px 14px);
+  }
+
+  .product-card-tilt {
+    transform-style: preserve-3d;
+    transition: translate 250ms ease, rotate 250ms ease, scale 250ms ease, box-shadow 250ms ease;
+  }
+  .product-card-tilt:hover,
+  .product-card-tilt:focus-within {
+    translate: 0 -3px;
+    rotate: 0.45deg;
+    scale: 1.01;
+    box-shadow: var(--shadow-lift);
+  }
+  .cart-wave-button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .cart-wave-button::before {
+    position: absolute;
+    z-index: -1;
+    right: -20%;
+    bottom: -95%;
+    left: -20%;
+    height: 150%;
+    content: '';
+    border-radius: 48% 52% 0 0;
+    background: color-mix(in srgb, var(--accent, #0082c3) 65%, #ffffff);
+    transform: rotate(-4deg);
+    transition: bottom 500ms cubic-bezier(.2,.75,.25,1);
+  }
+  .cart-wave-button:hover::before,
+  .cart-wave-button:focus-visible::before {
+    bottom: -62%;
+  }
+  .cart-wave-button > span {
+    position: relative;
+    z-index: 1;
+  }
+  .cart-flight-board {
+    position: fixed;
+    z-index: 120;
+    width: 44px;
+    height: 12px;
+    pointer-events: none;
+    border-radius: 80% 20% 20% 80%;
+    box-shadow: inset -8px 0 0 rgb(255 255 255 / 28%);
+    transform: rotate(-18deg);
+    transition: transform 650ms cubic-bezier(.2,.75,.2,1), opacity 650ms ease;
+  }
+  .cart-flight-board.is-moving {
+    transform: translate(var(--flight-x), var(--flight-y)) scale(.16) rotate(55deg);
+    opacity: 0;
+  }
+  .not-found-404 {
+    animation: not-found-drift 4s ease-in-out infinite;
+  }
+}
+
+.decorative-wave {
+  display: block;
+  overflow: visible;
+  transform: translateY(calc(var(--water-rise, 0px) * -1));
+  transition: transform 350ms ease-out;
+}
+.wave-layer {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.wave-layer--back {
+  animation: wave-drift 15s ease-in-out infinite alternate;
+}
+.wave-layer--middle {
+  animation: wave-drift 11s ease-in-out infinite alternate-reverse;
+}
+.wave-layer--front {
+  animation: wave-drift 8s ease-in-out infinite alternate;
+}
+.product-art-page {
+  --accent: #087f9a;
+  --accent-2: #54c2bf;
+  --surface: #e8f5f3;
+  --hero-gradient: linear-gradient(125deg, #e8f5f3, #cce9e4);
+  --hero-ink: #082f49;
+  --art-accent: var(--accent);
+  --art-surface: var(--surface);
+  --art-tint: var(--accent-2);
+}
+
+@keyframes wave-drift {
+  from { transform: translateX(-1.2%) scaleY(0.96); }
+  to { transform: translateX(1.2%) scaleY(1.04); }
+}
+@keyframes not-found-drift {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (max-width: 639px) {
+  .product-card-tilt:hover,
+  .product-card-tilt:focus-within {
+    translate: 0 -2px;
+    rotate: 0deg;
+    scale: 1;
+  }
+}
+
+/* ===================================================================
+   Plancher de contraste WCAG AA (audit axe-core)
+   Les teintes de texte secondaire ci-dessous étaient trop claires
+   (ratios < 4,5:1 sur fond clair). On relève uniquement la couleur du
+   texte : les bordures et fonds qui partagent le même nom de couleur
+   ne sont pas touchés.
+   =================================================================== */
+.text-deca-deep\/30,
+.text-deca-deep\/40,
+.text-deca-deep\/50,
+.text-deca-deep\/55,
+.text-deca-deep\/60,
+.text-deca-deep\/65 {
+  color: rgb(0 59 92 / 0.75);
+}
+
+/* Le bleu Decathlon (#0082C3) reste un accent graphique : trop clair
+   pour du texte courant (3,7:1). On le remplace par sa déclinaison
+   océan en clair, et par une teinte lumineuse en mode sombre. */
+.text-deca-blue {
+  color: #0a6e9e;
+}
+.hover\:text-deca-blue:hover {
+  color: #0a6e9e;
+}
+.dark .text-deca-blue,
+.dark .hover\:text-deca-blue:hover {
+  color: #7dd3fc;
+}
+
+/* Accents sémantiques : versions foncées pour atteindre 4,5:1. */
+.text-emerald-600 {
+  color: #047857;
+}
+.text-red-600 {
+  color: #b91c1c;
+}
+.text-amber-600 {
+  color: #b45309;
+}
+.text-amber-700 {
+  color: #92400e;
+}
+
+/* Fond bleu Decathlon ou rouge vif derrière du texte blanc : le ratio
+   n'atteint pas 4,5:1. On assombrit uniquement ces combinaisons. */
+.bg-deca-blue.text-white {
+  background-color: #0a6e9e;
+}
+.bg-red-500.text-white {
+  background-color: #dc2626;
+}
+
+/* Skeleton shimmer */
+.skeleton {
+  @apply relative overflow-hidden bg-deca-deep/10 dark:bg-white/10 rounded-xl;
+}
+.skeleton::after {
+  content: '';
+  @apply absolute inset-0 -translate-x-full;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+  animation: shimmer 1.6s infinite;
+}

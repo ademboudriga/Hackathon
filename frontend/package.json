@@ -1,0 +1,30 @@
+{
+  "name": "decathlon-smart-sport-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Frontend Decathlon Smart Sport - Nuit de l'Info 2026 (Smart Description + Surfing + IA)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/lib/surfScore.test.js src/lib/gearRules.test.js src/lib/sessionInsights.test.js src/lib/reminders.test.js src/lib/recommendation.test.js src/lib/packRules.test.js src/lib/gearGaps.test.js src/lib/errorMessage.test.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "framer-motion": "^11.11.9",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.451.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0",
+    "recharts": "^2.13.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.10"
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900403",
+  "webLabel": "Crème solaire sport SPF 50+ résistante à l'eau 200 ml",
+  "brandId": "2587",
+  "brandLabel": "DECATHLON",
+  "brandLogoId": "101024",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b101024/k$bccc04b079dfd91ba4b41c8c01d03ee0/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/decathlon",
+  "mainParentCategory": "accessoire-0002-category-demo",
+  "categoriesNames": [
+    ["Accessoires sport"],
+    ["Accessoires sport", "Protection solaire"],
+    ["Accessoires sport", "Protection solaire", "Crèmes solaires de sport"]
+  ],
+  "categories": [
+    "acc-cat-0101",
+    "acc-cat-0102",
+    "acc-cat-0103"
+  ],
+  "categoryLocationTriggers": [
+    "Protection solaire",
+    "Crème solaire",
+    "Sport nautique",
+    "Running",
+    "Surf",
+    "Outdoor"
+  ],
+  "commercialProductNature": {
+    "id": "980",
+    "label": "crème solaire de sport"
+  },
+  "productNatureGroupLevel1": {
+    "id": "132",
+    "label": "hygiène et soin"
+  },
+  "productNatureGroupLevel2": {
+    "id": "525",
+    "label": "protection solaire"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "CONSOMMABLE",
+  "natureLabel": "crème solaire de sport",
+  "productNatureId": "93003",
+  "catchline": "Une crème solaire sport SPF 50+ à large spectre, résistante à l'eau et à la sueur, qui protège même pendant les sessions nautiques prolongées.",
+  "description": "Cette crème solaire de sport offre une très haute protection SPF 50+ à large spectre UVA/UVB pour les peaux exposées au soleil lors des activités en extérieur et en milieu aquatique. Sa formule résiste jusqu'à 4 heures en immersion et s'applique sur peau humide ou mains mouillées, ce qui la rend pratique avant d'entrer dans l'eau ou de repartir pour un run. Fluide et sans parfum, elle pénètre rapidement sans laisser de film gras et convient à toute la famille. Le tube de 200 ml est conforme au format cabine pour le voyage.",
+  "designedFor": "le sportif et le pratiquant de sports nautiques qui a besoin d'une protection solaire très haute, tenace dans l'eau et facile à appliquer en extérieur.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    },
+    {
+      "id": "a1b2c3d4-0000-0000-0000-enfant00001",
+      "name": "Enfant"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7301",
+          "label": "blanc",
+          "hexa": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "0",
+  "communicationWeight": "240 g",
+  "maintenanceAdv": "Conservez le tube fermé, à l'abri du soleil et à une température inférieure à 25°C. Refermez bien le bouchon après chaque utilisation. Respectez la date de péremption indiquée sur le tube et n'utilisez pas le produit s'il a changé d'aspect ou d'odeur.",
+  "careInstructions": [
+    {
+      "id": "931",
+      "name": "Refermer le tube après chaque utilisation."
+    },
+    {
+      "id": "932",
+      "name": "Stocker à l'abri de la chaleur et du soleil direct."
+    },
+    {
+      "id": "933",
+      "name": "Ne pas utiliser après la date de péremption."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.08",
+    "production": "1.90",
+    "total": "2.30",
+    "transport": "0.22",
+    "use": "0.10"
+  },
+  "labTests": "La protection solaire est évaluée en laboratoire selon les méthodes normalisées de mesure du SPF (in vivo) et du ratio UVA/UVB (in vitro), ainsi que la résistance à l'eau par bains d'immersion répétés. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "721",
+      "productBenefitLabel": "très haute protection",
+      "productBenefitValue": "SPF 50+ à large spectre : protège des UVA et des UVB responsables des coups de soleil et du vieillissement cutané.",
+      "productBenefitPicto": "82730"
+    },
+    {
+      "productBenefitId": "722",
+      "productBenefitLabel": "résistance à l'eau",
+      "productBenefitValue": "Tient jusqu'à 4 heures en immersion : idéale pour le surf, la natation et les sports nautiques.",
+      "productBenefitPicto": "82731"
+    },
+    {
+      "productBenefitId": "723",
+      "productBenefitLabel": "application mains mouillées",
+      "productBenefitValue": "S'applique sur peau humide ou mains mouillées, sans effet blanchâtre.",
+      "productBenefitPicto": "82732"
+    },
+    {
+      "productBenefitId": "724",
+      "productBenefitLabel": "format voyage",
+      "productBenefitValue": "Tube de 200 ml conforme au format cabine pour emporter votre protection en déplacement.",
+      "productBenefitPicto": "82733"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "PROTECTION LARGE SPECTRE SPF 50+",
+      "functionalityValue": "La formule associe un écran minéral et des filtres UV pour bloquer les rayons UVA (responsables du vieillissement cutané) et UVB (responsables des coups de soleil). Un indice SPF 50+ indique une très haute protection, à appliquer en quantité suffisante et à renouveler toutes les 2 heures environ en exposition directe."
+    },
+    {
+      "functionalityTitle": "RÉSISTANCE À L'EAU ET À LA SUEUR",
+      "functionalityValue": "La formule forme un film tenace qui résiste à l'eau salée, à l'eau chlorée et à la transpiration, jusqu'à 4 heures en immersion. Elle s'applique aussi bien sur peau sèche que sur peau humide, pour se protéger sans attendre entre deux sessions."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "5",
+      "structurationValueLabel": "tous niveaux"
+    },
+    {
+      "structurationValueStructurationTypeId": "940",
+      "structurationTypeLabel": "indice de protection",
+      "structurationValueId": "9601",
+      "structurationValueLabel": "SPF 50+"
+    },
+    {
+      "structurationValueStructurationTypeId": "941",
+      "structurationTypeLabel": "résistance à l'eau",
+      "structurationValueId": "9602",
+      "structurationValueLabel": "water resistant (4 h)"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    },
+    {
+      "sportId": 305,
+      "sportLabel": "natation"
+    },
+    {
+      "sportId": 137,
+      "sportLabel": "running"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    },
+    {
+      "sportGroupId": "180",
+      "sportGroupLabel": "running"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-sport-discipline-sun-001",
+      "name": "Sports en extérieur"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-sport-activity-sun-001",
+      "name": "Surf"
+    },
+    {
+      "id": "demo-sport-activity-sun-002",
+      "name": "Natation"
+    },
+    {
+      "id": "demo-sport-activity-sun-003",
+      "name": "Running"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/creme-solaire-sport-spf-50-resistante-a-l-eau-200-ml-blanc/900403/900403-blanc",
+  "supermodelPath": "creme-solaire-sport-spf-50-resistante-a-l-eau-200-ml/_/R-p-900403",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 1,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900403",
+      "varianceCode": "demo-900403-col-blanc",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Crème solaire sport SPF 50+ résistante à l'eau 200 ml blanc",
+      "url": "p/creme-solaire-sport-spf-50-resistante-a-l-eau-200-ml-blanc/900403/900403-blanc",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "blanc",
+          "colorHexa": "#FFFFFF"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "blanc",
+          "colorHexa": "#FFFFFF"
+        }
+      ],
+      "composition": "Formule : 100.0% Émulsion solaire (eau, filtres UV, écran minéral, agents filmogènes)\nContenant : 100.0% Tube polyéthylène (PEHD)",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/creme-solaire/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/creme-solaire/face"
+              }
+            },
+            {
+              "url": "/images/products/creme-solaire/tube.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "tube",
+                "resource": "/images/products/creme-solaire/tube"
+              }
+            },
+            {
+              "url": "/images/products/creme-solaire/texture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "texture",
+                "resource": "/images/products/creme-solaire/texture"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900403-200",
+          "skuCode": "900403-200",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 120,
+          "price": 12.99,
+          "priceWithoutTaxes": 10.83,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "200 ml",
+          "sizeGridId": "ZVOL",
+          "sizeValueLabel": "200 ml",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9004,
+              "label": "format",
+              "sizeGroupItems": [
+                { "id": 90041, "label": "200 ml", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.24
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Crème solaire sport SPF 50+ résistante à l'eau 200 ml",
+          "gtins": ["3700000090405"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.48,
+    "count": 402,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-creme-solaire",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "simple",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": false,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 12.99,
+    "priceMin": 12.99,
+    "priceMax": 12.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "spf": "SPF 50+ (très haute protection)",
+    "spectrum": "Large spectre UVA/UVB",
+    "waterResistance": "4 h en immersion (eau salée et chlorée)",
+    "formula": "Émulsion minérale + filtres UV, formule sans parfum",
+    "format": "200 ml (tube)",
+    "texture": "Fluide, absorption rapide, non collante",
+    "application": "Peau sèche ou humide, mains mouillées",
+    "renewal": "Renouveler toutes les 2 h environ en exposition directe",
+    "suitableFor": "Visage et corps, adultes et enfants",
+    "shelfLife": "12 mois après ouverture (PAO)"
+  },
+  "materials": [
+    { "part": "Contenant", "material": "Tube polyéthylène haute densité (PEHD) recyclable", "percentage": 80 },
+    { "part": "Bouchon", "material": "Polypropylène (PP)", "percentage": 20 }
+  ],
+  "dimensions": {
+    "length": 5.0,
+    "width": 3.5,
+    "height": 17.5,
+    "unit": "cm",
+    "note": "Dimensions du tube fermé (200 ml)"
+  },
+  "weightSpec": {
+    "value": 240,
+    "unit": "g",
+    "note": "Poids du tube plein (200 ml)"
+  },
+  "relatedAccessories": [
+    { "name": "Lunettes de soleil de sport verres polarisés catégorie 3", "supermodelId": "900402", "relation": "protection solaire" },
+    { "name": "Montre connectée GPS multisport KIPRUN 500", "supermodelId": "900401", "relation": "complément" },
+    { "name": "Casque / protection nautique", "supermodelId": "900404", "relation": "équipement" },
+    { "name": "Combinaison de surf homme", "supermodelId": "900201", "relation": "équipement nautique" }
+  ],
+  "sportSpecific": {
+    "activities": ["surf", "natation", "kitesurf", "running", "trail", "vélo", "sports en extérieur"],
+    "waterActivitySupport": "Oui — formule résistante à l'eau salée et chlorée, jusqu'à 4 h en immersion.",
+    "recommendedWaterTemperature": null,
+    "applicationNote": "S'applique sur peau sèche ou humide et sur mains mouillées ; évitez le contour des yeux. En cas de contact, rincez abondamment à l'eau claire.",
+    "usageTips": [
+      "Appliquez une couche généreuse au moins 15 minutes avant l'exposition au soleil.",
+      "Renouvelez l'application toutes les 2 h environ et après chaque baignade prolongée ou forte transpiration.",
+      "N'appliquez pas sur une peau lésée ou sur les muqueuses, et évitez le contour des yeux.",
+      "Après la session, nettoyez votre combinaison et vos lunettes à l'eau douce pour retirer les résidus de crème."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté bénéfices pratiques",
+      "keyPoints": [
+        "Très haute protection SPF 50+ contre les coups de soleil",
+        "Résiste à l'eau : tient 4 h en immersion",
+        "S'applique même sur peau humide",
+        "Sans parfum, absorption rapide, pas d'effet gras",
+        "Petit format 200 ml pratique en voyage"
+      ],
+      "sampleDescription": "Cette crème solaire vous protège très efficacement du soleil pendant vos activités en extérieur. Son indice SPF 50+ bloque les rayons responsables des coups de soleil, et sa formule résiste à l'eau jusqu'à 4 heures : vous pouvez nager ou surfer sans repartir aussitôt vous crémer. Elle s'applique même sur peau mouillée et pénètre vite, sans laisser de film gras."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté pratique et protection durable",
+      "keyPoints": [
+        "SPF 50+ large spectre UVA/UVB",
+        "Résistance à l'eau et à la sueur jusqu'à 4 h en immersion",
+        "Application sur peau sèche ou humide, mains mouillées",
+        "Formule fluide et sans parfum pour visage et corps",
+        "Renouvellement conseillé toutes les 2 h en exposition directe"
+      ],
+      "sampleDescription": "Conçue pour les sports nautiques et d'extérieur, cette crème combine un SPF 50+ large spectre (UVA/UVB) et une résistance à l'eau de 4 h en immersion. Sa texture fluide s'applique sur peau sèche comme humide, même avec les mains mouillées, et pénètre sans fini gras. Sans parfum, elle convient au visage et au corps. Pensez à renouveler l'application toutes les 2 h environ et après chaque baignade."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "SPF 50+, ratio UVA/UVB conforme au spectre large",
+        "Water resistant : résistance testée sur bains d'immersion répétés",
+        "Résistance jusqu'à 4 h en immersion (eau salée/chlorée)",
+        "Émulsion minérale + filtres UV, sans parfum, 200 ml",
+        "PAO 12 mois, conserver sous 25°C à l'abri du soleil"
+      ],
+      "sampleDescription": "Crème solaire DECATHLON SPF 50+, large spectre UVA/UVB. Formule émulsion minérale + filtres UV, sans parfum, texture fluide applicable sur peau humide et mains mouillées. Résistance à l'eau salée et chlorée jusqu'à 4 h en immersion. Tube PEHD de 200 ml (240 g plein), PAO 12 mois après ouverture. À conserver sous 25°C à l'abri du soleil direct. Renouveler toutes les 2 h environ en exposition directe."
+    }
+  }
+}

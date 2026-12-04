@@ -1,0 +1,646 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900201",
+  "webLabel": "Combinaison de surf homme 4/3 mm",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Combinaisons de surf"],
+    ["Surf", "Combinaisons de surf", "Combinaisons homme"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0005",
+    "surf-cat-0006"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Combinaisons de surf",
+    "Combinaisons homme",
+    "Eau froide",
+    "Surf hiver"
+  ],
+  "commercialProductNature": {
+    "id": "913",
+    "label": "combinaison de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "textile de sport"
+  },
+  "productNatureGroupLevel2": {
+    "id": "513",
+    "label": "combinaisons nautiques"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "combinaison de surf",
+  "productNatureId": "91003",
+  "catchline": "Une combinaison intégrale 4/3 mm qui garde la chaleur lors des sessions en eau tempérée à froide, avec le confort du néoprène limestone.",
+  "description": "Cette combinaison intégrale homme 4/3 mm est pensée pour les sessions en eau tempérée à froide. Le néoprène limestone, plus souple et à faible impact environnemental, épouse le corps pour limiter les entrées d'eau, tandis que les coutures collées et cousues renforcent l'étanchéité et la durabilité. Les manches longues et le panneau dorsal épais de 4 mm procurent une isolation thermique optimale sur le torse et les jambes, avec 3 mm aux bras et aux épaules pour préserver la liberté de mouvement. La fermeture frontale (zip poitrine) avec rabat chevrons limite les infiltrations et facilite l'enfilage.",
+  "designedFor": "le surfeur de niveau intermédiaire qui veut rester au chaud dans une eau de 12 à 18°C tout en gardant de la liberté de mouvement.",
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7301",
+          "label": "noir",
+          "hexa": "#171717"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7302",
+          "label": "noir bleu",
+          "hexa": "#1B2A3A"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "1.4 kg",
+  "maintenanceAdv": "Rincez la combinaison à l'eau douce après chaque session, à l'endroit et à l'envers, pour retirer le sel et le sable. Séchez-la à l'ombre, sur un cintre, sans la laisser exposée au soleil direct. N'utilisez ni sèche-linge ni javel. Rangez-la à plat, non pliée sur elle-même, pour préserver le néoprène.",
+  "careInstructions": [
+    {
+      "id": "921",
+      "name": "Rincer à l'eau douce à l'endroit et à l'envers après chaque session."
+    },
+    {
+      "id": "922",
+      "name": "Sécher à l'ombre sur un cintre adapté, loin du soleil direct."
+    },
+    {
+      "id": "923",
+      "name": "Ne pas utiliser de sèche-linge, d'eau de javel ni de solvant."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "20",
+      "careSymbolLabel": "Lavage à la main uniquement.",
+      "careSymbolPicto": "82514"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.90",
+    "production": "11.40",
+    "total": "13.10",
+    "transport": "0.60",
+    "use": "0.20"
+  },
+  "labTests": "Les combinaisons Olaian sont testées en laboratoire (résistance thermique, tenue des coutures, résistance à l'abrasion du néoprène) et en conditions réelles par nos équipes de surf en eau froide. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "621",
+      "productBenefitLabel": "chaleur",
+      "productBenefitValue": "Panneaux 4 mm sur le torse et les jambes pour conserver la chaleur en eau tempérée à froide.",
+      "productBenefitPicto": "82720"
+    },
+    {
+      "productBenefitId": "622",
+      "productBenefitLabel": "souplesse",
+      "productBenefitValue": "Néoprène limestone souple qui épouse le corps et préserve la liberté de mouvement.",
+      "productBenefitPicto": "82721"
+    },
+    {
+      "productBenefitId": "623",
+      "productBenefitLabel": "étanchéité",
+      "productBenefitValue": "Coutures collées et cousues et zip poitrine avec rabat chevrons pour limiter les entrées d'eau.",
+      "productBenefitPicto": "82722"
+    },
+    {
+      "productBenefitId": "624",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Doublure intérieure douce et panneaux élastiques au dos pour faciliter l'enfilage.",
+      "productBenefitPicto": "82723"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "CONSTRUCTION 4/3 MM ADAPTEE A L'EAU FROIDE",
+      "functionalityValue": "Les panneaux de 4 mm sur le torse, le dos et les jambes assurent l'isolation thermique, tandis que les zones 3 mm aux bras et aux épaules conservent de la mobilité pour ramer. Idéale pour une eau comprise entre 12 et 18°C."
+    },
+    {
+      "functionalityTitle": "ZIP POITRINE ET RABAT CHEVRONS",
+      "functionalityValue": "La fermeture frontale laisse une large ouverture pour enfiler la combinaison facilement, puis le rabat chevrons recouvre le zip pour limiter les entrées d'eau au niveau du torse."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "3",
+      "structurationValueLabel": "intermédiaire"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3345",
+      "structurationValueLabel": "néoprène limestone"
+    },
+    {
+      "structurationValueStructurationTypeId": "912",
+      "structurationTypeLabel": "épaisseur combinaison",
+      "structurationValueId": "9305",
+      "structurationValueLabel": "4/3 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "913",
+      "structurationTypeLabel": "fermeture combinaison",
+      "structurationValueId": "9306",
+      "structurationValueLabel": "zip poitrine"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-003",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-003",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/combinaison-de-surf-homme-43-mm-noir/900201/900201-noir",
+  "supermodelPath": "combinaison-de-surf-homme-43-mm/_/R-p-900201",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 5,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900201",
+      "varianceCode": "demo-900201-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Combinaison de surf homme 4/3 mm noir",
+      "url": "p/combinaison-de-surf-homme-43-mm-noir/900201/900201-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "noir",
+          "colorHexa": "#171717"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "noir",
+          "colorHexa": "#171717"
+        }
+      ],
+      "composition": "Extérieur : 100.0% Néoprène limestone\nDoublure : 100.0% Polyester recyclé\nAssemblage : 100.0% Fil nylon\nRenfort genoux : 100.0% Néoprène textile enduit",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/combinaison-homme/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/combinaison-homme/face"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-homme/dos.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "dos",
+                "resource": "/images/products/combinaison-homme/dos"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-homme/zip-poitrine.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "zip-poitrine",
+                "resource": "/images/products/combinaison-homme/zip-poitrine"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-homme/coutures.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "coutures",
+                "resource": "/images/products/combinaison-homme/coutures"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900201-s",
+          "skuCode": "900201-S",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 34,
+          "price": 159.99,
+          "priceWithoutTaxes": 133.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "S",
+          "sizeGridId": "ZSURF3",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille combinaison homme",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "S", "order": 100 },
+                { "id": 90032, "label": "M", "order": 200 },
+                { "id": 90033, "label": "L", "order": 300 },
+                { "id": 90034, "label": "XL", "order": 400 },
+                { "id": 90035, "label": "XXL", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.3
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf homme 4/3 mm noir S",
+          "gtins": ["3700000090301"]
+        },
+        {
+          "skuId": "demo-sku-900201-m",
+          "skuCode": "900201-M",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 52,
+          "price": 159.99,
+          "priceWithoutTaxes": 133.33,
+          "promoPrice": 139.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "M",
+          "sizeGridId": "ZSURF3",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille combinaison homme",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "S", "order": 100 },
+                { "id": 90032, "label": "M", "order": 200 },
+                { "id": 90033, "label": "L", "order": 300 },
+                { "id": 90034, "label": "XL", "order": 400 },
+                { "id": 90035, "label": "XXL", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.4
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf homme 4/3 mm noir M",
+          "gtins": ["3700000090302"]
+        },
+        {
+          "skuId": "demo-sku-900201-l",
+          "skuCode": "900201-L",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 47,
+          "price": 159.99,
+          "priceWithoutTaxes": 133.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "L",
+          "sizeGridId": "ZSURF3",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille combinaison homme",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "S", "order": 100 },
+                { "id": 90032, "label": "M", "order": 200 },
+                { "id": 90033, "label": "L", "order": 300 },
+                { "id": 90034, "label": "XL", "order": 400 },
+                { "id": 90035, "label": "XXL", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.5
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf homme 4/3 mm noir L",
+          "gtins": ["3700000090303"]
+        },
+        {
+          "skuId": "demo-sku-900201-xl",
+          "skuCode": "900201-XL",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 21,
+          "price": 159.99,
+          "priceWithoutTaxes": 133.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "XL",
+          "sizeGridId": "ZSURF3",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": "4",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille combinaison homme",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "S", "order": 100 },
+                { "id": 90032, "label": "M", "order": 200 },
+                { "id": 90033, "label": "L", "order": 300 },
+                { "id": 90034, "label": "XL", "order": 400 },
+                { "id": 90035, "label": "XXL", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.6
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf homme 4/3 mm noir XL",
+          "gtins": ["3700000090304"]
+        },
+        {
+          "skuId": "demo-sku-900201-xxl",
+          "skuCode": "900201-XXL",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 14,
+          "price": 159.99,
+          "priceWithoutTaxes": 133.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "XXL",
+          "sizeGridId": "ZSURF3",
+          "sizeValueLabel": "XXL",
+          "sizeValueSortOrder": "5",
+          "sizeGroups": [
+            {
+              "id": 9003,
+              "label": "taille combinaison homme",
+              "sizeGroupItems": [
+                { "id": 90031, "label": "S", "order": 100 },
+                { "id": 90032, "label": "M", "order": 200 },
+                { "id": 90033, "label": "L", "order": 300 },
+                { "id": 90034, "label": "XL", "order": 400 },
+                { "id": 90035, "label": "XXL", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.7
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf homme 4/3 mm noir XXL",
+          "gtins": ["3700000090305"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.48,
+    "count": 256,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-combinaison-homme",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "technical",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 159.99,
+    "priceMin": 159.99,
+    "priceMax": 159.99,
+    "promoPrice": 139.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "thickness": "4/3 mm",
+    "wetsuitType": "Combinaison intégrale manches longues",
+    "recommendedWaterTemperature": "12 à 18°C (eau tempérée à froide)",
+    "closure": "zip poitrine",
+    "neoprene": "néoprène limestone",
+    "lining": "doublure polyester recyclé doux au contact de la peau",
+    "seams": "coutures collées et cousues",
+    "thermalProtection": "panneaux 4 mm torse, dos et jambes ; 3 mm bras et épaules",
+    "collar": "col montant avec rabat anti-entrée d'eau",
+    "reinforcements": "renforts néoprène textile enduits aux genoux"
+  },
+  "materials": [
+    { "part": "Extérieur", "material": "Néoprène limestone", "percentage": 70 },
+    { "part": "Doublure", "material": "Polyester recyclé", "percentage": 20 },
+    { "part": "Assemblage", "material": "Fil nylon", "percentage": 7 },
+    { "part": "Renforts genoux", "material": "Néoprène textile enduit", "percentage": 3 }
+  ],
+  "dimensions": {
+    "unit": "cm",
+    "note": "Dimensions variables selon la taille ; la taille M mesure environ 145 cm de hauteur de jambe et 55 cm de tour de poitrine à plat."
+  },
+  "weightSpec": {
+    "value": 1.4,
+    "unit": "kg",
+    "note": "Poids moyen toutes tailles confondues (1,3 à 1,7 kg selon la taille)"
+  },
+  "relatedAccessories": [
+    { "name": "Wax de surf", "supermodelId": "900303", "relation": "entretien" },
+    { "name": "Poncho de surf", "supermodelId": "900304", "relation": "confort" },
+    { "name": "Leash de surf", "supermodelId": "900301", "relation": "sécurité" },
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "équipement" }
+  ],
+  "surfing": {
+    "surfType": ["combinaison de surf", "combinaison intégrale"],
+    "surferLevel": "intermédiaire",
+    "usageConditions": "Eau tempérée à froide, vagues de 0,5 à 2 m, sessions de printemps, d'automne et d'hiver selon les spots. Adaptée au surf, au bodyboard et aux sports de glisse.",
+    "recommendedWaterTemperature": "12 à 18°C",
+    "uvProtection": "Le néoprène couvre le corps et limite l'exposition au soleil ; protection UV partielle, complétez avec une crème solaire sur le visage et les mains.",
+    "saltWaterResistance": "Oui — néoprène limestone et coutures collées et cousues résistant durablement à l'eau salée.",
+    "durability": "Durée de vie estimée : 2 à 4 saisons avec un rinçage à l'eau douce après chaque session et un séchage à l'ombre. Les coutures collées et cousues limitent le vieillissement.",
+    "safetyTips": [
+      "Enfilez la combinaison avant d'entrer dans l'eau pour rester au chaud entre deux séries.",
+      "Rincez la combinaison à l'eau douce après chaque session pour éviter l'irritation liée au sel.",
+      "Ne surestimez pas votre résistance au froid : une combinaison trop fine peut mener à l'hypothermie.",
+      "En cas de ressenti de frottement ou d'entrée d'eau, ajustez la fermeture et le col."
+    ],
+    "usageTips": [
+      "Enfilez la combinaison en la retournant légèrement et en procédant manche par manche.",
+      "Vérifiez que le rabat du zip poitrine est bien fermé avant d'entrer dans l'eau.",
+      "Rincez à l'eau douce à l'endroit et à l'envers, puis séchez à l'ombre sur un cintre.",
+      "Rangez la combinaison à plat, non pliée sur elle-même, pour préserver le néoprène."
+    ],
+    "recommendedEquipment": [
+      "Planche de surf adaptée à votre niveau",
+      "Leash de surf",
+      "Wax adapté à la température de l'eau",
+      "Poncho de surf pour se changer",
+      "Crème solaire résistante à l'eau"
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté confort",
+      "keyPoints": [
+        "Reste au chaud dans une eau de 12 à 18°C",
+        "Néoprène limestone souple pour bouger facilement",
+        "Coutures collées et cousues pour limiter les entrées d'eau",
+        "Zip poitrine facile à enfiler",
+        "Tailles de S à XXL"
+      ],
+      "sampleDescription": "Pour surfer sans avoir froid, cette combinaison intégrale 4/3 mm vous garde au chaud quand l'eau descend à 12-18°C. Son néoprène limestone est souple : vous ramenez vos bras sans effort. Les coutures collées et cousues limitent les entrées d'eau et le zip poitrine rend l'enfilage simple. Disponible de S à XXL."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté confort et polyvalence",
+      "keyPoints": [
+        "Panneaux 4 mm au torse et 3 mm aux bras pour chaleur et mobilité",
+        "Néoprène limestone : souple et à faible impact",
+        "Coutures collées et cousues, zip poitrine à rabat chevrons",
+        "Renforts néoprène aux genoux pour la durabilité",
+        "Eau recommandée : 12 à 18°C"
+      ],
+      "sampleDescription": "La combinaison homme 4/3 mm Olaian vise l'équilibre entre chaleur et liberté de mouvement. Les panneaux de 4 mm couvrent le torse, le dos et les jambes, tandis que les 3 mm des bras facilitent le rame. Le néoprène limestone reste souple, les coutures collées et cousues renforcent l'étanchéité et le zip poitrine à rabat chevrons limite les entrées d'eau. Idéale pour une eau de 12 à 18°C."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Épaisseur 4/3 mm, construction intégrale manches longues",
+        "Néoprène limestone, doublure polyester recyclé",
+        "Coutures collées et cousues, fermeture zip poitrine",
+        "Renforts néoprène aux genoux",
+        "Tailles S à XXL, poids 1,3 à 1,7 kg"
+      ],
+      "sampleDescription": "Combinaison intégrale homme Olaian 4/3 mm. Panneaux 4 mm (torse, dos, jambes) et 3 mm (bras, épaules), néoprène limestone, doublure polyester recyclé. Coutures collées et cousues, fermeture zip poitrine avec rabat chevrons. Renforts néoprène textile enduits aux genoux. Tailles S à XXL, poids de 1,3 à 1,7 kg. Température d'eau recommandée : 12 à 18°C."
+    }
+  }
+}

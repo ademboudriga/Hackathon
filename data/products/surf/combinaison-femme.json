@@ -1,0 +1,645 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900202",
+  "webLabel": "Combinaison de surf femme 3/2 mm",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Combinaisons de surf"],
+    ["Surf", "Combinaisons de surf", "Combinaisons femme"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0005",
+    "surf-cat-0007"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Combinaisons de surf",
+    "Combinaisons femme",
+    "Eau tempérée",
+    "Surf été"
+  ],
+  "commercialProductNature": {
+    "id": "913",
+    "label": "combinaison de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "textile de sport"
+  },
+  "productNatureGroupLevel2": {
+    "id": "513",
+    "label": "combinaisons nautiques"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "combinaison de surf",
+  "productNatureId": "91004",
+  "catchline": "Une combinaison femme 3/2 mm à la coupe ajustée, qui garde la chaleur en eau tempérée sans brider les mouvements.",
+  "description": "Cette combinaison intégrale femme 3/2 mm est taillée pour les sessions en eau tempérée. Sa coupe féminine ajustée suit les courbes du corps pour réduire les entrées d'eau et préserver la chaleur, tandis que le néoprène limestone reste souple et confortable. Les panneaux de 3 mm sur le torse et les jambes assurent l'isolation principale, avec 2 mm aux bras et aux épaules pour une grande liberté de mouvement dans le rame. La fermeture frontale (zip poitrine) avec rabat limite les infiltrations et facilite l'enfilage, et les coutures collées et cousues renforcent l'étanchéité.",
+  "designedFor": "la surfeuse débutante à intermédiaire qui veut rester à l'aise dans une eau de 16 à 22°C tout en gardant de la liberté de mouvement.",
+  "genders": [
+    {
+      "genderId": "3",
+      "genderLabel": "FEMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7401",
+          "label": "noir rose",
+          "hexa": "#1C1C1C"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7402",
+          "label": "bleu turquoise",
+          "hexa": "#2E9BB5"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "0.9 kg",
+  "maintenanceAdv": "Rincez la combinaison à l'eau douce après chaque session, à l'endroit et à l'envers, pour retirer le sel et le sable. Séchez-la à l'ombre, sur un cintre, sans la laisser au soleil direct. N'utilisez ni sèche-linge ni javel, et rangez-la à plat pour préserver la souplesse du néoprène et la coupe.",
+  "careInstructions": [
+    {
+      "id": "931",
+      "name": "Rincer à l'eau douce à l'endroit et à l'envers après chaque session."
+    },
+    {
+      "id": "932",
+      "name": "Sécher à l'ombre sur un cintre adapté, loin du soleil direct."
+    },
+    {
+      "id": "933",
+      "name": "Ne pas utiliser de sèche-linge, d'eau de javel ni de solvant."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "20",
+      "careSymbolLabel": "Lavage à la main uniquement.",
+      "careSymbolPicto": "82514"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.70",
+    "production": "9.20",
+    "total": "10.70",
+    "transport": "0.55",
+    "use": "0.20"
+  },
+  "labTests": "Les combinaisons femme Olaian sont testées en laboratoire (tenue de la coupe au porté, résistance thermique, souplesse du néoprène, tenue des coutures) et en conditions réelles par nos équipes de surf. Ces données sont fictives et fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "631",
+      "productBenefitLabel": "coupe féminine",
+      "productBenefitValue": "Coupe ajustée étudiée pour la morphologie féminine, réduisant les entrées d'eau.",
+      "productBenefitPicto": "82730"
+    },
+    {
+      "productBenefitId": "632",
+      "productBenefitLabel": "souplesse",
+      "productBenefitValue": "Panneaux 2 mm aux bras pour ramer sans résistance.",
+      "productBenefitPicto": "82731"
+    },
+    {
+      "productBenefitId": "633",
+      "productBenefitLabel": "chaleur",
+      "productBenefitValue": "Panneaux 3 mm au torse et aux jambes pour une eau de 16 à 22°C.",
+      "productBenefitPicto": "82732"
+    },
+    {
+      "productBenefitId": "634",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Doublure douce et coutures plates au contact de la peau.",
+      "productBenefitPicto": "82733"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "COUPE FEMME 3/2 MM POUR L'EAU TEMPEREE",
+      "functionalityValue": "L'assemblage des panneaux est étudié pour la morphologie féminine : moins de plis, moins d'entrées d'eau et plus de confort. Les 3 mm sur le torse et les jambes apportent la chaleur, les 2 mm des bras la liberté de mouvement. Idéale pour une eau de 16 à 22°C."
+    },
+    {
+      "functionalityTitle": "ZIP POITRINE AVEC RABAT",
+      "functionalityValue": "La fermeture frontale libère le dos et facilite l'enfilage en toute autonomie. Le rabat recouvre le zip pour limiter les entrées d'eau au niveau du torse."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "2",
+      "structurationValueLabel": "débutant à intermédiaire"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3345",
+      "structurationValueLabel": "néoprène limestone"
+    },
+    {
+      "structurationValueStructurationTypeId": "912",
+      "structurationTypeLabel": "épaisseur combinaison",
+      "structurationValueId": "9307",
+      "structurationValueLabel": "3/2 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "913",
+      "structurationTypeLabel": "fermeture combinaison",
+      "structurationValueId": "9306",
+      "structurationValueLabel": "zip poitrine"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-004",
+      "name": "Surf loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-004",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/combinaison-de-surf-femme-32-mm-noir-rose/900202/900202-noir",
+  "supermodelPath": "combinaison-de-surf-femme-32-mm/_/R-p-900202",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    },
+    {
+      "type": "sizes",
+      "count": 5,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900202",
+      "varianceCode": "demo-900202-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Combinaison de surf femme 3/2 mm noir rose",
+      "url": "p/combinaison-de-surf-femme-32-mm-noir-rose/900202/900202-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "noir rose",
+          "colorHexa": "#1C1C1C"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7401",
+          "colorLabel": "noir rose",
+          "colorHexa": "#1C1C1C"
+        }
+      ],
+      "composition": "Extérieur : 100.0% Néoprène limestone\nDoublure : 100.0% Polyester recyclé\nAssemblage : 100.0% Fil nylon",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/combinaison-femme/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/combinaison-femme/face"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-femme/dos.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "dos",
+                "resource": "/images/products/combinaison-femme/dos"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-femme/zip-poitrine.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "zip-poitrine",
+                "resource": "/images/products/combinaison-femme/zip-poitrine"
+              }
+            },
+            {
+              "url": "/images/products/combinaison-femme/coutures.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "coutures",
+                "resource": "/images/products/combinaison-femme/coutures"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900202-34",
+          "skuCode": "900202-34",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 30,
+          "price": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "34",
+          "sizeGridId": "ZSURF4",
+          "sizeValueLabel": "34",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9004,
+              "label": "taille combinaison femme",
+              "sizeGroupItems": [
+                { "id": 90041, "label": "34", "order": 100 },
+                { "id": 90042, "label": "36", "order": 200 },
+                { "id": 90043, "label": "38", "order": 300 },
+                { "id": 90044, "label": "40", "order": 400 },
+                { "id": 90045, "label": "42", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.85
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf femme 3/2 mm noir rose 34",
+          "gtins": ["3700000090406"]
+        },
+        {
+          "skuId": "demo-sku-900202-36",
+          "skuCode": "900202-36",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 44,
+          "price": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "promoPrice": 119.99,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "36",
+          "sizeGridId": "ZSURF4",
+          "sizeValueLabel": "36",
+          "sizeValueSortOrder": "2",
+          "sizeGroups": [
+            {
+              "id": 9004,
+              "label": "taille combinaison femme",
+              "sizeGroupItems": [
+                { "id": 90041, "label": "34", "order": 100 },
+                { "id": 90042, "label": "36", "order": 200 },
+                { "id": 90043, "label": "38", "order": 300 },
+                { "id": 90044, "label": "40", "order": 400 },
+                { "id": 90045, "label": "42", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.9
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf femme 3/2 mm noir rose 36",
+          "gtins": ["3700000090407"]
+        },
+        {
+          "skuId": "demo-sku-900202-38",
+          "skuCode": "900202-38",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 38,
+          "price": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "38",
+          "sizeGridId": "ZSURF4",
+          "sizeValueLabel": "38",
+          "sizeValueSortOrder": "3",
+          "sizeGroups": [
+            {
+              "id": 9004,
+              "label": "taille combinaison femme",
+              "sizeGroupItems": [
+                { "id": 90041, "label": "34", "order": 100 },
+                { "id": 90042, "label": "36", "order": 200 },
+                { "id": 90043, "label": "38", "order": 300 },
+                { "id": 90044, "label": "40", "order": 400 },
+                { "id": 90045, "label": "42", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.95
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf femme 3/2 mm noir rose 38",
+          "gtins": ["3700000090408"]
+        },
+        {
+          "skuId": "demo-sku-900202-40",
+          "skuCode": "900202-40",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 17,
+          "price": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "40",
+          "sizeGridId": "ZSURF4",
+          "sizeValueLabel": "40",
+          "sizeValueSortOrder": "4",
+          "sizeGroups": [
+            {
+              "id": 9004,
+              "label": "taille combinaison femme",
+              "sizeGroupItems": [
+                { "id": 90041, "label": "34", "order": 100 },
+                { "id": 90042, "label": "36", "order": 200 },
+                { "id": 90043, "label": "38", "order": 300 },
+                { "id": 90044, "label": "40", "order": 400 },
+                { "id": 90045, "label": "42", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.0
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf femme 3/2 mm noir rose 40",
+          "gtins": ["3700000090409"]
+        },
+        {
+          "skuId": "demo-sku-900202-42",
+          "skuCode": "900202-42",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 11,
+          "price": 129.99,
+          "priceWithoutTaxes": 108.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "42",
+          "sizeGridId": "ZSURF4",
+          "sizeValueLabel": "42",
+          "sizeValueSortOrder": "5",
+          "sizeGroups": [
+            {
+              "id": 9004,
+              "label": "taille combinaison femme",
+              "sizeGroupItems": [
+                { "id": 90041, "label": "34", "order": 100 },
+                { "id": 90042, "label": "36", "order": 200 },
+                { "id": 90043, "label": "38", "order": 300 },
+                { "id": 90044, "label": "40", "order": 400 },
+                { "id": 90045, "label": "42", "order": 500 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 1.05
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Combinaison de surf femme 3/2 mm noir rose 42",
+          "gtins": ["3700000090410"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.55,
+    "count": 187,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-combinaison-femme",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "technical",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": true,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": true,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": true
+  },
+  "pricing": {
+    "price": 129.99,
+    "priceMin": 129.99,
+    "priceMax": 129.99,
+    "promoPrice": 119.99,
+    "isPromo": true,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "thickness": "3/2 mm",
+    "wetsuitType": "Combinaison intégrale manches longues, coupe femme",
+    "recommendedWaterTemperature": "16 à 22°C (eau tempérée)",
+    "closure": "zip poitrine",
+    "neoprene": "néoprène limestone",
+    "lining": "doublure polyester recyclé douce au contact de la peau",
+    "seams": "coutures collées et cousues",
+    "thermalProtection": "panneaux 3 mm torse et jambes ; 2 mm bras et épaules",
+    "collar": "col montant avec rabat anti-entrée d'eau",
+    "fit": "coupe féminine ajustée, panneaux préformés"
+  },
+  "materials": [
+    { "part": "Extérieur", "material": "Néoprène limestone", "percentage": 72 },
+    { "part": "Doublure", "material": "Polyester recyclé", "percentage": 20 },
+    { "part": "Assemblage", "material": "Fil nylon", "percentage": 8 }
+  ],
+  "dimensions": {
+    "unit": "cm",
+    "note": "Dimensions variables selon la taille ; la taille 38 mesure environ 138 cm de hauteur de jambe et 43 cm de tour de poitrine à plat."
+  },
+  "weightSpec": {
+    "value": 0.95,
+    "unit": "kg",
+    "note": "Poids moyen toutes tailles confondues (0,85 à 1,05 kg selon la taille)"
+  },
+  "relatedAccessories": [
+    { "name": "Wax de surf", "supermodelId": "900303", "relation": "entretien" },
+    { "name": "Poncho de surf", "supermodelId": "900304", "relation": "confort" },
+    { "name": "Leash de surf", "supermodelId": "900301", "relation": "sécurité" },
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "équipement" }
+  ],
+  "surfing": {
+    "surfType": ["combinaison de surf", "combinaison intégrale"],
+    "surferLevel": "débutant à intermédiaire",
+    "usageConditions": "Eau tempérée, vagues de 0,5 à 2 m, sessions de printemps, d'été et de début d'automne. Adaptée au surf et aux sports de glisse.",
+    "recommendedWaterTemperature": "16 à 22°C",
+    "uvProtection": "Le néoprène couvre le corps et limite l'exposition au soleil ; protection UV partielle, complétez avec une crème solaire sur le visage et les mains.",
+    "saltWaterResistance": "Oui — néoprène limestone et coutures collées et cousues résistant durablement à l'eau salée.",
+    "durability": "Durée de vie estimée : 2 à 4 saisons avec un rinçage à l'eau douce après chaque session et un séchage à l'ombre. La coupe ajustée limite l'usure liée aux entrées d'eau répétées.",
+    "safetyTips": [
+      "Enfilez la combinaison avant d'entrer dans l'eau pour rester au chaud entre deux séries.",
+      "Rincez la combinaison à l'eau douce après chaque session pour éviter l'irritation liée au sel.",
+      "Vérifiez que le rabat du zip poitrine est bien fermé pour limiter les entrées d'eau.",
+      "Ne surestimez pas votre résistance au froid : ajustez l'épaisseur à la température de l'eau."
+    ],
+    "usageTips": [
+      "Enfilez la combinaison en procédant manche par manche puis en fermant le zip poitrine.",
+      "Positionnez les manchons aux poignets et chevilles pour limiter les entrées d'eau.",
+      "Rincez à l'eau douce à l'endroit et à l'envers, puis séchez à l'ombre sur un cintre.",
+      "Rangez la combinaison à plat pour préserver la coupe et la souplesse du néoprène."
+    ],
+    "recommendedEquipment": [
+      "Planche de surf adaptée à votre niveau",
+      "Leash de surf",
+      "Wax adapté à la température de l'eau",
+      "Poncho de surf pour se changer",
+      "Crème solaire résistante à l'eau"
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté confort",
+      "keyPoints": [
+        "Reste à l'aise dans une eau de 16 à 22°C",
+        "Coupe féminine ajustée qui limite les entrées d'eau",
+        "Néoprène limestone souple pour ramer sans effort",
+        "Zip poitrine facile à enfiler",
+        "Tailles 34 à 42"
+      ],
+      "sampleDescription": "Pour débuter le surf sans avoir froid, cette combinaison femme 3/2 mm est faite pour l'eau tempérée (16-22°C). Sa coupe ajustée suit vos formes et limite les entrées d'eau, et son néoprène limestone reste souple pour ramer tranquillement. Le zip poitrine rend l'enfilage simple. Disponible de la taille 34 à 42."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté confort et progression",
+      "keyPoints": [
+        "Panneaux 3 mm au torse et 2 mm aux bras pour chaleur et mobilité",
+        "Néoprène limestone souple, doublure douce",
+        "Coutures collées et cousues, zip poitrine à rabat",
+        "Coupe féminine ajustée limitant les entrées d'eau",
+        "Eau recommandée : 16 à 22°C"
+      ],
+      "sampleDescription": "La combinaison femme 3/2 mm Olaian concilie chaleur et liberté de mouvement. Les 3 mm du torse et des jambes apportent l'isolation, les 2 mm des bras facilitent le rame, et la doublure douce reste agréable au contact de la peau. Les coutures collées et cousues ainsi que la coupe ajustée limitent les entrées d'eau. Idéale pour une eau de 16 à 22°C."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Épaisseur 3/2 mm, construction intégrale manches longues, coupe femme",
+        "Néoprène limestone, doublure polyester recyclé",
+        "Coutures collées et cousues, fermeture zip poitrine",
+        "Panneaux préformés pour la morphologie féminine",
+        "Tailles 34 à 42, poids 0,85 à 1,05 kg"
+      ],
+      "sampleDescription": "Combinaison intégrale femme Olaian 3/2 mm. Panneaux 3 mm (torse, jambes) et 2 mm (bras, épaules), néoprène limestone, doublure polyester recyclé. Coutures collées et cousues, fermeture zip poitrine avec rabat. Coupe féminine ajustée à panneaux préformés. Tailles 34 à 42, poids de 0,85 à 1,05 kg. Température d'eau recommandée : 16 à 22°C."
+    }
+  }
+}

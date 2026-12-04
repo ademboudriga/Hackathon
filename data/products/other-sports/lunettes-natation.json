@@ -1,0 +1,451 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900505",
+  "webLabel": "Lunettes de natation anti-buée NABAIJI",
+  "brandId": "2847",
+  "brandLabel": "NABAIJI",
+  "brandLogoId": "102345",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b102345/k$demo-nabaiji-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/nabaiji",
+  "mainParentCategory": "natation-0001-category-demo",
+  "categoriesNames": [
+    ["Natation"],
+    ["Natation", "Lunettes de natation"],
+    ["Natation", "Lunettes de natation", "Lunettes de natation loisir"]
+  ],
+  "categories": [
+    "natation-cat-0010",
+    "natation-cat-0011",
+    "natation-cat-0012"
+  ],
+  "categoryLocationTriggers": [
+    "Natation",
+    "Lunettes de natation",
+    "Natation piscine",
+    "Natation mer",
+    "Natation loisir"
+  ],
+  "commercialProductNature": {
+    "id": "982",
+    "label": "lunettes de natation"
+  },
+  "productNatureGroupLevel1": {
+    "id": "130",
+    "label": "protection"
+  },
+  "productNatureGroupLevel2": {
+    "id": "545",
+    "label": "équipement de natation"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "PROTECTION",
+  "natureLabel": "lunettes de natation",
+  "productNatureId": "93005",
+  "catchline": "Des lunettes de natation anti-buée, teintées et étanches, pour nager en piscine comme en mer l'esprit tranquille.",
+  "description": "Ces lunettes de natation NABAIJI protègent les yeux et améliorent le confort dans l'eau. Leurs verres teintés fumés réduisent l'éblouissement et offrent une bonne visibilité en piscine comme en extérieur, tandis que le traitement anti-buée limite la formation de buée pendant l'effort. La protection UV filtre les rayons du soleil pour les nageurs en plein air. Des joints en silicone souples épousent le contour des yeux pour une étanchéité durable, et la sangle double en silicone maintient les lunettes en place sans trop serrer. Le pont réglable permet d'ajuster l'écartement et la sangle s'ajuste à la taille pour convenir à un grand nombre de morphologies.",
+  "designedFor": "le nageur loisir ou le pratiquant régulier qui cherche des lunettes étanches, confortables et anti-buée pour la piscine comme pour la mer.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7501",
+          "label": "noir fumé",
+          "hexa": "#2A2A2E"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7502",
+          "label": "bleu",
+          "hexa": "#1E5FA8"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "38 g",
+  "maintenanceAdv": "Rincez les lunettes à l'eau claire après chaque utilisation et séchez-les délicatement avec un chiffon doux. Ne touchez pas l'intérieur des verres pour préserver le traitement anti-buée, et n'utilisez aucun produit nettoyant abrasif ou solvant. Rangez-les dans leur étui pour éviter les rayures.",
+  "careInstructions": [
+    {
+      "id": "961",
+      "name": "Rincer à l'eau claire après chaque séance."
+    },
+    {
+      "id": "962",
+      "name": "Sécher avec un chiffon doux sans frotter l'intérieur des verres."
+    },
+    {
+      "id": "963",
+      "name": "Ranger dans l'étui fourni, à l'abri des rayures."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.05",
+    "production": "2.10",
+    "total": "2.40",
+    "transport": "0.20",
+    "use": "0.05"
+  },
+  "labTests": "Les lunettes NABAIJI sont testées en laboratoire : étanchéité sous pression, durabilité du traitement anti-buée, résistance des joints silicone et solidité de la sangle. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "831",
+      "productBenefitLabel": "anti-buée",
+      "productBenefitValue": "Traitement anti-buée sur les verres qui limite la formation de buée pendant la nage.",
+      "productBenefitPicto": "82750"
+    },
+    {
+      "productBenefitId": "832",
+      "productBenefitLabel": "étanchéité",
+      "productBenefitValue": "Joints en silicone souples qui épousent le contour des yeux sans fuir.",
+      "productBenefitPicto": "82751"
+    },
+    {
+      "productBenefitId": "833",
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Pont réglable et sangle double ajoutent à l'ajustement sans trop serrer.",
+      "productBenefitPicto": "82752"
+    },
+    {
+      "productBenefitId": "834",
+      "productBenefitLabel": "protection UV",
+      "productBenefitValue": "Verres teintés avec filtration UV pour les nages en extérieur.",
+      "productBenefitPicto": "82753"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "VERRES TEINTÉS ANTI-BUÉE",
+      "functionalityValue": "Les verres teintés fumés réduisent l'éblouissement et améliorent le contraste, en piscine comme en plein air. Le traitement anti-buée appliqué sur la face interne retarde l'apparition de la buée pour garder une vision nette tout au long de la séance."
+    },
+    {
+      "functionalityTitle": "JOINTS ET SANGLE EN SILICONE",
+      "functionalityValue": "Les joints en silicone souples s'adaptent au contour des yeux pour limiter les fuites, et la sangle double en silicone se règle facilement pour maintenir les lunettes en place sans compression excessive."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "1",
+      "structurationValueLabel": "débutant"
+    },
+    {
+      "structurationValueStructurationTypeId": "960",
+      "structurationTypeLabel": "type de verre",
+      "structurationValueId": "9801",
+      "structurationValueLabel": "verre teinté fumé"
+    },
+    {
+      "structurationValueStructurationTypeId": "961",
+      "structurationTypeLabel": "traitement",
+      "structurationValueId": "9802",
+      "structurationValueLabel": "anti-buée"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 305,
+      "sportLabel": "natation"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "182",
+      "sportGroupLabel": "natation"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-natation-discipline-002",
+      "name": "Natation loisir"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-natation-activity-003",
+      "name": "Natation piscine"
+    },
+    {
+      "id": "demo-natation-activity-004",
+      "name": "Natation mer"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/lunettes-de-natation-anti-buee-nabaiji-noir-fume/900505/900505-noir",
+  "supermodelPath": "lunettes-de-natation-anti-buee-nabaiji/_/R-p-900505",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900505",
+      "varianceCode": "demo-900505-col-noir",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Lunettes de natation anti-buée NABAIJI noir fumé",
+      "url": "p/lunettes-de-natation-anti-buee-nabaiji-noir-fume/900505/900505-noir",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "noir fumé",
+          "colorHexa": "#2A2A2E"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7501",
+          "colorLabel": "noir fumé",
+          "colorHexa": "#2A2A2E"
+        }
+      ],
+      "composition": "Verres : 100.0% Polycarbonate\nJoints : 100.0% Silicone\nSangle : 100.0% Silicone\nPont : 100.0% Polycarbonate",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/lunettes-natation/face.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "face",
+                "resource": "/images/products/lunettes-natation/face"
+              }
+            },
+            {
+              "url": "/images/products/lunettes-natation/profile.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profile",
+                "resource": "/images/products/lunettes-natation/profile"
+              }
+            },
+            {
+              "url": "/images/products/lunettes-natation/joints.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "joints",
+                "resource": "/images/products/lunettes-natation/joints"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900505-u",
+          "skuCode": "900505-U",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 84,
+          "price": 9.99,
+          "priceWithoutTaxes": 8.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZUNIQUE",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9104,
+              "label": "taille lunettes",
+              "sizeGroupItems": [
+                { "id": 91041, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.038
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Lunettes de natation anti-buée NABAIJI noir fumé",
+          "gtins": ["370000900505001"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.27,
+    "count": 148,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-lunettes-natation",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "protection",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": false,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 9.99,
+    "priceMin": 9.99,
+    "priceMax": 9.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "lenses": "Verres teintés fumés en polycarbonate",
+    "antiFogTreatment": "Oui — traitement anti-buée sur la face interne",
+    "uvProtection": "Oui — filtration des rayons UV",
+    "seals": "Joints en silicone souples",
+    "bridge": "Pont réglable",
+    "strap": "Sangle silicone double réglable",
+    "watertightness": "Étanchéité assurée par les joints silicone au contour des yeux",
+    "size": "Taille unique, ajustable"
+  },
+  "materials": [
+    { "part": "Verres", "material": "Polycarbonate", "percentage": 40 },
+    { "part": "Joints", "material": "Silicone", "percentage": 30 },
+    { "part": "Sangle", "material": "Silicone", "percentage": 20 },
+    { "part": "Pont", "material": "Polycarbonate", "percentage": 10 }
+  ],
+  "dimensions": {
+    "length": 16,
+    "width": 5,
+    "height": 4,
+    "unit": "cm",
+    "note": "Dimensions approximatives lunettes pliées"
+  },
+  "weightSpec": {
+    "value": 38,
+    "unit": "g",
+    "note": "Poids total avec sangle"
+  },
+  "relatedAccessories": [
+    { "name": "Maillot de natation", "supermodelId": "900504", "relation": "équipement" },
+    { "name": "Montre connectée GPS multisport KIPRUN 500", "supermodelId": "900401", "relation": "équipement" },
+    { "name": "Crème solaire nautique", "supermodelId": "900403", "relation": "protection" }
+  ],
+  "sportSpecific": {
+    "activities": ["natation piscine", "natation mer"],
+    "usageConditions": "Convient aux séances en piscine comme aux baignades en mer et en eau libre.",
+    "watertightness": "Joints silicone au contour des yeux pour limiter les entrées d'eau.",
+    "antiFog": "Oui — traitement anti-buée",
+    "uvProtection": "Oui",
+    "usageTips": [
+      "Ne touchez pas l'intérieur des verres pour ne pas altérer le traitement anti-buée.",
+      "Réglez le pont et la sangle pour un bon contact des joints sans compression excessive.",
+      "Rincez à l'eau claire après chaque séance en piscine ou en mer.",
+      "Rangez les lunettes dans leur étui pour éviter les rayures sur les verres."
+    ]
+  },
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple, rassurant et orienté confort",
+      "keyPoints": [
+        "Verres qui ne s'embuent pas pendant la nage",
+        "Joints souples qui limitent les fuites",
+        "Pont et sangle réglables pour bien s'adapter",
+        "Protection UV pour nager dehors",
+        "Petit prix, faciles à emporter"
+      ],
+      "sampleDescription": "Ces lunettes de natation sont faites pour nager confortablement : leurs verres traités anti-buée restent clairs et leur protection UV est utile pour nager en extérieur. Les joints souples en silicone limitent les entrées d'eau, et vous ajustez facilement le pont et la sangle pour qu'elles tiennent bien. Un équipement simple et abordable pour la piscine comme pour la mer."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté pratique régulière",
+      "keyPoints": [
+        "Verres teintés fumés pour réduire l'éblouissement",
+        "Traitement anti-buée et filtration UV",
+        "Joints silicone souples pour l'étanchéité",
+        "Pont réglable et sangle silicone double",
+        "Adaptées piscine et mer"
+      ],
+      "sampleDescription": "Pour nager régulièrement, ces lunettes NABAIJI combinent des verres teintés fumés qui réduisent l'éblouissement, un traitement anti-buée et une filtration UV. Les joints en silicone souples s'adaptent au contour des yeux pour limiter les fuites, tandis que le pont réglable et la sangle double en silicone permettent un ajustement précis. Elles conviennent à la piscine comme à la mer."
+    },
+    "expert": {
+      "tone": "technique et factuel",
+      "keyPoints": [
+        "Verres polycarbonate teintés fumés",
+        "Traitement anti-buée et filtration UV",
+        "Joints et sangle en silicone",
+        "Pont réglable, sangle double réglable",
+        "Poids 38 g, taille unique ajustable"
+      ],
+      "sampleDescription": "Lunettes de natation NABAIJI : verres polycarbonate teintés fumés avec traitement anti-buée et filtration UV. Joints et sangle en silicone, pont réglable et sangle double ajustable pour l'étanchéité et le maintien. Taille unique ajustable, poids 38 g. Convient à la natation en piscine et en mer."
+    }
+  }
+}

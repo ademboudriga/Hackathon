@@ -1,0 +1,466 @@
+{
+  "isDemo": true,
+  "dataOrigin": "demo-generated-for-nuit-de-linfo-2026",
+  "freshness": {
+    "loaderUpdateDate": "2026-12-04T10:00:00.000Z",
+    "expiryDate": null
+  },
+  "supermodelId": "900302",
+  "webLabel": "Ailerons de surf thruster (set de 3)",
+  "brandId": "4521",
+  "brandLabel": "OLAIAN",
+  "brandLogoId": "106158",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b106158/k$demo-olaian-logo/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/olaian",
+  "mainParentCategory": "surf-0001-category-demo",
+  "categoriesNames": [
+    ["Surf"],
+    ["Surf", "Accessoires de surf"],
+    ["Surf", "Accessoires de surf", "Ailerons de surf"]
+  ],
+  "categories": [
+    "surf-cat-0001",
+    "surf-cat-0010",
+    "surf-cat-0012"
+  ],
+  "categoryLocationTriggers": [
+    "Surf",
+    "Accessoires de surf",
+    "Ailerons de surf",
+    "Performance",
+    "Réglage de planche"
+  ],
+  "commercialProductNature": {
+    "id": "912",
+    "label": "ailerons de surf"
+  },
+  "productNatureGroupLevel1": {
+    "id": "129",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "513",
+    "label": "accessoires de surf"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "parentProductNatureLabel": "MATERIEL",
+  "natureLabel": "ailerons de surf",
+  "productNatureId": "91003",
+  "catchline": "Un set de trois ailerons thruster pour redonner de l'accroche, de la vitesse et du contrôle à votre planche.",
+  "description": "Ce set complet de trois ailerons en configuration thruster (un central et deux latéraux) remplace ou complète les ailerons de votre planche. Fabriqués en fibre de verre sur âme composite, ils offrent un bon rapport entre rigidité et flex pour enchaîner les virages avec appui franc. Leurs embases sont compatibles avec les boîtiers FCS II et Futures, sans outil spécifique : vous les fixez en quelques secondes. Une paire de latéraux plus un central offre la configuration la plus polyvalente, adaptée aux vagues de taille moyenne à puissantes.",
+  "designedFor": "le surfeur de niveau intermédiaire à expert qui recherche plus d'accroche et de réactivité dans ses virages.",
+  "genders": [
+    {
+      "genderId": "1",
+      "genderLabel": "MIXTE"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    },
+    {
+      "id": "f9044829-de19-4e7a-b9f8-5d464f1bd373",
+      "name": "Femme"
+    }
+  ],
+  "availableColors": [
+    {
+      "channels": ["APP", "WEB", "CUBE_IN_STORE"],
+      "values": [
+        {
+          "id": "7301",
+          "label": "blanc",
+          "hexa": "#F2F2F2"
+        }
+      ]
+    },
+    {
+      "channels": ["APP", "WEB"],
+      "values": [
+        {
+          "id": "7302",
+          "label": "noir mat",
+          "hexa": "#232323"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "sellableOnline": true,
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "guarantee": "2",
+  "communicationWeight": "0.6 kg",
+  "maintenanceAdv": "Rincez les ailerons et leurs embases à l'eau douce après chaque session pour retirer le sel et le sable. Séchez-les hors de leur boîtier, à l'abri du soleil, avant de les remonter. Vérifiez l'état des vis et des ergots avant chaque sortie ; remplacez immédiatement tout aileron fissuré.",
+  "careInstructions": [
+    {
+      "id": "931",
+      "name": "Rincer à l'eau douce après chaque session pour préserver les embases."
+    },
+    {
+      "id": "932",
+      "name": "Démonter et sécher après usage en eau salée."
+    },
+    {
+      "id": "933",
+      "name": "Contrôler les ergots et les vis avant remontage."
+    }
+  ],
+  "careSymbols": [
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "25",
+      "careSymbolLabel": "Ne pas laver en machine.",
+      "careSymbolPicto": "82510"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "climateImpactKgCO2e": {
+    "endOfLife": "0.10",
+    "production": "4.80",
+    "total": "5.40",
+    "transport": "0.35",
+    "use": "0.15"
+  },
+  "labTests": "Nos ailerons sont testés en laboratoire sur la rigidité en flexion, la résistance à la rupture des embases et la tenue des ergots dans les boîtiers FCS II et Futures. Des essais en mer sont réalisés par nos équipes de surf. Données fictives fournies à titre de démonstration.",
+  "productBenefits": [
+    {
+      "productBenefitId": "621",
+      "productBenefitLabel": "accroche",
+      "productBenefitValue": "Profil et surface étudiés pour garder de l'appui dans les virages appuyés.",
+      "productBenefitPicto": "82730"
+    },
+    {
+      "productBenefitId": "622",
+      "productBenefitLabel": "compatibilité",
+      "productBenefitValue": "Embases compatibles boîtiers FCS II et Futures, sans outil spécifique.",
+      "productBenefitPicto": "82731"
+    },
+    {
+      "productBenefitId": "623",
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Configuration thruster adaptée à la majorité des conditions et des planches.",
+      "productBenefitPicto": "82732"
+    },
+    {
+      "productBenefitId": "624",
+      "productBenefitLabel": "poids",
+      "productBenefitValue": "Fibre de verre sur âme composite : set complet de seulement 0,6 kg.",
+      "productBenefitPicto": "82733"
+    }
+  ],
+  "functionalities": [
+    {
+      "functionalityTitle": "CONFIGURATION THRUSTER POLYVALENTE",
+      "functionalityValue": "Deux ailerons latéraux et un aileron central : c'est la configuration la plus courante car elle combine accroche, vitesse et maniabilité. Elle convient à la majorité des spots et des gabarits, des vagues moyennes aux vagues plus puissantes."
+    },
+    {
+      "functionalityTitle": "INSTALLATION RAPIDE ET SANS OUTIL",
+      "functionalityValue": "Les embases sont prévues pour les boîtiers FCS II et Futures. Selon le système, la fixation se fait par clips ou par vis à deux ergots. Vous changez de configuration en quelques secondes, directement sur le spot."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "3",
+      "structurationValueLabel": "intermédiaire"
+    },
+    {
+      "structurationValueStructurationTypeId": "395",
+      "structurationTypeLabel": "matière principale",
+      "structurationValueId": "3345",
+      "structurationValueLabel": "fibre de verre"
+    },
+    {
+      "structurationValueStructurationTypeId": "911",
+      "structurationTypeLabel": "nombre d'ailerons",
+      "structurationValueId": "9310",
+      "structurationValueLabel": "3 ailerons (thruster)"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 512,
+      "sportLabel": "surf"
+    }
+  ],
+  "sportGroups": [
+    {
+      "sportGroupId": "260",
+      "sportGroupLabel": "surf"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "demo-surf-discipline-fins",
+      "name": "Surf performance"
+    }
+  ],
+  "sportActivities": [
+    {
+      "id": "demo-surf-activity-fins",
+      "name": "Surf"
+    }
+  ],
+  "variantType": "color",
+  "productOrigin": ["1P", "PASSION"],
+  "types": ["product_by_decathlon", "PRODUCT_BY_DECATHLON"],
+  "url": "p/ailerons-de-surf-thruster-set-de-3-blanc/900302/900302-blanc",
+  "supermodelPath": "ailerons-de-surf-thruster-set-de-3/_/R-p-900302",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 2,
+      "channel": "ALL"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "900302",
+      "varianceCode": "demo-900302-col-blanc",
+      "availableOnline": true,
+      "sellableOnline": true,
+      "eligible": true,
+      "marketplace": false,
+      "isModelAvailable": true,
+      "webLabel": "Ailerons de surf thruster (set de 3) blanc",
+      "url": "p/ailerons-de-surf-thruster-set-de-3-blanc/900302/900302-blanc",
+      "sparePartsUrl": "",
+      "colors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "blanc",
+          "colorHexa": "#F2F2F2"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "7301",
+          "colorLabel": "blanc",
+          "colorHexa": "#F2F2F2"
+        }
+      ],
+      "composition": "Ailerons : 100.0% Fibre de verre + résine époxy\nÂme : 100.0% Mousse composite\nEmbases : 100.0% Nylon renforcé",
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "/images/products/ailerons/set.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "set",
+                "resource": "/images/products/ailerons/set"
+              }
+            },
+            {
+              "url": "/images/products/ailerons/profil.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "profil",
+                "resource": "/images/products/ailerons/profil"
+              }
+            },
+            {
+              "url": "/images/products/ailerons/embase.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "embase",
+                "resource": "/images/products/ailerons/embase"
+              }
+            }
+          ]
+        }
+      },
+      "skus": [
+        {
+          "skuId": "demo-sku-900302-u",
+          "skuCode": "900302-U",
+          "availability": true,
+          "availableOnline": true,
+          "isSkuAvailable": true,
+          "sellableOnline": true,
+          "outOfStock": false,
+          "stock": 46,
+          "price": 39.99,
+          "priceWithoutTaxes": 33.33,
+          "promoPrice": null,
+          "currency": "EUR",
+          "vat": 0.2,
+          "size": "Taille unique",
+          "sizeGridId": "ZFINS1",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "1",
+          "sizeGroups": [
+            {
+              "id": 9011,
+              "label": "taille des ailerons",
+              "sizeGroupItems": [
+                { "id": 90111, "label": "Taille unique", "order": 100 }
+              ]
+            }
+          ],
+          "weight": {
+            "unitText": "kg",
+            "value": 0.6
+          },
+          "skuCondition": "NEW",
+          "state": "NEW",
+          "webLabel": "Ailerons de surf thruster (set de 3) blanc taille unique",
+          "gtins": ["3700000090303"]
+        }
+      ]
+    }
+  ],
+  "reviews": {
+    "notation": 4.44,
+    "count": 96,
+    "isDemo": true
+  },
+  "rankings": [
+    {
+      "rankingName": "demo-ranking-ailerons-surf",
+      "rankingOrigin": "demo",
+      "rankingType": "rankingScore",
+      "rankingValue": 100,
+      "computed": false
+    }
+  ],
+  "productType": "surfing_equipment",
+  "displayConfig": {
+    "gallery": true,
+    "sizeSelector": false,
+    "colorSelector": true,
+    "technicalSpecs": true,
+    "sizeGuide": false,
+    "usageTips": true,
+    "careGuide": true,
+    "compatibleAccessories": true,
+    "environmentalInfo": true,
+    "repairabilityInfo": true,
+    "workshopAvailability": false
+  },
+  "pricing": {
+    "price": 39.99,
+    "priceMin": 39.99,
+    "priceMax": 39.99,
+    "promoPrice": null,
+    "isPromo": false,
+    "currency": "EUR"
+  },
+  "technicalSpecs": {
+    "finConfiguration": "Thruster (set de 3 ailerons : 1 central + 2 latéraux)",
+    "boxSystem": "Compatible FCS II et Futures (double boîtier)",
+    "material": "Fibre de verre sur âme composite",
+    "finHeight": "115 mm (central) / 110 mm (latéraux)",
+    "finBase": "110 mm",
+    "finSweep": "Léger rake arrière pour un virage progressif",
+    "setWeight": "0,6 kg le set complet",
+    "recommendedWaves": "Vagues de taille moyenne à puissantes, points et beach breaks",
+    "skillLevel": "intermédiaire à expert"
+  },
+  "materials": [
+    { "part": "Ailerons", "material": "Fibre de verre + résine époxy", "percentage": 70 },
+    { "part": "Âme", "material": "Mousse composite", "percentage": 15 },
+    { "part": "Embases", "material": "Nylon renforcé", "percentage": 15 }
+  ],
+  "dimensions": {
+    "length": 11.5,
+    "width": 11,
+    "height": 1.2,
+    "unit": "cm",
+    "note": "Dimensions d'un aileron central (hauteur x base x épaisseur)"
+  },
+  "weightSpec": {
+    "value": 0.6,
+    "unit": "kg",
+    "note": "Set complet des 3 ailerons"
+  },
+  "relatedAccessories": [
+    { "name": "Planche de surf performance expert", "supermodelId": "900102", "relation": "indispensable" },
+    { "name": "Planche de surf mousse 7'0 débutant", "supermodelId": "900101", "relation": "compatible" },
+    { "name": "Wax de surf tempéré", "supermodelId": "900303", "relation": "entretien" },
+    { "name": "Sac de transport pour planche de surf", "supermodelId": "900305", "relation": "transport" }
+  ],
+  "aiProfiles": {
+    "beginner": {
+      "tone": "simple et pédagogique",
+      "keyPoints": [
+        "Ailerons à changer ou compléter sur sa planche",
+        "Set complet de 3 (configuration thruster)",
+        "Fixation rapide, compatible FCS II et Futures",
+        "Se rincent à l'eau douce après la session"
+      ],
+      "sampleDescription": "Les ailerons sont les quilles sous votre planche : ils donnent de l'accroche et du contrôle dans les virages. Ce set comprend trois ailerons, la configuration la plus courante. Ils se fixent facilement sur la plupart des planches modernes (boîtiers FCS II ou Futures). Pensez à les rincer à l'eau douce après chaque session en mer."
+    },
+    "intermediate": {
+      "tone": "détaillé, orienté réglage et progression",
+      "keyPoints": [
+        "Configuration thruster : accroche et maniabilité",
+        "Fibre de verre : bon équilibre rigidité/flex",
+        "Compatible FCS II et Futures, changement sans outil",
+        "Hauteur 115 mm (central) / 110 mm (latéraux), base 110 mm",
+        "Adaptés aux vagues de taille moyenne à puissantes"
+      ],
+      "sampleDescription": "Ce set thruster en fibre de verre offre l'accroche et la réactivité recherchées pour enchaîner les manœuvres. Le central de 115 mm assure la stabilité, les latéraux de 110 mm apportent la vivacité en virage. Les embases compatibles FCS II et Futures permettent de changer de configuration en quelques secondes sans outil. Un bon choix pour les vagues de taille moyenne à puissantes."
+    },
+    "expert": {
+      "tone": "technique et factuel, sans emphase marketing",
+      "keyPoints": [
+        "Set 3 ailerons thruster, fibre de verre sur âme composite",
+        "Central 115 mm, latéraux 110 mm, base 110 mm",
+        "Embases nylon renforcé compatibles FCS II / Futures",
+        "Léger rake arrière pour un virage progressif",
+        "Poids set complet 0,6 kg"
+      ],
+      "sampleDescription": "Set thruster Olaian : fibre de verre sur âme composite, aileron central de 115 mm et latéraux de 110 mm, base 110 mm. Sweep modéré pour un virage progressif conservant de la vitesse. Embases nylon renforcé compatibles boîtiers FCS II et Futures (vis ergots ou clips selon le système). Poids set complet 0,6 kg. Recommandés pour vagues de taille moyenne à puissantes."
+    }
+  },
+  "surfing": {
+    "surfType": ["shortboard", "funboard", "planche hybride"],
+    "surferLevel": "intermédiaire à expert",
+    "usageConditions": "Vagues de taille moyenne à puissantes, spots de sable comme de roche. Configuration polyvalente convient à la majorité des gabarits et des planches modernes.",
+    "recommendedWaterTemperature": "Toutes températures — ailerons insensibles à la température de l'eau.",
+    "uvProtection": "Résine époxy traitée pour limiter le jaunissement au soleil.",
+    "saltWaterResistance": "Oui — fibre de verre et embases nylon conçues pour l'eau salée.",
+    "durability": "Excellente tenue si les ailerons sont rincés et séchés hors boîtier après chaque session. Un aileron fissuré ou dont les ergots fatiguent doit être remplacé pour éviter de casser la planche.",
+    "safetyTips": [
+      "Vérifier les ergots et les vis avant chaque session pour éviter de perdre un aileron dans l'eau.",
+      "Ne jamais surfer avec un aileron fissuré ou une embase endommagée.",
+      "Rester attentif à son aileron central lors des chutes, surtout en eau peu profonde.",
+      "Rincer à l'eau douce pour préserver le boîtier de la planche."
+    ],
+    "usageTips": [
+      "Choisir une configuration thruster pour la polyvalence ; ne pas mélanger deux tailles incohérentes.",
+      "Visser sans forcer pour ne pas fendiller l'embase.",
+      "Démonter et rincer après les sessions en eau salée.",
+      "Ranger les ailerons à plat, à l'abri du soleil, pour éviter les déformations."
+    ],
+    "recommendedEquipment": [
+      "Planche compatible boîtier FCS II ou Futures",
+      "Leash de surf adapté à la planche",
+      "Wax adapté à la température de l'eau",
+      "Clé ou vis de fixation si votre boîtier l'exige"
+    ]
+  }
+}
